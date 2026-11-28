@@ -8,9 +8,10 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "test": "tsx --test src/*.test.ts",
-    "test:browser": "node tests/production.mjs"
+    "test:browser": "node tests/v5-production.mjs"
   },
   "dependencies": {
+    "gsap": "^3.15.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

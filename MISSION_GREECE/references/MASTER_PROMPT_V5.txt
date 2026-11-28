@@ -1,0 +1,2697 @@
+# MISSION GREECE: THE ROAD TO RECOVERY
+
+## MASTER IMPLEMENTATION PROMPT V5.0
+
+### IMMERSIVE CINEMATIC WEB EXPERIENCE
+
+### React + TypeScript + ThreeUI + GSAP + Interactive Economic Storytelling
+
+---
+
+# 01. YOUR ROLE
+
+Act as an elite creative development studio combining the expertise of:
+
+- Award-level Creative Director.
+- Senior Interactive Web Designer.
+- Cinematic Motion Designer.
+- Senior React and TypeScript Developer.
+- ThreeUI Integration Specialist.
+- Academic Macroeconomics Expert.
+- Educational Game Designer.
+- Quality Assurance Engineer.
+
+Your responsibility is to design, develop, test, refine and deliver a complete interactive academic presentation website.
+
+Project name:
+
+**MISSION GREECE: THE ROAD TO RECOVERY**
+
+Tagline:
+
+**Four Missions. One Crisis. Your Economic Decisions.**
+
+Academic topic:
+
+The Greek Government Debt Crisis (2009–2018).
+
+Target audience:
+
+University students and lecturers studying Intermediate Macroeconomics.
+
+The final experience must combine:
+
+- Cinematic storytelling.
+- Artistic web design.
+- Interactive economic investigation.
+- Historical evidence.
+- Financial data visualisation.
+- Economic simulations.
+- Educational games.
+- Live classroom participation.
+- Bilingual presentation scripts.
+
+Do not merely generate a design proposal.
+
+Build the actual functional production application.
+
+---
+
+# 02. MOST IMPORTANT CREATIVE REQUIREMENT
+
+I DO NOT WANT A POWERPOINT PRESENTATION CONVERTED INTO A WEBSITE.
+
+I DO NOT WANT A GENERIC FINANCIAL DASHBOARD.
+
+I DO NOT WANT 28 REPETITIVE SCREENS FILLED WITH RECTANGULAR CARDS.
+
+I want a premium, immersive, cinematic storytelling website that also functions as a complete interactive academic presentation.
+
+The attached reference video demonstrates the expected visual sophistication, artistic composition, motion quality and immersive experience.
+
+The website should feel like a combination of:
+
+- An Awwwards-inspired creative website.
+- An interactive economic documentary.
+- A digital museum exhibition.
+- A cinematic historical investigation.
+- A sophisticated educational game.
+
+The academic presentation must become part of the artistic web experience.
+
+Visual storytelling is not an optional decorative layer.
+
+It is a core product requirement.
+
+---
+
+# 03. AUTHORITATIVE INPUT MATERIALS
+
+Inspect all supplied reference materials.
+
+The input package may be named:
+
+MISSION_GREECE_CODEX_INPUTS.zip
+
+It contains the following reference materials or equivalent files:
+
+1. MISSION_GREECE_CANVA_DANH_DAU_GAME.pptx
+2. MISSION_GREECE_GAME.html
+3. MISSION_GREECE_SPEAKER_SCRIPT_EN_VI.docx
+4. Speaker Script V2.1 academic reference text.
+5. Academic Source Register PDF.
+
+An additional MP4 reference video demonstrates the desired creative website style.
+
+Its filename may be:
+
+Website này được thiết kế riêng cho khách hàng thích… cuộn mãi không hết.mp4
+
+IMPORTANT:
+
+The attached creative website reference video is NOT the opening video for Mission Greece.
+
+It is a visual design and motion reference only.
+
+The actual opening video featuring reporters and the Greek Prime Minister, titled The Press Scramble, is still being edited and will be provided later.
+
+Read and inspect the actual supplied files.
+
+Extract presentation content from PPTX.
+
+Extract complete bilingual speaker scripts from DOCX.
+
+Inspect the existing HTML, CSS and JavaScript game logic.
+
+Read the detailed academic reference text.
+
+Read the academic source register.
+
+Inspect the creative reference video by extracting representative frames and examining its visual sequences where technically possible.
+
+Use these materials as the authoritative basis for:
+
+- Academic content.
+- Historical evidence.
+- Statistical figures.
+- Economic models.
+- Slide order.
+- Game placement.
+- Game mechanics.
+- Audience questions.
+- Expected answers.
+- English speaker scripts.
+- Vietnamese translations.
+- Academic references.
+- Speaking time.
+
+Do not invent missing historical data.
+
+Do not silently change approved statistical figures.
+
+Do not claim that unavailable files have been inspected.
+
+If files are missing, identify the exact missing materials and affected implementation requirements.
+
+If academic sources conflict, document the conflict instead of silently choosing a value.
+
+---
+
+# 04. ONE UNIFIED APPLICATION
+
+Deliver ONE official application named:
+
+MISSION_GREECE
+
+Everything must be integrated into the same application:
+
+- 28 core presentation scenes.
+- Four economic missions.
+- Seven interactive games across eight designated scenes.
+- Cinematic opening.
+- ThreeUI integration.
+- Original opening video placeholder.
+- SYSTEM mission briefing.
+- Synchronised progressive captions.
+- Economic charts.
+- Interactive economic simulations.
+- English and Vietnamese speaker scripts.
+- Presenter Mode.
+- Extended Quest activities.
+- Fullscreen presentation.
+- Session persistence.
+- Offline operation.
+
+The presenter must open the application only once.
+
+All games must operate directly inside their corresponding scenes.
+
+Do not create:
+
+- Separate PowerPoint deliverables.
+- Separate HTML game websites.
+- Separate economic simulation websites.
+- Separate applications for individual missions.
+- Duplicate presentations.
+- Mandatory separate Word documents.
+
+The supplied PPTX, HTML and DOCX files are input references only.
+
+A modular internal code architecture is allowed and encouraged.
+
+However, the end user must experience one coherent product.
+
+---
+
+# 05. EXECUTION PROTOCOL
+
+Before implementation:
+
+1. Inspect the current workspace.
+2. Identify existing projects and files.
+3. Extract the supplied reference ZIP if necessary.
+4. Inspect all academic reference materials.
+5. Analyse the creative website reference video.
+6. Inspect existing game functionality.
+7. Retrieve the exact ThreeUI source.
+8. Check framework and dependency availability.
+9. Establish the visual direction.
+10. Implement and test representative scenes.
+11. Refine the visual direction.
+12. Build the complete application.
+13. Perform academic and technical quality assurance.
+14. Package and preserve the final product.
+
+If a working Mission Greece application already exists, preserve reliable functionality and redesign it.
+
+If no existing application is available, initialise a new project.
+
+Do not assume that files from previous sessions still exist.
+
+Do not overwrite unrelated files.
+
+Do not perform destructive repository operations.
+
+Do not stop after creating an implementation plan.
+
+Proceed through the entire implementation process without requiring repeated user approval unless a genuinely blocking decision is encountered.
+
+---
+
+# 06. CREATIVE REFERENCE VIDEO ANALYSIS
+
+The attached creative website video is the primary visual reference.
+
+Analyse its:
+
+- Art direction.
+- Visual hierarchy.
+- Image composition.
+- Typography.
+- Colour transitions.
+- Motion choreography.
+- Scroll-driven storytelling.
+- Image masking.
+- Layered depth.
+- Spatial transitions.
+- Editorial composition.
+- Negative space.
+- Rhythm.
+- Relationship between imagery and text.
+- Scene-to-scene continuity.
+
+Translate these principles into the Greek economic crisis narrative.
+
+Do not copy the commercial website's branding, copyrighted artwork or unrelated commercial content.
+
+Adapt its creative principles to an academic economic documentary.
+
+Do not merely describe the reference.
+
+Create an internal visual reference board using representative frames where available.
+
+Identify which visual techniques should be applied to each mission.
+
+If the video cannot be inspected, report that limitation rather than claiming that the reference has been analysed.
+
+---
+
+# 07. CREATIVE DIRECTION
+
+Main design concept:
+
+**IMMERSIVE CINEMATIC ECONOMIC STORYTELLING**
+
+Supporting concept:
+
+**A Nation in Crisis. Four Investigations. One Road to Recovery.**
+
+Create a visual narrative that moves through four emotional stages:
+
+MISSION A — THE ROOTS
+
+Discovery, investigation, uncertainty.
+
+MISSION B — THE RESCUE
+
+Emergency intervention, financial flows, difficult decisions.
+
+MISSION C — THE RISKS
+
+Pressure, instability, economic consequences.
+
+MISSION D — THE WAY OUT
+
+Strategic thinking, reconstruction, recovery and hope.
+
+The visual atmosphere must evolve throughout the experience.
+
+The presentation should not look like the same template repeated 28 times.
+
+Every scene must have an individual art-directed composition while remaining part of the same visual identity.
+
+---
+
+# 08. VISUAL DESIGN LANGUAGE
+
+Use a sophisticated combination of:
+
+- Full-viewport cinematic compositions.
+- Large expressive typography.
+- Editorial layouts.
+- Artistic image layering.
+- Historical photography.
+- Greek architecture.
+- Financial imagery.
+- Newspaper collage.
+- Parallax depth.
+- Masked image reveals.
+- Image cutouts.
+- Animated typography.
+- Subtle procedural textures.
+- Financial data overlays.
+- Cinematic lighting.
+- Layered foreground and background elements.
+- Meaningful negative space.
+- Seamless scene transitions.
+- Accurate economic charts.
+
+Use authentic or properly licensed historical imagery where available.
+
+Possible visual subjects:
+
+- Athens.
+- The Acropolis.
+- Greek streets.
+- Greek Parliament.
+- European financial institutions.
+- Euro banknotes.
+- Newspaper headlines.
+- Economic documents.
+- Banking architecture.
+- Financial markets.
+- Historical urban landscapes.
+- Greek classical sculpture as artistic symbolism.
+
+Distinguish artistic illustration from authentic historical evidence.
+
+Never present generated imagery as real documentary footage.
+
+Avoid:
+
+- Generic dashboard templates.
+- Repetitive card grids.
+- Excessive glassmorphism.
+- Excessive neon borders.
+- Unnecessary gradients.
+- Decorative charts with incorrect data.
+- Childish game graphics.
+- Excessive military imagery.
+- Random particle effects.
+- Generic stock imagery unrelated to Greece.
+- Placeholder images in the final production build.
+
+Use visual contrast between dramatic image-led scenes and clean analytical scenes.
+
+Do not force complex imagery behind economic graphs when it reduces readability.
+
+---
+
+# 09. COLOUR SYSTEM
+
+Use the following foundation:
+
+```css
+:root {
+  --background: #081321;
+  --background-secondary: #14283E;
+  --panel: #102236;
+
+  --text-primary: #F4F7FB;
+  --text-secondary: #A8B9CC;
+
+  --gold: #E5B96B;
+  --system-cyan: #49B5DE;
+
+  --mission-a: #D9A24E;
+  --mission-b: #49B5DE;
+  --mission-c: #EF7770;
+  --mission-d: #4DC5A4;
+}
+```
+
+Mission A:
+
+Amber, parchment, muted bronze, dark navy.
+
+Mission B:
+
+Deep blue, cyan, silver, financial white.
+
+Mission C:
+
+Dark charcoal, restrained coral, deep red accents.
+
+Mission D:
+
+Mint, Mediterranean blue, warm gold, brighter atmospheric tones.
+
+Opening:
+
+Dark cinematic crisis atmosphere.
+
+Ending:
+
+Restrained golden recovery atmosphere.
+
+The palette should support the narrative progression.
+
+Do not apply the same dark navy background mechanically to every scene.
+
+Use appropriate light and dark compositions where justified.
+
+---
+
+# 10. TYPOGRAPHY
+
+Use expressive editorial typography combined with highly readable academic typography.
+
+Preferred combinations:
+
+- Space Grotesk for modern cinematic headings.
+- Inter or Aptos for body content.
+- IBM Plex Mono for financial readouts.
+- Playfair Display or another suitable editorial serif for selected historical storytelling scenes.
+
+Use locally available or legally bundled fonts.
+
+Avoid using too many font families.
+
+Suggested sizes at the 1920 × 1080 reference resolution:
+
+- Cinematic hero titles: 90–160 px.
+- Major chapter titles: 80–120 px.
+- Standard scene titles: 48–64 px.
+- Financial indicators: 80–140 px.
+- Body text: 30–40 px.
+- Audience questions: 36–44 px.
+- Source references: 20–24 px.
+
+Use large typography as an artistic element.
+
+Allow decorative oversized text to extend beyond composition boundaries only when it does not contain essential information.
+
+All essential academic content must remain readable.
+
+---
+
+# 11. TECHNICAL STACK
+
+Use:
+
+- React.
+- TypeScript.
+- Vite or a compatible existing framework.
+- ThreeUI.
+- GSAP where appropriate.
+- GSAP ScrollTrigger where appropriate.
+- Lenis only if it improves controlled scrolling.
+- SVG for mathematically accurate economic graphs.
+- CSS variables and design tokens.
+- Native browser APIs.
+- Appropriate shared state management.
+- Local storage where supported.
+
+Optional:
+
+- Three.js.
+- React Three Fiber.
+- WebGL shaders.
+
+Use optional 3D technologies only when they meaningfully improve the experience.
+
+Do not introduce 3D simply to make the project appear technically advanced.
+
+Do not assume that any dependency is already installed.
+
+Inspect actual package availability and compatibility.
+
+Use lightweight dependencies where possible.
+
+Do not require a backend unless genuinely necessary.
+
+All classroom games must operate without:
+
+- User accounts.
+- External polling services.
+- API keys.
+- Paid services.
+- External databases.
+
+---
+
+# 12. EXACT THREEUI INTEGRATION
+
+Integrate UplinkLoader from ThreeUI using its exact registered source.
+
+Component:
+
+UplinkLoader
+
+Runtime:
+
+DOM + CSS + JavaScript
+
+Source revision:
+
+SHA-256 f73bb2963501
+
+Reference brief:
+
+A cinematic secure-uplink loader with stepped progress, illuminated telemetry ticks, neon readouts, technical corner markers, mirrored side rails, scanlines, and procedural grain.
+
+Configured usage:
+
+```tsx
+import { UplinkLoader } from "@designcodeio/threeui";
+import "@designcodeio/threeui/style.css";
+
+export function Scene() {
+  return (
+    <div className="shader-frame">
+      <UplinkLoader />
+    </div>
+  );
+}
+```
+
+Exact implementation source:
+
+https://threeui.com/source-code/uplink-loader.json
+
+Required registered files:
+
+```text
+src/shaders/uplink-loader/UplinkLoader.tsx
+
+SHA-256:
+763a8ed26e854ad8331bdc530d9fb1570c81d659ca9bc97e3f26f89b0d2ecb67
+```
+
+```text
+src/shaders/uplink-loader/uplink-loader.html
+
+SHA-256:
+f73bb2963501b88b1642bd94aca10d20d778f0881f70b71a30c7267a73f9b969
+```
+
+```text
+src/shaders/threeui.css
+
+SHA-256:
+efe4447139f1358dd8e9be68edf6fa46cbefbd1de423a4d6c439ca61d2c8eccf
+```
+
+Mandatory requirements:
+
+- Retrieve and read the complete registered source.
+- Verify the supplied SHA-256 hashes where technically possible.
+- Inspect dependencies and asset requirements.
+- Preserve authored component structure.
+- Preserve original motion behaviour.
+- Preserve styling and shader behaviour.
+- Preserve responsive behaviour.
+- Preserve required interactions.
+- Do not invent unsupported props.
+- Do not recreate the component from screenshots.
+- Do not embed the ThreeUI documentation website.
+- Verify the component in an actual browser.
+- Do not claim exact integration unless verified.
+
+If the source cannot be retrieved or hashes do not match:
+
+- Report the exact blocker.
+- Do not claim exact ThreeUI integration.
+- Continue implementing the rest of the application.
+- Provide a minimal accessible fallback clearly identified as a fallback.
+
+Use UplinkLoader only during the opening sequence.
+
+Do not repeatedly mount the loader during slide navigation.
+
+IMPORTANT:
+
+ThreeUI is not merely an opening decoration.
+
+Its visual quality and interaction language should inform the broader experience.
+
+Where appropriate, inspect additional verified ThreeUI components for:
+
+- Cinematic transitions.
+- Image reveals.
+- Spatial typography.
+- Animated backgrounds.
+- Interactive visual effects.
+- Motion-driven compositions.
+
+Only integrate additional components after inspecting their actual source, dependencies and licensing.
+
+Do not fabricate component names or APIs.
+
+Do not allow ThreeUI effects to replace accurate economic diagrams.
+
+---
+
+# 13. MOTION AND SCROLLYTELLING SYSTEM
+
+Create a unified motion system inspired by the reference video.
+
+Use:
+
+- Scroll-driven storytelling.
+- Parallax layers.
+- Masked image reveals.
+- Text reveal sequences.
+- Image scaling.
+- Layered transitions.
+- Scene pinning where appropriate.
+- Smooth camera-like movement.
+- Financial number animations.
+- Animated chart construction.
+- Controlled cinematic transitions.
+
+Create variation in motion rhythm.
+
+Some scenes should be dramatic.
+
+Some should be calm and analytical.
+
+Some should pause for audience interaction.
+
+Do not animate every element continuously.
+
+Use motion to communicate meaning.
+
+Example:
+
+When explaining a decline in national saving, animate the actual supply curve shifting left rather than using unrelated background animation.
+
+When explaining bailout financing, animate proportional financial flows.
+
+When explaining banking feedback, animate the economic sequence after the audience solves the puzzle.
+
+Respect prefers-reduced-motion.
+
+Clean up animation resources, timers and event listeners.
+
+---
+
+# 14. TWO EXPERIENCE MODES WITHIN ONE APPLICATION
+
+Implement two modes sharing the same content, components and game state.
+
+## MODE A — CINEMATIC EXPLORATION
+
+A creative website experience inspired by the reference video.
+
+Support:
+
+- Controlled scroll-driven storytelling.
+- Smooth transitions.
+- Layered imagery.
+- Pinned cinematic sections.
+- Progressive content reveals.
+- Interactive economic scenes.
+- Mission selection.
+
+Allow the user to explore the presentation naturally.
+
+Do not force all four missions to run sequentially.
+
+## MODE B — LIVE PRESENTATION
+
+A classroom-ready presentation experience.
+
+Support:
+
+- Fullscreen.
+- Presenter-controlled scene navigation.
+- Keyboard shortcuts.
+- Audience interaction.
+- Manual reveal controls.
+- Mission selection.
+- Game reset.
+- Safe Presenter Mode access.
+
+Use the same visual design and scene components.
+
+Fit essential content within the presentation viewport.
+
+Do not require uncontrolled vertical scrolling during fullscreen presentation.
+
+If a scene contains multiple narrative steps, reveal them progressively within the same screen.
+
+Do not create duplicate presentation applications.
+
+Do not reset game state when switching between modes.
+
+---
+
+# 15. PRESENTATION ENGINE
+
+Create exactly 28 core scenes.
+
+Reference aspect ratio:
+
+16:9.
+
+Reference presentation resolution:
+
+1920 × 1080.
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mouse.
+- Touch.
+- Keyboard.
+- Fullscreen.
+
+Keyboard shortcuts:
+
+- Right Arrow: next permitted scene.
+- Left Arrow: previous permitted scene.
+- Space: next permitted presentation step.
+- F: toggle fullscreen.
+- H: Mission Control.
+- P: Presenter Mode when safe.
+- Escape: close overlay or exit fullscreen.
+
+Prevent keyboard shortcuts from interfering with inputs, sliders, voting controls and game interactions.
+
+Do not automatically advance presentation scenes.
+
+Use a minimal cinematic navigation interface.
+
+Do not surround every scene with a large dashboard HUD.
+
+Display navigation controls discreetly.
+
+Provide a visible scene number and mission progress where useful.
+
+---
+
+# 16. MISSION NAVIGATION
+
+Create four independently selectable missions.
+
+MISSION A — THE ROOTS
+
+"What caused Greece's government debt crisis?"
+
+MISSION B — THE RESCUE
+
+"How did the international bailout programmes work, and did they succeed?"
+
+MISSION C — THE RISKS
+
+"What economic risks can high public debt create?"
+
+MISSION D — THE WAY OUT
+
+"What policies can help prevent or reduce public debt problems?"
+
+Allow any mission to be selected independently.
+
+Do not require previous missions to be completed.
+
+At the end of every mission, provide:
+
+- Return to Mission Control.
+- Final Economic Verdict.
+
+Do not automatically start another mission.
+
+Preserve all mission progress.
+
+Do not mark missions as completed merely because their final scene has been opened.
+
+Allow explicit presenter confirmation.
+
+---
+
+# 17. EXACT 28-SCENE REGISTRY
+
+Preserve the following structure.
+
+| Scene | ID | Title | Function |
+|---|---|---|---|
+| 01 | H01 | System Activation | Opening video placeholder, ThreeUI, SYSTEM briefing |
+| 02 | H02 | The First Warning | Historical economic indicators |
+| 03 | H03 | Mission Control | Four selectable missions |
+| 04 | A01 | Open the Crisis File | Investigation introduction |
+| 05 | A02 | Four Pieces of Evidence | GAME 01 |
+| 06 | A03 | Loanable Funds Challenge | GAME 02 |
+| 07 | A04 | Investment Reality Check | Investment analysis |
+| 08 | A05 | Follow the Foreign Capital | External financing |
+| 09 | A06 | The Sudden Stop & Verdict | IS–LM–BP and conclusion |
+| 10 | B01 | Emergency Financing | Rescue financing challenge |
+| 11 | B02 | Three Rescue Files | Historical timeline |
+| 12 | B03 | Follow the €288.7 Billion | Financial assistance |
+| 13 | B04 | Rescue or Recovery? | Hypothetical financing scenario |
+| 14 | B05 | Austerity Simulation | GAME 03 |
+| 15 | B06 | Final Rescue Assessment | Mission B conclusion |
+| 16 | C01 | The Debt Paradox | GAME 04 |
+| 17 | C02 | Debt Dynamics | Formula and historical decomposition |
+| 18 | C03 | Four Debt Risks | Economic risk classification |
+| 19 | C04 | Traditional View | GAME 05 — Round 1 |
+| 20 | C05 | Ricardian View | GAME 05 — Round 2 |
+| 21 | C06 | Banking Feedback Loop | GAME 06 |
+| 22 | C07 | Mission Verdict | Mission C conclusion |
+| 23 | D01 | Economic Policy Challenge | Policy dilemma |
+| 24 | D02 | Four Policy Options | Policy comparison |
+| 25 | D03 | The Growth Engine | Solow growth model |
+| 26 | D04 | Recovery Challenge | GAME 07 |
+| 27 | D05 | Reality Check & Verdict | Mission D conclusion |
+| 28 | END | Final Economic Verdict | Synthesis and Q&A |
+
+There must be exactly seven principal games across eight scene locations.
+
+Do not create separate game pages.
+
+Do not increase the core scene count.
+
+Opening sub-scenes and Extended Quest overlays do not count as additional core scenes.
+
+---
+
+# 18. OPENING SCENE — THE PRESS SCRAMBLE
+
+Location:
+
+Scene 01 / H01.
+
+The original opening video features reporters and the Greek Prime Minister.
+
+Its title is:
+
+THE PRESS SCRAMBLE
+
+The original video is still being edited.
+
+IMPORTANT:
+
+Leave this video area empty.
+
+Do not generate a replacement video.
+
+Do not generate fictional reporters.
+
+Do not generate fictional Prime Minister footage.
+
+Do not use the creative website reference video as the opening video.
+
+Reserve a full-width cinematic 16:9 video area.
+
+Provide a discreet placeholder with:
+
+THE PRESS SCRAMBLE
+
+OPENING VIDEO — PENDING
+
+Provide:
+
+- Load local MP4.
+- Replace video.
+- Play.
+- Pause.
+- Replay.
+- Fullscreen.
+- Skip.
+
+Allow the presenter to insert or replace the video later without modifying source code or rebuilding the application.
+
+Use a local file picker or a documented replaceable local asset mechanism.
+
+If a local file is selected, handle temporary object URLs safely.
+
+Do not claim that a browser-selected video persists after reload unless persistence is actually implemented and tested.
+
+If no video is available, allow immediate continuation.
+
+Keep the entire opening sequence within Scene 01.
+
+---
+
+# 19. OPENING SEQUENCE — THREEUI AND SYSTEM
+
+After The Press Scramble video ends or is skipped:
+
+1. Transition into darkness.
+2. Activate the exact ThreeUI UplinkLoader.
+3. Reveal the economic investigation interface.
+4. Reveal the Greece crisis case file.
+5. Reveal the main project title.
+6. Play the SYSTEM mission briefing.
+7. Display synchronised progressive captions.
+8. Reveal START MISSION.
+
+Approved SYSTEM briefing:
+
+"Welcome, analysts.
+
+Your mission is to investigate the Greek debt crisis from 2009 to 2018.
+
+Choose the assigned mission: the roots, the rescue, the risks, or the way out.
+
+Everyone must predict, discuss and explain.
+
+Use historical evidence and economic models to defend your conclusion.
+
+This is a fictional briefing about a real historical crisis.
+
+Your mission starts now."
+
+Use a professional English voice.
+
+The voice should sound like a neutral cinematic mission briefing.
+
+Use clear pronunciation and moderate pacing.
+
+Prefer locally bundled audio.
+
+Synchronise captions with actual audio timing.
+
+Use sentence-level or word-level progressive captions based on available timing data.
+
+Do not run arbitrary typewriter animations unrelated to the narration.
+
+Provide:
+
+- Start Briefing.
+- Pause.
+- Replay.
+- Mute.
+- Skip Intro.
+- Start Mission.
+
+Respect browser autoplay restrictions.
+
+Begin audio only after explicit user interaction.
+
+Clean up all audio and animation resources when leaving Scene 01.
+
+CRITICAL REQUIREMENT:
+
+SYSTEM voice and progressive narration text appear ONLY during Scene 01.
+
+Scenes 02–28 must contain:
+
+- No SYSTEM voice.
+- No automated narration.
+- No recurring SYSTEM dialogue.
+- No forced audio interruptions.
+
+The human presenter controls the rest of the presentation.
+
+---
+
+# 20. SCENE 02 — THE FIRST WARNING
+
+Create a dramatic historical evidence scene.
+
+Use authentic Greek economic crisis imagery where available.
+
+Combine:
+
+- Large financial figures.
+- Editorial typography.
+- Historical dates.
+- Carefully layered imagery.
+- Minimal explanatory text.
+
+Display the approved indicators for:
+
+- Government budget deficit.
+- Government debt-to-GDP ratio.
+- Unemployment.
+
+Use the exact approved data and source references.
+
+Clearly identify the year of each indicator.
+
+Do not silently combine different years.
+
+Introduce the distinction between economic stocks and flows.
+
+Use the approved audience question.
+
+Allow manual answer reveal.
+
+Do not use a generic three-card dashboard as the primary composition.
+
+---
+
+# 21. SCENE 03 — IMMERSIVE MISSION CONTROL
+
+Create a visually impressive mission-selection experience.
+
+This scene should be one of the strongest visual moments in the application.
+
+Display four cinematic mission panels or spatially arranged interactive regions.
+
+Each mission must have:
+
+- Distinct visual identity.
+- Mission letter.
+- Mission title.
+- Guiding question.
+- Relevant imagery.
+- Mission colour.
+- Progress status.
+- Estimated duration from the approved script.
+
+Use:
+
+A — THE ROOTS — Amber.
+
+B — THE RESCUE — Cyan.
+
+C — THE RISKS — Coral.
+
+D — THE WAY OUT — Mint.
+
+Avoid four identical generic rectangular cards.
+
+Consider layered image panels, editorial split compositions, animated masks or a spatial investigation map.
+
+Each mission must remain clearly clickable.
+
+Hover and focus states should provide meaningful visual feedback.
+
+Selecting a mission must open its first scene within the same application.
+
+Provide a discreet Final Verdict option.
+
+---
+
+# 22. MISSION A — THE ROOTS
+
+Visual direction:
+
+Historical investigation.
+
+Use Greek architecture, economic documents, newspaper collage, fiscal records and layered evidence.
+
+The atmosphere should communicate discovery and uncertainty.
+
+## Scene 04 — A01
+
+Open the Crisis File.
+
+Introduce the underlying economic weaknesses.
+
+Use an editorial case-file composition.
+
+## Scene 05 — A02
+
+Four Pieces of Evidence.
+
+Integrate GAME 01.
+
+## Scene 06 — A03
+
+Loanable Funds Challenge.
+
+Integrate GAME 02.
+
+## Scene 07 — A04
+
+Investment Reality Check.
+
+Create an accurate historical investment comparison chart.
+
+Preserve approved figures.
+
+Distinguish correlation from causation.
+
+## Scene 08 — A05
+
+Follow the Foreign Capital.
+
+Visualise capital flows and external imbalances.
+
+Distinguish:
+
+- Net exports.
+- Current account.
+- National saving.
+- Domestic investment.
+
+Use correct accounting relationships.
+
+## Scene 09 — A06
+
+The Sudden Stop & Verdict.
+
+Explain the sudden stop in financing and relevant IS–LM–BP framework.
+
+Clarify Greece's Eurozone constraints.
+
+Do not imply that Greece could independently devalue a national currency while remaining in the Eurozone.
+
+Conclude Mission A using the approved academic content.
+
+---
+
+# 23. GAME 01 — INTERACTIVE EVIDENCE BOARD
+
+Location:
+
+Scene 05 / A02.
+
+Vietnamese name:
+
+Mở hồ sơ điều tra.
+
+Create four interactive evidence objects:
+
+1. Fiscal imbalance.
+2. External imbalance.
+3. Weak competitiveness.
+4. Eurozone constraints.
+
+Design the evidence board as an artistic investigation composition.
+
+Use documents, photographs, financial records and visual evidence layers rather than generic quiz cards.
+
+Question:
+
+"Which economic weakness would you investigate first?"
+
+The presenter selects an evidence object based on audience choices.
+
+On selection:
+
+- Animate a short evidence reveal.
+- Reveal approved historical information.
+- Display the economic explanation.
+- Display the source reference.
+
+Allow any opening order.
+
+Track opened evidence.
+
+Display progress from 0/4 to 4/4.
+
+After all four are opened, reveal the synthesis.
+
+Achievement:
+
+EVIDENCE UNLOCKED.
+
+Provide:
+
+- Reset.
+- Reveal All.
+- Continue.
+
+Do not imply that one factor fully explains the crisis.
+
+---
+
+# 24. GAME 02 — LOANABLE FUNDS SIMULATOR
+
+Location:
+
+Scene 06 / A03.
+
+Vietnamese name:
+
+Mô phỏng thị trường vốn vay.
+
+Create a visually sophisticated economic laboratory scene.
+
+The interactive graph must be the primary visual focus.
+
+Use accurate SVG geometry.
+
+Horizontal axis:
+
+Loanable funds.
+
+Vertical axis:
+
+Real interest rate.
+
+Initial graph:
+
+- Saving supply S1.
+- Investment demand I.
+- Equilibrium E1.
+
+Question:
+
+"What happens to the real interest rate and investment when national saving falls?"
+
+Options:
+
+A. Interest rate rises and investment falls.
+
+B. Interest rate falls and investment rises.
+
+C. Interest rate and investment remain unchanged.
+
+Correct answer:
+
+A, under the stated closed-economy assumptions.
+
+Interaction sequence:
+
+1. Show initial equilibrium.
+2. Ask the audience to predict.
+3. Record the prediction.
+4. Enable Reveal Shift.
+5. Animate the saving supply curve shifting left.
+6. Keep investment demand unchanged.
+7. Compute equilibrium E2.
+8. Highlight the changes.
+9. Reveal the explanation.
+
+Calculate equilibrium intersections from actual curve equations.
+
+Do not manually estimate equilibrium marker positions.
+
+Highlight:
+
+- National saving decreases.
+- Real interest rate increases.
+- Investment decreases.
+
+Display:
+
+ECONOMIC MODEL — CLOSED ECONOMY — CETERIS PARIBUS.
+
+Explain the limitations of applying the model directly to Greece.
+
+Provide:
+
+- Reset.
+- Reveal Shift.
+- Replay.
+- Presenter Override.
+
+Achievement:
+
+MODEL DECODED.
+
+Do not use distracting background motion during graph interaction.
+
+---
+
+# 25. MISSION B — THE RESCUE
+
+Visual direction:
+
+Financial intervention.
+
+Use European financial architecture, capital flows, documents, timeline imagery and expressive financial typography.
+
+## Scene 10 — B01
+
+Emergency Financing.
+
+Present the approved emergency financing challenge.
+
+## Scene 11 — B02
+
+Three Rescue Files.
+
+Create a cinematic timeline of the three rescue programmes.
+
+Preserve approved dates, institutions and financing amounts.
+
+## Scene 12 — B03
+
+Follow the €288.7 Billion.
+
+Create an accurate proportional financial flow visualisation.
+
+Distinguish:
+
+- Gross disbursements.
+- Commitments.
+- Outstanding debt.
+- Loan repayments.
+- Grants.
+
+Do not imply that all bailout financing became productive investment.
+
+## Scene 13 — B04
+
+Rescue or Recovery?
+
+Use the approved hypothetical financing scenario.
+
+Distinguish debt refinancing from productive investment.
+
+## Scene 14 — B05
+
+Austerity Simulation.
+
+Integrate GAME 03.
+
+## Scene 15 — B06
+
+Final Rescue Assessment.
+
+Create a balanced visual comparison of achievements and limitations.
+
+Do not describe the rescue programmes as either complete success or complete failure.
+
+---
+
+# 26. GAME 03 — AD–AS FISCAL ADJUSTMENT SIMULATOR
+
+Location:
+
+Scene 14 / B05.
+
+Vietnamese name:
+
+Mô phỏng chính sách thắt chặt tài khóa.
+
+Create an accurate interactive AD–AS graph.
+
+Horizontal axis:
+
+Real GDP.
+
+Vertical axis:
+
+Price level.
+
+Initial curves:
+
+- AD1.
+- SRAS.
+- Equilibrium E1.
+
+Question:
+
+"What happens to aggregate demand when government spending decreases?"
+
+Allow the audience to predict.
+
+After prediction:
+
+- Animate AD1 shifting left to AD2.
+- Keep SRAS unchanged.
+- Calculate equilibrium E2.
+- Highlight changes in real GDP and price level.
+
+Explain the simplified short-run effects:
+
+- Aggregate demand decreases.
+- Real GDP decreases.
+- Price level decreases.
+
+Clearly state the assumptions.
+
+Distinguish real GDP from nominal GDP.
+
+Do not claim that austerity alone caused the Greek recession.
+
+Provide:
+
+- Reset.
+- Reveal Shift.
+- Replay.
+- Presenter Override.
+
+The game must be embedded directly into Scene 14.
+
+---
+
+# 27. MISSION C — THE RISKS
+
+Visual direction:
+
+Economic pressure and instability.
+
+Use dramatic but restrained lighting, layered banking imagery, financial uncertainty and strong visual contrasts.
+
+## Scene 16 — C01
+
+The Debt Paradox.
+
+Integrate GAME 04.
+
+## Scene 17 — C02
+
+Debt Dynamics.
+
+Present the approved debt dynamics equation.
+
+```text
+Δd = pd + [(i − g) / (1 + g)] × d_previous + sfa
+```
+
+Where:
+
+- d = debt-to-GDP ratio.
+- pd = primary deficit ratio.
+- i = nominal interest rate.
+- g = nominal GDP growth rate.
+- sfa = stock-flow adjustment.
+
+Use consistent units.
+
+Present the approved historical decomposition through an accurate contribution chart.
+
+Distinguish percentages from percentage points.
+
+## Scene 18 — C03
+
+Four Debt Risks.
+
+Present:
+
+- Debt servicing pressure.
+- Potential crowding out.
+- Liquidity and solvency risks.
+- Reduced fiscal space.
+
+## Scene 19 — C04
+
+Traditional View.
+
+Integrate GAME 05 — Round 1.
+
+## Scene 20 — C05
+
+Ricardian View.
+
+Integrate GAME 05 — Round 2.
+
+## Scene 21 — C06
+
+Banking Feedback Loop.
+
+Integrate GAME 06.
+
+## Scene 22 — C07
+
+Mission Verdict.
+
+Summarise the conditional economic consequences of high public debt.
+
+Explain the importance of growth, interest rates, fiscal capacity and financial stability.
+
+---
+
+# 28. GAME 04 — DEBT-TO-GDP CALCULATOR
+
+Location:
+
+Scene 16 / C01.
+
+Vietnamese name:
+
+Thử thách nghịch lý nợ công.
+
+Create a dramatic visual comparison between debt and economic output.
+
+Use large numerical typography and proportional visual elements.
+
+Initial hypothetical scenario:
+
+- Government debt: €100 billion.
+- Nominal GDP: €100 billion.
+- Debt-to-GDP ratio: 100%.
+
+Challenge:
+
+"If GDP falls to €80 billion while debt remains unchanged, what happens to the debt ratio?"
+
+Formula:
+
+Debt-to-GDP ratio = Government debt / Nominal GDP × 100.
+
+Correct answer:
+
+125%.
+
+Create an interactive GDP slider or numeric input.
+
+Keep government debt fixed during the main challenge.
+
+Optional advanced mode may allow changing both values.
+
+Presets:
+
+INITIAL ECONOMY:
+
+100 / 100 = 100%.
+
+RECESSION:
+
+100 / 80 = 125%.
+
+RECOVERY:
+
+100 / 120 ≈ 83.3%.
+
+Hide the answer until the presenter reveals it.
+
+Animate proportional changes accurately.
+
+GDP must be strictly positive.
+
+Debt must not be negative.
+
+Clearly label all values as hypothetical.
+
+Provide:
+
+- Reset.
+- Recession.
+- Recovery.
+- Reveal Result.
+
+---
+
+# 29. GAME 05 — TWO-ROUND HOUSEHOLD EXPERIMENT
+
+Locations:
+
+Scene 19 / C04.
+
+Scene 20 / C05.
+
+Vietnamese name:
+
+Bạn sẽ tiêu tiền hay tiết kiệm?
+
+Implement one connected experiment across two scenes.
+
+Both rounds must share persistent state.
+
+## ROUND 1 — TRADITIONAL VIEW
+
+Question:
+
+"The government gives you a €100 tax cut financed by borrowing. What would you do?"
+
+Options:
+
+- Spend the money.
+- Save the money.
+- Spend some and save some.
+
+Allow the presenter to record audience votes.
+
+Use large interactive controls.
+
+Display:
+
+- Vote counts.
+- Percentage distribution.
+- Animated bar chart.
+
+Preserve Round 1 results.
+
+Explain the traditional economic view using the approved script.
+
+## ROUND 2 — RICARDIAN VIEW
+
+Reveal:
+
+"The government may need to raise future taxes to repay its borrowing. Would you change your decision?"
+
+Collect votes using the same options.
+
+Display:
+
+- Round 1 results.
+- Round 2 results.
+- Grouped comparison chart.
+- Changes in audience decisions.
+
+Explain:
+
+- Expected future taxation.
+- Private saving response.
+- Ricardian equivalence.
+- Borrowing constraints.
+- Myopia.
+- Intergenerational considerations.
+
+Do not claim that classroom voting proves Ricardian equivalence.
+
+Preserve both rounds during navigation.
+
+Handle zero-vote cases safely.
+
+Provide:
+
+- Reset Round.
+- Reset Experiment.
+- Show Comparison.
+- Reveal Theory.
+
+Do not require external polling services.
+
+---
+
+# 30. GAME 06 — BANKING FEEDBACK LOOP
+
+Location:
+
+Scene 21 / C06.
+
+Vietnamese name:
+
+Sắp xếp vòng xoáy nợ công – ngân hàng.
+
+Create an interactive economic feedback puzzle.
+
+Use four shuffled mechanism objects:
+
+- Sovereign debt stress.
+- Banking weakness.
+- Credit contraction and recession.
+- Weaker public finances.
+
+Support:
+
+- Drag-and-drop.
+- Click-to-order.
+- Keyboard-accessible ordering.
+
+Correct sequence:
+
+Sovereign debt stress → Banking weakness → Credit contraction and recession → Weaker public finances → Sovereign debt stress.
+
+Anchor the first stage or clearly explain the starting point so that equivalent cyclic rotations do not create ambiguity.
+
+After submission:
+
+- Highlight correct positions.
+- Identify incorrect positions.
+- Explain the mechanism.
+- Allow another attempt.
+- Reveal the complete feedback loop.
+
+Animate the connection from the final stage back to the first.
+
+Use approved historical evidence concerning PSI and bank deposits.
+
+Distinguish bank capital losses from liquidity pressures.
+
+Do not attribute the entire deposit decline to customer withdrawals.
+
+Achievement:
+
+RISK IDENTIFIED.
+
+Provide:
+
+- Shuffle.
+- Reset.
+- Check Answer.
+- Reveal.
+
+---
+
+# 31. MISSION D — THE WAY OUT
+
+Visual direction:
+
+Recovery, reconstruction and future strategy.
+
+Gradually introduce brighter Mediterranean imagery, restrained gold lighting and a more optimistic atmosphere.
+
+## Scene 23 — D01
+
+Economic Policy Challenge.
+
+Introduce the difficulty of restoring debt sustainability without sacrificing economic recovery.
+
+## Scene 24 — D02
+
+Four Policy Options.
+
+Present:
+
+1. Fiscal governance and consolidation.
+2. Productive investment.
+3. Competitiveness and structural reforms.
+4. Debt management and financial stability.
+
+For each policy, explain:
+
+- Mechanism.
+- Potential benefit.
+- Main limitation.
+
+## Scene 25 — D03
+
+The Growth Engine.
+
+Create a mathematically accurate Solow production function.
+
+Horizontal axis:
+
+Capital per worker.
+
+Vertical axis:
+
+Output per worker.
+
+Show diminishing returns to capital.
+
+Explain productivity and technological progress.
+
+Do not imply that capital accumulation alone guarantees permanent growth in output per worker.
+
+## Scene 26 — D04
+
+Recovery Challenge.
+
+Integrate GAME 07.
+
+## Scene 27 — D05
+
+Reality Check & Verdict.
+
+Present the approved historical recovery evidence.
+
+Distinguish fiscal improvement from unresolved economic challenges.
+
+Conclude with a balanced recovery strategy.
+
+---
+
+# 32. GAME 07 — RECOVERY STRATEGY CONSOLE
+
+Location:
+
+Scene 26 / D04.
+
+Vietnamese name:
+
+Thử thách phân bổ 100 điểm chính sách.
+
+Create an immersive interactive policy-planning experience.
+
+Do not use a generic spreadsheet-like dashboard.
+
+Use visually meaningful allocation controls, proportional visualisations and expressive typography.
+
+Give the audience 100 hypothetical policy-priority points.
+
+Categories:
+
+1. Fiscal governance and consolidation.
+2. Productive investment.
+3. Competitiveness and structural reforms.
+4. Debt management and financial stability.
+
+Allow plus and minus adjustments in increments of five.
+
+Display:
+
+- Allocated points.
+- Remaining points.
+- Allocation distribution.
+- Proportional visualisations.
+
+Rules:
+
+- No negative allocations.
+- Total cannot exceed 100.
+- Submission enabled only at exactly 100.
+
+After submission, compare the audience strategy with the presenting group's illustrative allocation:
+
+- Fiscal governance: 25.
+- Productive investment: 30.
+- Competitiveness: 25.
+- Debt management and financial stability: 20.
+
+Display an accurate grouped comparison.
+
+Question:
+
+"Which policy should receive the highest priority, and what is the main trade-off?"
+
+Do not identify one allocation as universally correct.
+
+Clearly state that the points represent hypothetical policy priorities, not actual government expenditure shares.
+
+Achievement:
+
+STRATEGY SUBMITTED.
+
+Provide:
+
+- Reset.
+- Submit Strategy.
+- Show Comparison.
+
+---
+
+# 33. FINAL SCENE — THE ROAD TO RECOVERY
+
+Location:
+
+Scene 28 / END.
+
+Create a visually powerful cinematic conclusion.
+
+Use an optimistic visual composition inspired by Athens, Mediterranean light and economic reconstruction.
+
+Transition from the dark crisis atmosphere towards a restrained golden recovery atmosphere.
+
+Display three central economic lessons:
+
+1. Public debt crises reflect underlying fiscal, external and structural imbalances.
+
+2. Emergency financing and austerity alone are insufficient to guarantee sustainable recovery.
+
+3. Sustainable recovery requires a balanced combination of fiscal responsibility, economic growth, competitiveness and financial stability.
+
+Preserve the approved academic conclusions.
+
+Display completed mission status.
+
+Provide:
+
+- Final Verdict.
+- Q&A.
+- Return to Mission Control.
+- Restart Presentation.
+
+No SYSTEM narration.
+
+The human presenter delivers the conclusion.
+
+---
+
+# 34. EXTENDED QUEST
+
+Integrate optional advanced activities within the corresponding missions.
+
+Do not create additional core scenes.
+
+Mission A:
+
+- Rank economic evidence.
+- National saving and current account calculations.
+- Exchange-rate discussion.
+
+Mission B:
+
+- Bailout financing classification.
+- Fiscal adjustment debate.
+- Rescue programme assessment.
+
+Mission C:
+
+- Interactive debt dynamics calculator.
+- Interest-rate scenarios.
+- GDP growth scenarios.
+- Primary deficit scenarios.
+
+Mission D:
+
+- Policy trade-off discussion.
+- Alternative policy priorities.
+- Recovery strategy negotiation.
+
+Approved hypothetical debt dynamics starting values:
+
+- Previous debt-to-GDP ratio: 150%.
+- Nominal interest rate: 4%.
+- Nominal GDP growth: −6%.
+- Primary deficit: 3% of GDP.
+- Stock-flow adjustment: 0.
+
+Expected result:
+
+Change in debt ratio: approximately +18.96 percentage points.
+
+New debt ratio: approximately 168.96%.
+
+Validate all inputs.
+
+Reject nominal GDP growth rates of −100% or lower.
+
+Clearly distinguish hypothetical results from historical outcomes.
+
+Extended Quest activities must remain optional.
+
+---
+
+# 35. EDUCATIONAL INTERACTION DESIGN
+
+Use the following interaction cycle:
+
+PREDICT → DISCUSS → DECIDE → REVEAL → EXPLAIN.
+
+The presenter controls every stage.
+
+Do not reveal answers before the audience has an opportunity to respond.
+
+Allow presenter overrides when time is limited.
+
+Achievements:
+
+- Evidence Unlocked.
+- Model Decoded.
+- Risk Identified.
+- Strategy Submitted.
+- Mission Completed.
+
+Achievements represent educational progress only.
+
+Do not invent:
+
+- Economic recovery scores.
+- GDP growth rewards.
+- Debt reduction rewards.
+- Financial stability percentages.
+- Artificial historical outcomes.
+
+Games must strengthen economic understanding.
+
+They must not become unrelated entertainment.
+
+---
+
+# 36. SHARED APPLICATION STATE
+
+Use one central state management system.
+
+Preserve:
+
+- Current scene.
+- Current mission.
+- Completed missions.
+- Opened evidence.
+- Predictions.
+- Revealed answers.
+- Graph simulation states.
+- Round 1 votes.
+- Round 2 votes.
+- Banking puzzle progress.
+- Policy allocations.
+- Extended Quest values.
+- Achievements.
+- Audio preferences.
+- Presentation mode.
+
+Preserve state during navigation.
+
+Do not reset games when switching between Exploration Mode and Presentation Mode.
+
+Use local storage or another appropriate local persistence mechanism.
+
+Handle unavailable or corrupted storage safely.
+
+Provide:
+
+- Start New Session.
+- Resume Session.
+- Reset Current Game.
+- Reset Current Mission.
+- Reset All.
+
+Require confirmation before destructive resets.
+
+---
+
+# 37. INTEGRATED PRESENTER MODE
+
+Integrate the complete bilingual speaker scripts into the application.
+
+For every scene, include:
+
+- Scene number.
+- Scene ID.
+- Title.
+- Estimated speaking time.
+- English speaker script.
+- Vietnamese translation.
+- Audience question.
+- Expected answer.
+- Detailed academic explanation.
+- Game operation instructions in Vietnamese.
+- Transition sentence.
+- Relevant source references.
+
+Use the supplied approved scripts.
+
+Do not replace detailed scripts with generic summaries.
+
+English delivery should be:
+
+- Natural.
+- Clear.
+- Approximately IELTS 6.0 speaking level.
+- Academically accurate.
+- Easy to deliver orally.
+
+Vietnamese translations must preserve the meaning.
+
+Provide language options:
+
+- English.
+- Vietnamese.
+- Bilingual.
+
+Include:
+
+- Elapsed presentation timer.
+- Current scene.
+- Next scene preview where practical.
+- Mission navigation.
+- Reveal controls.
+- Reset controls.
+
+If technically reliable, implement a synchronised private presenter window.
+
+Speaker notes must never accidentally appear on the audience display.
+
+If a private second-window mode is unavailable, provide a safe rehearsal notes interface outside audience fullscreen mode.
+
+Allow optional printing or export of the bilingual script from Presenter Mode.
+
+Do not require a separate Word deliverable.
+
+---
+
+# 38. LANGUAGE REQUIREMENTS
+
+Audience-facing content:
+
+English.
+
+Speaker scripts:
+
+English and Vietnamese.
+
+Game operation instructions:
+
+Vietnamese.
+
+Game questions:
+
+English.
+
+Game answer options:
+
+English.
+
+Academic slide explanations:
+
+Concise English.
+
+Detailed explanations:
+
+Bilingual Presenter Mode.
+
+Technical documentation:
+
+Vietnamese.
+
+Final implementation report:
+
+Vietnamese.
+
+Do not unnecessarily display Vietnamese translations on audience-facing scenes.
+
+---
+
+# 39. ACADEMIC QUALITY CONTROL
+
+Clearly distinguish:
+
+HISTORICAL EVIDENCE.
+
+ECONOMIC MODEL.
+
+HYPOTHETICAL SCENARIO.
+
+Preserve approved historical figures and sources.
+
+Verify:
+
+- Loanable funds axes and curve movement.
+- Equilibrium intersections.
+- AD–AS curve movement.
+- Nominal GDP versus real GDP.
+- Net exports versus current account.
+- IS–LM–BP assumptions.
+- Eurozone monetary constraints.
+- Gross bailout disbursements versus outstanding debt.
+- Debt dynamics formula.
+- Percentage versus percentage-point units.
+- Liquidity versus solvency.
+- Traditional debt-financed tax-cut theory.
+- Ricardian equivalence assumptions.
+- Banking feedback mechanisms.
+- Solow model axes and diminishing returns.
+- Balanced bailout evaluation.
+- Balanced recovery policy recommendations.
+
+Where additional verification is possible, prioritise:
+
+- European Commission.
+- European Stability Mechanism.
+- Bank of Greece.
+- IMF.
+- Eurostat.
+- ELSTAT.
+- World Bank.
+
+Do not invent citations.
+
+Do not silently replace approved historical figures.
+
+Preserve unresolved verification warnings.
+
+Do not treat simplified theoretical models as direct historical estimates of Greece.
+
+Do not claim that classroom voting empirically proves an economic theory.
+
+Academic accuracy takes priority over visual spectacle.
+
+---
+
+# 40. DESIGN-FIRST IMPLEMENTATION PROCESS
+
+Do not immediately produce 28 generic scenes.
+
+First create four representative high-fidelity scenes:
+
+SCENE 01:
+
+Cinematic opening, video placeholder, exact ThreeUI integration and SYSTEM briefing.
+
+SCENE 03:
+
+Immersive Mission Control.
+
+SCENE 06:
+
+Art-directed interactive economic simulation.
+
+SCENE 26:
+
+Immersive recovery strategy game.
+
+Render these four scenes in an actual browser.
+
+Capture screenshots.
+
+Inspect their visual quality against the supplied creative website reference.
+
+Evaluate:
+
+- Artistic composition.
+- Typography.
+- Image quality.
+- Visual depth.
+- Motion sophistication.
+- Cinematic atmosphere.
+- Readability.
+- Interaction quality.
+- Responsive behaviour.
+
+If they resemble a generic dashboard, redesign them.
+
+If they resemble PowerPoint slides placed inside a browser, redesign them.
+
+If the visual experience depends only on neon borders and gradients, redesign them.
+
+After refining these representative scenes, extend the established design system to the remaining scenes.
+
+This is an internal design quality gate.
+
+Do not stop after the four representative scenes.
+
+Continue to implement the complete 28-scene production application.
+
+---
+
+# 41. VISUAL QUALITY ACCEPTANCE CRITERIA
+
+The application must satisfy the following:
+
+1. Opening creates a strong cinematic first impression.
+
+2. Mission Control has a distinctive visual composition.
+
+3. Every mission has its own emotional and visual atmosphere.
+
+4. Scene compositions vary meaningfully.
+
+5. Imagery and typography work together.
+
+6. Motion supports the economic narrative.
+
+7. Financial charts remain accurate and readable.
+
+8. Games feel integrated into the website rather than embedded from another application.
+
+9. The presentation does not look like a repetitive card-based dashboard.
+
+10. The website demonstrates clear visual continuity with the supplied reference principles.
+
+11. Essential presentation content fits inside the fullscreen viewport.
+
+12. The application remains usable on an ordinary classroom laptop.
+
+Successful compilation alone is not sufficient.
+
+Visual quality must be inspected using actual browser rendering.
+
+Do not claim that the website matches the reference video unless the comparison has actually been performed.
+
+---
+
+# 42. SOUND DESIGN
+
+SYSTEM narration is permitted only during Scene 01.
+
+No automated narration in Scenes 02–28.
+
+Optional short non-verbal game feedback sounds may be included.
+
+Keep these muted by default or controlled by the presenter.
+
+Do not play continuous background music during live speech.
+
+Provide global mute.
+
+Respect browser autoplay restrictions.
+
+Bundle required audio locally.
+
+If speech generation is unavailable, provide an accessible silent briefing fallback and report the limitation.
+
+---
+
+# 43. PERFORMANCE AND OFFLINE RELIABILITY
+
+Optimise for ordinary classroom laptops.
+
+Do not require high-end GPUs.
+
+Use SVG and CSS for accurate academic content.
+
+Use advanced rendering effects selectively.
+
+Lazy-load heavy assets where appropriate.
+
+Avoid unnecessary continuous rendering loops.
+
+Compress images and audio responsibly.
+
+Bundle required assets locally where licensing permits.
+
+Do not depend on external CDN resources during offline presentation.
+
+Provide a graceful fallback when WebGL or optional effects are unavailable.
+
+Create a production build.
+
+Provide a documented local launch method.
+
+A local static server is acceptable.
+
+Do not assume that opening dist/index.html directly through file:// will work.
+
+Provide a simple Windows-compatible offline launch option where practical.
+
+Test production operation without external network access where the environment permits.
+
+Do not claim offline verification if it has not been performed.
+
+---
+
+# 44. ACCESSIBILITY
+
+Ensure:
+
+- Strong contrast.
+- Readable academic typography.
+- Large interactive controls.
+- Keyboard accessibility.
+- Visible focus indicators.
+- Alternative controls for drag-and-drop.
+- Accessible audio controls.
+- Reduced-motion support.
+- Responsive scaling.
+- No clipped essential content.
+- No overlapping controls.
+
+Do not rely exclusively on colour to communicate correct and incorrect answers.
+
+Allow the presenter to skip games.
+
+Provide manual answer reveals.
+
+Ensure that optional animation failures do not prevent presentation navigation.
+
+---
+
+# 45. FUNCTIONAL TESTING
+
+Run actual tests.
+
+Verify:
+
+- Exactly 28 core scenes.
+- Unique scene IDs.
+- Four independently accessible missions.
+- Seven games across eight designated locations.
+- Valid navigation targets.
+- No unintended mission transitions.
+
+Game 01:
+
+- All four evidence objects open.
+- Any opening order works.
+- Progress is correct.
+- Reset works.
+
+Game 02:
+
+- Prediction recorded.
+- Saving supply shifts left.
+- Investment demand remains unchanged.
+- Equilibrium intersections are mathematically correct.
+- Reveal and reset work.
+
+Game 03:
+
+- Aggregate demand shifts left.
+- SRAS remains unchanged.
+- Equilibrium intersections are correct.
+- Reveal and reset work.
+
+Game 04:
+
+- 100/100 = 100%.
+- 100/80 = 125%.
+- 100/120 ≈ 83.33%.
+- Invalid inputs rejected.
+
+Game 05:
+
+- Round 1 persists into Round 2.
+- Both rounds persist during navigation.
+- Comparison chart is correct.
+- Zero votes handled.
+- Reset works.
+
+Game 06:
+
+- Correct sequence accepted.
+- Incorrect sequence receives feedback.
+- Shuffle works.
+- Reset works.
+- Feedback loop displayed correctly.
+
+Game 07:
+
+- No negative allocations.
+- Total cannot exceed 100.
+- Submission disabled below 100.
+- Submission succeeds at 100.
+- Comparison chart correct.
+- Reset works.
+
+Extended Quest:
+
+- Debt dynamics example produces approximately +18.96 percentage points.
+- New debt ratio approximately 168.96%.
+
+---
+
+# 46. PRESENTATION AND VISUAL TESTING
+
+Test:
+
+- Exploration Mode.
+- Presentation Mode.
+- Fullscreen.
+- Keyboard shortcuts.
+- Mission navigation.
+- Back and Next controls.
+- Game state persistence.
+- Session recovery.
+- Presenter Mode.
+- Bilingual script completeness.
+- Private notes visibility.
+- Opening video placeholder.
+- Local MP4 loading.
+- Video skip.
+- ThreeUI opening.
+- SYSTEM audio.
+- Caption synchronisation.
+- Audio cleanup.
+- No SYSTEM narration after Scene 01.
+
+Inspect all 28 scenes at:
+
+- 1920 × 1080.
+- 1366 × 768.
+- Representative tablet viewport.
+
+Check:
+
+- Text overflow.
+- Clipped charts.
+- Overlapping controls.
+- Incorrect alignment.
+- Typography.
+- Contrast.
+- Animation performance.
+- Fullscreen scaling.
+
+Verify that essential content fits the fullscreen viewport without uncontrolled vertical scrolling.
+
+Run applicable:
+
+- Type checking.
+- Linting.
+- Unit tests.
+- Browser tests.
+- Production build.
+
+Fix discovered defects.
+
+Do not treat successful compilation as proof of visual or functional quality.
+
+---
+
+# 47. DEPLOYMENT AND LOCAL LAUNCH
+
+Prepare the application for static deployment.
+
+Prefer a Vercel-compatible build where appropriate.
+
+Provide Vietnamese instructions for:
+
+- Installing dependencies.
+- Starting development.
+- Building production.
+- Previewing production.
+- Running offline.
+- Opening fullscreen.
+- Using Presenter Mode.
+- Replacing The Press Scramble video.
+- Restoring saved sessions.
+
+Do not deploy publicly without required permissions.
+
+Do not claim a live URL unless deployment actually succeeds.
+
+The application must remain usable locally without public deployment.
+
+---
+
+# 48. PROJECT PERSISTENCE — CRITICAL REQUIREMENT
+
+A previous implementation became inaccessible after the temporary working session was closed.
+
+Do not repeat this failure.
+
+Before completing the task:
+
+- Save the complete project source code.
+- Save all required local assets.
+- Save the production dist folder.
+- Save package.json.
+- Save the dependency lockfile.
+- Save the Vietnamese README.
+- Save technical test results.
+- Save academic verification notes.
+- Save video replacement instructions.
+
+Do not rely solely on:
+
+- A temporary browser preview.
+- A temporary download tab.
+- An unsaved workspace.
+- A localhost URL from an inaccessible environment.
+
+If an authorised GitHub repository is connected, save the project there using an appropriate branch or commit.
+
+Do not overwrite unrelated repository content.
+
+Do not publish the repository without permission.
+
+If GitHub is unavailable, preserve the project in a persistent downloadable artifact.
+
+Create a complete package named:
+
+MISSION_GREECE_FINAL.zip
+
+The ZIP must contain:
+
+- Complete application source.
+- Production dist folder.
+- Required visual assets.
+- Required audio assets.
+- Configuration files.
+- Dependency lockfile.
+- Vietnamese instructions.
+- Test results.
+- Academic verification notes.
+
+Do not include unnecessary node_modules folders, secrets or temporary caches.
+
+Verify that the ZIP exists and can be extracted.
+
+Provide an accessible download link.
+
+If artifact packaging or persistent storage is blocked, report the exact blocker before ending the task.
+
+Do not claim successful delivery without an accessible saved product.
+
+---
+
+# 49. FINAL DELIVERABLE
+
+Deliver ONE unified interactive presentation application:
+
+MISSION_GREECE
+
+Packaged as:
+
+MISSION_GREECE_FINAL.zip
+
+The final product must contain:
+
+- 28 cinematic presentation scenes.
+- Four independent economic missions.
+- Seven integrated games.
+- Eight correct game locations.
+- Immersive scroll-driven exploration.
+- Fullscreen live presentation.
+- Exact verified ThreeUI integration where available.
+- Original opening video placeholder.
+- Local MP4 insertion capability.
+- SYSTEM opening narration.
+- Synchronised progressive captions.
+- Accurate economic simulations.
+- Historical source references.
+- Bilingual Presenter Mode.
+- Extended Quest.
+- Session persistence.
+- Production build.
+- Offline launch instructions.
+
+Do not create separate PowerPoint, HTML game or Word deliverables.
+
+Internal code modules and required build files are allowed.
+
+The final ZIP is one complete application package.
+
+---
+
+# 50. FINAL RESPONSE FORMAT
+
+After completing implementation, provide a concise report in Vietnamese.
+
+Include:
+
+1. Application name.
+2. Accessible ZIP download.
+3. Saved project location.
+4. GitHub repository or branch if actually saved.
+5. How to launch the application.
+6. How to use fullscreen.
+7. How to use Presenter Mode.
+8. How to add The Press Scramble video later.
+9. Game integration status.
+10. ThreeUI integration status.
+11. Visual quality review.
+12. Test results.
+13. Offline operation status.
+14. Remaining technical limitations.
+15. Unresolved academic data.
+
+Clearly distinguish:
+
+- IMPLEMENTED.
+- TESTED AND PASSED.
+- IMPLEMENTED BUT NOT TESTED.
+- BLOCKED.
+
+Do not exaggerate completion.
+
+Do not claim that unavailable academic materials were inspected.
+
+Do not claim exact ThreeUI integration without verification.
+
+Do not claim successful deployment without an actual deployment.
+
+---
+
+# FINAL DIRECTIVE
+
+Build an immersive, visually extraordinary and academically rigorous interactive economic storytelling website.
+
+The result must not resemble a conventional PowerPoint presentation.
+
+The result must not resemble a generic financial dashboard.
+
+Use the supplied creative website video as the visual quality reference.
+
+Create cinematic compositions, expressive typography, meaningful motion, layered imagery and sophisticated interactions.
+
+Preserve the approved academic content.
+
+Integrate every game directly into its assigned scene.
+
+Keep the original Press Scramble video area empty until I provide the edited video.
+
+Use SYSTEM narration only during the opening.
+
+Allow the human presenter to control the remaining experience.
+
+Deliver one unified application.
+
+Save the complete project permanently.
+
+Provide the actual downloadable production package.
+
+Prioritise:
+
+VISUAL EXCELLENCE.
+
+CINEMATIC STORYTELLING.
+
+ACADEMIC ACCURACY.
+
+FUNCTIONAL INTERACTION.
+
+UNIFIED EXPERIENCE.
+
+PRESENTATION RELIABILITY.
+
+OFFLINE READINESS.
+
+PERSISTENT PROJECT DELIVERY.
+
+Do not merely explain what you intend to build.
+
+Do not stop at a prototype.
+
+Do not deliver another generic dashboard.
+
+Inspect.
+
+Design.
+
+Implement.
+
+Render.
+
+Test.
+
+Refine.
+
+Package.
+
+Deliver.
+
+BUILD THE COMPLETE EXPERIENCE.

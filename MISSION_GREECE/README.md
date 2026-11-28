@@ -1,21 +1,9 @@
-# MISSION GREECE
+# MISSION GREECE — V5
 
-One React + TypeScript interactive presentation: exactly 28 screens, seven games at eight locations, bilingual Presenter Mode, optional MP4 opening, and persistent classroom state.
+One immersive React/TypeScript application, 28 scenes, four independent missions, seven economic games and two shared-state experience modes: cinematic scroll exploration and scaled live presentation.
 
-Start with **HUONG_DAN_TIENG_VI.md** for offline launch, editing, video replacement and limitations. Source reference precedence is recorded in README_ACADEMIC.md; exact ThreeUI verification is recorded in THREEUI_VERIFICATION.md.
+Start with **HUONG_DAN_TIENG_VI.md**. Run the supplied production build offline using Python 3: `python3 serve.py` (Windows: START_WINDOWS.bat). For editing use `npm ci`, `npm run dev`, `npm run build`, `npm test`.
 
-```sh
-npm ci
-npm run dev
-npm test
-npm run build
-npm run preview
-```
+The local ZIP and GitHub project preserve source, assets, dist, references, tests and Vietnamese launch/video instructions beyond a temporary session.
 
-To run the supplied production build with no npm/network: `python3 serve.py` (Python 3 required).
-
-This repository and ZIP preserve the full project beyond any temporary browser tab. dist/ is the ready-to-serve production version; src/ is editable source; references/ contains the supplied materials. Do not call a silent fallback verified narration or a fully verified ThreeUI animation.
-
-
-## Cập nhật UplinkLoader nguyên gốc
-Cả ba source SHA-256 đã khớp; component gốc được tích hợp, thay opening dự phòng trước đây. Xem THREEUI_VERIFICATION.md và tests/uplink-report.json. Google Fonts trong iframe gốc cần Internet để giữ đúng Geist Mono; hiệu ứng vẫn chạy offline bằng font dự phòng của mã gốc. Audio SYSTEM vẫn chưa có. Những ghi chú cũ về thiếu CSS ThreeUI đã được thay thế bởi cập nhật này.
+Read V5_DESIGN_REVIEW.md for reference-video observations and per-scene compositions. Read QA_REPORT.md for actual tested limits. Opening contains exact hash-verified ThreeUI source; no approved SYSTEM audio is bundled. Original architectural artwork is labelled illustration. Academic verification flags remain visible.

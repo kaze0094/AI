@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Final contrast desktop scene24",
+    "pass": true,
+    "geometry": {
+      "source": 854.7579345703125,
+      "stage": 1017
+    }
+  },
+  {
+    "name": "Final contrast desktop scene27",
+    "pass": true,
+    "geometry": {
+      "source": 916.655029296875,
+      "stage": 1017
+    }
+  },
+  {
+    "name": "Final contrast laptop scene24",
+    "pass": true,
+    "geometry": {
+      "source": 580.5732421875,
+      "stage": 705
+    }
+  },
+  {
+    "name": "Final contrast laptop scene27",
+    "pass": true,
+    "geometry": {
+      "source": 601.9823608398438,
+      "stage": 705
+    }
+  },
+  {
+    "name": "Final contrast tablet scene24",
+    "pass": true,
+    "geometry": {
+      "source": 712.4693603515625,
+      "stage": 800
+    }
+  },
+  {
+    "name": "Final contrast tablet scene27",
+    "pass": true,
+    "geometry": {
+      "source": 715.873779296875,
+      "stage": 800
+    }
+  }
+]
