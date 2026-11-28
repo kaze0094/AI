@@ -1,5 +1,5 @@
 {
-  "started": "2026-11-28T14:57:20.015Z",
+  "started": "2026-11-28T15:09:44.494Z",
   "checks": [
     {
       "name": "Missing video Play gives accessible feedback",
@@ -273,5 +273,5 @@
     "Screenshots captured at all three sizes; automated geometry checks do not substitute for human visual inspection.",
     "Fullscreen tested only through API state in headless Chromium."
   ],
-  "finished": "2026-11-28T14:58:00.331Z"
+  "finished": "2026-11-28T15:10:24.697Z"
 }
