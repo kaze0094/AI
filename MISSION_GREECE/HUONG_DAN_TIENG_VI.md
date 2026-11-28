@@ -35,3 +35,7 @@ Bộ kiểm thử và kết quả thực tế được ghi trong QA_REPORT.md; c
 ## Kiểm thử lại trong phiên tương lai
 `npm test` chạy 10 kiểm thử công thức và registry. Muốn kiểm thử giao diện, chạy production server cổng 4173 rồi `npm run test:browser` (cần Chromium của Playwright; có thể cài trước bằng `npx playwright install chromium`). Ảnh gốc 84 màn hình được sinh trong tests/screenshots/ khi chạy lại, contact sheet và báo cáo đi cùng gói.
 GitHub theo lựa chọn của bạn: repository kaze0094/AI, thư mục MISSION_GREECE. Để tiếp tục chỉnh sửa, tải repository rồi mở thư mục này; không cần khôi phục tab cũ.
+
+
+## Cập nhật UplinkLoader nguyên gốc
+Cả ba source SHA-256 đã khớp; component gốc được tích hợp, thay opening dự phòng trước đây. Xem THREEUI_VERIFICATION.md và tests/uplink-report.json. Google Fonts trong iframe gốc cần Internet để giữ đúng Geist Mono; hiệu ứng vẫn chạy offline bằng font dự phòng của mã gốc. Audio SYSTEM vẫn chưa có. Những ghi chú cũ về thiếu CSS ThreeUI đã được thay thế bởi cập nhật này.

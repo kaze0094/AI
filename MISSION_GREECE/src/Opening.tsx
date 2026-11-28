@@ -1,5 +1,7 @@
 import {useEffect, useRef, useState} from 'react';
 import './opening.css';
+import { UplinkLoader } from '@designcodeio/threeui';
+import '@designcodeio/threeui/style.css';
 const briefing = [
  'Welcome, analysts.',
  'Your mission is to investigate the Greek debt crisis from 2009 to 2018.',
@@ -34,8 +36,7 @@ export function Opening({onStart}:{onStart:()=>void}){
    <div className="opening-controls"><button onClick={()=>{if(missing){setError('Choose the local MP4 file first, or skip the video.');return;}void video.current?.play().catch(()=>setError('Playback unavailable. Choose another MP4 or skip.'));}}>Play</button><button onClick={()=>video.current?.pause()}>Pause</button><button onClick={()=>setStage('uplink')}>Skip video</button><button onClick={()=>void fullscreen()}>Fullscreen</button><button aria-pressed={muted} onClick={()=>setMuted(!muted)}>{muted?'Unmute':'Mute'}</button><label className="video-file">Insert / replace MP4<input type="file" accept="video/mp4,video/*" onChange={e=>choose(e.target.files?.[0])}/></label></div>
    <p className="opening-note">No video is required to continue. For a permanent replacement, put your MP4 at <code>media/opening.mp4</code> in the deployed files. No rebuild is needed.</p>
   </>:stage==='uplink'?<>
-   <div className="uplink-fallback"><p>ECONOMIC INTELLIGENCE / SECURE CASE ACCESS</p><h1>SYSTEM READY</h1><div className="uplink-static-bar" role="img" aria-label="Case file ready"><i/></div><p>GREECE · 2009–2018</p><small>Accessible activation fallback · ThreeUI verification incomplete</small></div>
-   <p className="opening-note">The two retrieved UplinkLoader source files match the required hashes. The required shared stylesheet could not be retrieved, so this is a labelled fallback, not the original ThreeUI animation.</p>
+   <div className="shader-frame"><UplinkLoader /></div>
    <div className="opening-controls"><button onClick={()=>{setStage('briefing');setLine(briefing.length);}}>Start briefing</button><button onClick={()=>{setStage('briefing');setLine(briefing.length);}}>Skip intro</button></div>
   </>:<>
    <p className="opening-eyebrow">FOUR MISSIONS. ONE CRISIS. YOUR ECONOMIC DECISIONS.</p><h1>MISSION GREECE<span>The Road to Recovery</span></h1>

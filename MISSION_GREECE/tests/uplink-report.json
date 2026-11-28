@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "iframe",
+    "progress",
+    "100 percent",
+    "cycle reset",
+    "briefing unmount",
+    "H02",
+    "no runtime errors",
+    "external network blocked"
+  ],
+  "offlineFont": "system monospace fallback"
+}

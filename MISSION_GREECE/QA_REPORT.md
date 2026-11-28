@@ -23,3 +23,7 @@
 - Fullscreen được thử trong Chromium headless, chưa kiểm thử máy chiếu, Safari/iOS, thiết bị chạm thật hoặc trình đọc màn hình.
 - Ảnh responsive hỗ trợ đánh giá bố cục, không chứng minh mọi trạng thái game và mọi độ dài nội dung đều hoàn hảo.
 - A04/A05/D05 giữ cảnh báo số liệu chờ xác minh, không thay vintage âm thầm.
+
+
+## Cập nhật UplinkLoader nguyên gốc
+Cả ba source SHA-256 đã khớp; component gốc được tích hợp, thay opening dự phòng trước đây. Xem THREEUI_VERIFICATION.md và tests/uplink-report.json. Google Fonts trong iframe gốc cần Internet để giữ đúng Geist Mono; hiệu ứng vẫn chạy offline bằng font dự phòng của mã gốc. Audio SYSTEM vẫn chưa có. Những ghi chú cũ về thiếu CSS ThreeUI đã được thay thế bởi cập nhật này.

@@ -1,12 +1,9 @@
-# ThreeUI integration verification
+# ThreeUI — exact source verified and integrated
 
-Retrieved complete source from MengTo/threeui main via GitHub, 2026-11-28.
-- src/vendor/UplinkLoader.tsx SHA-256: 763a8ed26e854ad8331bdc530d9fb1570c81d659ca9bc97e3f26f89b0d2ecb67 (matches V4.0).
-- src/vendor/uplink-loader.html SHA-256: f73bb2963501b88b1642bd94aca10d20d778f0881f70b71a30c7267a73f9b969 (matches V4.0).
-- Required src/shaders/threeui.css: GitHub 404; source-code endpoint unavailable through web tool. Required hash could not be verified.
+The complete three-file bundle supplied by the user was extracted without changing contents. All three SHA-256 hashes match the registered values; see tests/uplink-hashes.json. Files retain registered paths in src/shaders/.
 
-V4.0 explicitly requires stopping exact integration when a required source cannot be retrieved. Accordingly the application displays a clearly labelled, minimal accessible activation fallback. The original verified component files are retained for future restoration, but are NOT imported/rendered. Do not claim the fallback is the authored ThreeUI animation.
+Opening.tsx uses the exact configured imports and <UplinkLoader /> without extra props. Vite and TypeScript aliases resolve @designcodeio/threeui and its style.css to these verified local sources, not an unverified npm release. The authored sandboxed iframe, inline HTML/CSS/JS, motion and reset sequence are unchanged. Shared CSS font fragment-mono.woff2 is included with font license notes.
 
-Dependency inspection: component imports React useState/CSSProperties and a raw local HTML document, rendering an allow-scripts sandboxed iframe. Its HTML contains embedded CSS/JavaScript and Google Fonts links (Geist Mono). Those remote font links are another offline constraint to resolve if exact integration is restored. Current fallback makes no font/network requests.
+The source iframe requests Geist Mono through Google Fonts. Those original URLs remain unchanged to preserve exact source. Offline, the authored system monospace fallback renders; exact Google Font appearance is not guaranteed without Internet. Browser testing blocks external network and checks actual progress, 100%, cycle reset, and clean removal on proceeding to briefing.
 
-SYSTEM: no audio generation tool or approved prerecorded audio was supplied. The application uses approved full text with manual line reveals and explicitly labels this as a silent accessible briefing. No false timing synchronisation, no automated narration after Slide 01.
+The previous missing-CSS fallback is no longer used. No replacement footage or SYSTEM audio was generated. Silent briefing and the optional MP4 remain as before.
