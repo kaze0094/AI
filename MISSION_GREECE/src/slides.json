@@ -1,0 +1,1507 @@
+[
+  {
+    "id": "H01",
+    "title": "SYSTEM ACTIVATION",
+    "label": "FICTIONAL BRIEFING",
+    "seconds": 155,
+    "q": "THE ROAD TO RECOVERY",
+    "c": [
+      [
+        "2009–2018",
+        "An economic intelligence mission"
+      ],
+      [
+        "YOUR ROLE",
+        "Investigate • decide • explain"
+      ]
+    ],
+    "en": "Our mission is clear. We will use real evidence and economic theory, and we will distinguish classroom scenarios from historical facts. Let us examine the first warning signs.",
+    "vi": "Nhiệm vụ đã rõ. Chúng ta sẽ dùng bằng chứng thực tế và lý thuyết kinh tế, đồng thời phân biệt tình huống giả định với sự kiện lịch sử. Hãy xem các dấu hiệu cảnh báo đầu tiên.",
+    "src": "Intro scenario; EC 2017",
+    "ask_en": "",
+    "ask_vi": "",
+    "scriptEn": "Our mission is clear. We will use real evidence and economic theory, and we will distinguish classroom scenarios from historical facts. Let us examine the first warning signs.",
+    "scriptVi": "Nhiệm vụ đã rõ. Chúng ta sẽ dùng bằng chứng thực tế và lý thuyết kinh tế, đồng thời phân biệt tình huống giả định với sự kiện lịch sử. Hãy xem các dấu hiệu cảnh báo đầu tiên.",
+    "controls": "Chuyển sang H02.",
+    "number": 1,
+    "mission": "H",
+    "source": "Intro scenario; EC 2017",
+    "expectedAnswer": "Our mission is clear. We will use real evidence and economic theory, and we will distinguish classroom scenarios from historical facts. Let us examine the first warning signs.",
+    "previous": null,
+    "next": "H02",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  H01   •   FICTIONAL BRIEFING",
+      "01 / 28",
+      "MISSION GREECE",
+      "THE ROAD TO RECOVERY",
+      "2009 — 2018",
+      "An economic intelligence mission",
+      "Investigate. Decide. Explain.",
+      "CASE",
+      "2009 / 18",
+      "Intro scenario; EC 2017",
+      "NEXT"
+    ],
+    "originalTitle": "MISSION GREECE",
+    "systemEn": "Welcome, analysts. Your mission is to investigate the Greek debt crisis from 2009 to 2018. Choose the assigned mission: the roots, the rescue, the risks, or the way out. Everyone must predict, discuss and explain. Use historical evidence and economic models to defend your conclusion. This is a fictional briefing about a real historical crisis. Your mission starts now.",
+    "systemVi": "Chào mừng các nhà phân tích. Nhiệm vụ của các bạn là điều tra cuộc khủng hoảng nợ Hy Lạp từ năm 2009 đến 2018. Chọn nhiệm vụ được giao: nguyên nhân, cứu trợ, rủi ro hoặc lối thoát. Mọi người đều phải dự đoán, thảo luận và giải thích. Hãy sử dụng bằng chứng lịch sử và mô hình kinh tế để bảo vệ kết luận. Đây là lời giao nhiệm vụ giả định về một cuộc khủng hoảng có thật. Nhiệm vụ bắt đầu ngay bây giờ.",
+    "openingUpdate": "The Press Scramble: empty 16:9 video placeholder; do not use legacy embedded video; local MP4 selection without rebuild; video ends/skips into loader and SYSTEM briefing."
+  },
+  {
+    "id": "H02",
+    "title": "THE FIRST WARNING",
+    "label": "HISTORICAL EVIDENCE",
+    "seconds": 65,
+    "q": "Which number best explains the crisis?",
+    "c": [
+      [
+        "15.1%",
+        "Budget deficit / GDP, 2009"
+      ],
+      [
+        "126.7%",
+        "Debt / GDP, 2009"
+      ],
+      [
+        "27.5%",
+        "Unemployment, 2013"
+      ]
+    ],
+    "en": "Each tells a different story: the deficit is a flow, debt is a stock, and unemployment reflects the real economy. We need all three to understand the crisis.",
+    "vi": "Thâm hụt là dòng, nợ là lượng tích lũy, thất nghiệp phản ánh nền kinh tế thực. Cần cả ba để hiểu khủng hoảng.",
+    "src": "EC 2017 §1.3.1; ECA 2017 §130",
+    "ask_en": "Look at these three numbers. Which one would you investigate first? Raise your hand for one and tell us why.",
+    "ask_vi": "Hãy nhìn ba con số. Bạn muốn điều tra chỉ số nào trước? Giơ tay chọn một chỉ số và giải thích.",
+    "scriptEn": "Look at these three numbers. Which one would you investigate first? Raise your hand for one and tell us why.\n\n[Wait for responses / reveal when ready.]\n\nEach tells a different story: the deficit is a flow, debt is a stock, and unemployment reflects the real economy. We need all three to understand the crisis.",
+    "scriptVi": "Hãy nhìn ba con số. Bạn muốn điều tra chỉ số nào trước? Giơ tay chọn một chỉ số và giải thích.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nThâm hụt là dòng, nợ là lượng tích lũy, thất nghiệp phản ánh nền kinh tế thực. Cần cả ba để hiểu khủng hoảng.",
+    "controls": "Chuyển sang H03.",
+    "number": 2,
+    "mission": "H",
+    "source": "EC 2017 §1.3.1; ECA 2017 §130",
+    "expectedAnswer": "Each tells a different story: the deficit is a flow, debt is a stock, and unemployment reflects the real economy. We need all three to understand the crisis.",
+    "previous": "H01",
+    "next": "H03",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  H02   •   HISTORICAL EVIDENCE",
+      "02 / 28",
+      "THE FIRST WARNING",
+      "Which number best explains the crisis?",
+      "15.1%",
+      "Budget deficit / GDP, 2009",
+      "126.7%",
+      "Debt / GDP, 2009",
+      "27.5%",
+      "Unemployment, 2013",
+      "EC 2017 §1.3.1; ECA 2017 §130",
+      "HUB",
+      "BACK",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "H03",
+    "title": "MISSION CONTROL",
+    "label": "CHOOSE YOUR QUEST",
+    "seconds": 65,
+    "q": "Four guiding questions. Choose the assigned mission.",
+    "c": [
+      [
+        "A / THE ROOTS",
+        "What caused the crisis?"
+      ],
+      [
+        "B / THE RESCUE",
+        "How did bailouts work, and did they succeed?"
+      ],
+      [
+        "C / THE RISKS",
+        "Why is high public debt dangerous?"
+      ],
+      [
+        "D / THE WAY OUT",
+        "How can countries reduce debt problems?"
+      ]
+    ],
+    "en": "Our four missions are independent but connected. Choose the assigned question. In each mission, everyone predicts, a few people explain, and we conclude using economics.",
+    "vi": "Bốn nhiệm vụ độc lập nhưng liên kết. Chọn câu hỏi được giao. Mỗi nhiệm vụ gồm dự đoán, giải thích và chốt kiến thức kinh tế.",
+    "src": "Guiding questions; approved blueprint",
+    "ask_en": "Here are our four guiding questions. Today we will focus on the mission assigned to our group.",
+    "ask_vi": "Đây là bốn câu hỏi định hướng. Hôm nay chúng ta tập trung vào nhiệm vụ được giao.",
+    "scriptEn": "Here are our four guiding questions. Today we will focus on the mission assigned to our group.\n\n[Wait for responses / reveal when ready.]\n\nOur four missions are independent but connected. Choose the assigned question. In each mission, everyone predicts, a few people explain, and we conclude using economics.",
+    "scriptVi": "Đây là bốn câu hỏi định hướng. Hôm nay chúng ta tập trung vào nhiệm vụ được giao.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nBốn nhiệm vụ độc lập nhưng liên kết. Chọn câu hỏi được giao. Mỗi nhiệm vụ gồm dự đoán, giải thích và chốt kiến thức kinh tế.",
+    "controls": "Chọn nhiệm vụ được giao A/B/C/D.",
+    "number": 3,
+    "mission": "H",
+    "source": "Guiding questions; approved blueprint",
+    "expectedAnswer": "Our four missions are independent but connected. Choose the assigned question. In each mission, everyone predicts, a few people explain, and we conclude using economics.",
+    "previous": "H02",
+    "next": "A01",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  H03   •   CHOOSE YOUR QUEST",
+      "03 / 28",
+      "MISSION CONTROL",
+      "Four guiding questions. Choose the assigned mission.",
+      "A / THE ROOTS",
+      "What caused the crisis?",
+      "B / THE RESCUE",
+      "How did bailouts work, and did they succeed?",
+      "C / THE RISKS",
+      "Why is high public debt dangerous?",
+      "D / THE WAY OUT",
+      "How can countries reduce debt problems?",
+      "Guiding questions; approved blueprint",
+      "HUB",
+      "BACK",
+      "FINISH"
+    ]
+  },
+  {
+    "id": "A01",
+    "title": "OPEN THE CRISIS FILE",
+    "label": "MISSION A / BRIEFING",
+    "seconds": 55,
+    "q": "What made Greece vulnerable?",
+    "c": [
+      [
+        "FISCAL",
+        "Persistent deficits"
+      ],
+      [
+        "EXTERNAL",
+        "Dependence on financing"
+      ],
+      [
+        "COMPETITIVENESS",
+        "Rising relative costs"
+      ],
+      [
+        "EURO AREA",
+        "Limited national policy tools"
+      ]
+    ],
+    "en": "No single factor explains the crisis. Fiscal and external imbalances interacted with weak competitiveness and euro-area constraints. The global crisis exposed these vulnerabilities.",
+    "vi": "Không có nguyên nhân đơn lẻ. Mất cân đối tài khóa, đối ngoại, năng lực cạnh tranh và ràng buộc đồng euro tương tác; khủng hoảng toàn cầu bộc lộ các điểm yếu.",
+    "src": "EC 2017; IMF 2019",
+    "ask_en": "What made Greece vulnerable? Choose one of the four possible causes.",
+    "ask_vi": "Điều gì khiến Hy Lạp dễ tổn thương? Hãy chọn một trong bốn nguyên nhân.",
+    "scriptEn": "What made Greece vulnerable? Choose one of the four possible causes.\n\n[Wait for responses / reveal when ready.]\n\nNo single factor explains the crisis. Fiscal and external imbalances interacted with weak competitiveness and euro-area constraints. The global crisis exposed these vulnerabilities.",
+    "scriptVi": "Điều gì khiến Hy Lạp dễ tổn thương? Hãy chọn một trong bốn nguyên nhân.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nKhông có nguyên nhân đơn lẻ. Mất cân đối tài khóa, đối ngoại, năng lực cạnh tranh và ràng buộc đồng euro tương tác; khủng hoảng toàn cầu bộc lộ các điểm yếu.",
+    "controls": "Chuyển sang A02.",
+    "number": 4,
+    "mission": "A",
+    "source": "EC 2017; IMF 2019",
+    "expectedAnswer": "No single factor explains the crisis. Fiscal and external imbalances interacted with weak competitiveness and euro-area constraints. The global crisis exposed these vulnerabilities.",
+    "previous": "H03",
+    "next": "A02",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  A01   •   MISSION A / BRIEFING",
+      "04 / 28",
+      "OPEN THE CRISIS FILE",
+      "What made Greece vulnerable?",
+      "FISCAL",
+      "Persistent deficits",
+      "EXTERNAL",
+      "Dependence on financing",
+      "COMPETITIVENESS",
+      "Rising relative costs",
+      "EURO AREA",
+      "Limited national policy tools",
+      "EC 2017; IMF 2019",
+      "HUB",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "A02",
+    "title": "FOUR PIECES OF EVIDENCE",
+    "label": "HISTORICAL EVIDENCE",
+    "seconds": 105,
+    "q": "Choose a file to investigate.",
+    "c": [
+      [
+        "FISCAL",
+        "15.1% deficit / GDP (2009)"
+      ],
+      [
+        "EXTERNAL",
+        "≈11% current account deficit (2009)"
+      ],
+      [
+        "COSTS",
+        "+50% Greece vs +20% euro area, 2001–09"
+      ],
+      [
+        "CURRENCY",
+        "No independent national monetary policy"
+      ]
+    ],
+    "en": "Weak tax administration and spending pressures contributed to fiscal imbalances; the current account deficit required external financing. Unit labour costs rose faster than in the euro area. Greece could not independently devalue its currency. These weaknesses reinforced each other.",
+    "vi": "Thu thuế yếu và áp lực chi tiêu; thâm hụt vãng lai cần vốn nước ngoài. Chi phí lao động đơn vị tăng nhanh hơn khu vực euro. Hy Lạp không thể tự phá giá đồng tiền. Các điểm yếu tác động qua lại.",
+    "src": "EC 2017; IMF 2019, Selected Issues pp.3–4",
+    "ask_en": "Which evidence file should we open first? As we open all four, look for a connection between them.",
+    "ask_vi": "Chúng ta nên mở hồ sơ nào trước? Khi mở đủ bốn hồ sơ, hãy tìm mối liên hệ giữa chúng.",
+    "scriptEn": "Which evidence file should we open first? As we open all four, look for a connection between them.\n\n[Wait for responses / reveal when ready.]\n\nWeak tax administration and spending pressures contributed to fiscal imbalances; the current account deficit required external financing. Unit labour costs rose faster than in the euro area. Greece could not independently devalue its currency. These weaknesses reinforced each other.",
+    "scriptVi": "Chúng ta nên mở hồ sơ nào trước? Khi mở đủ bốn hồ sơ, hãy tìm mối liên hệ giữa chúng.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nThu thuế yếu và áp lực chi tiêu; thâm hụt vãng lai cần vốn nước ngoài. Chi phí lao động đơn vị tăng nhanh hơn khu vực euro. Hy Lạp không thể tự phá giá đồng tiền. Các điểm yếu tác động qua lại.",
+    "controls": "Chuyển sang A03.",
+    "number": 5,
+    "mission": "A",
+    "source": "EC 2017; IMF 2019, Selected Issues pp.3–4",
+    "expectedAnswer": "Weak tax administration and spending pressures contributed to fiscal imbalances; the current account deficit required external financing. Unit labour costs rose faster than in the euro area. Greece could not independently devalue its currency. These weaknesses reinforced each other.",
+    "previous": "A01",
+    "next": "A03",
+    "game": 1,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  A02   •   HISTORICAL EVIDENCE",
+      "05 / 28",
+      "FOUR PIECES OF EVIDENCE",
+      "Choose a file to investigate.",
+      "FISCAL",
+      "15.1% deficit / GDP (2009)",
+      "EXTERNAL",
+      "≈11% current account deficit (2009)",
+      "COSTS",
+      "+50% Greece vs +20% euro area, 2001–09",
+      "CURRENCY",
+      "No independent national monetary policy",
+      "EC 2017; IMF 2019, Selected Issues pp.3–4",
+      "HUB",
+      "BACK",
+      "NEXT",
+      "CHÈN GAME 1 | Mở hồ sơ điều tra"
+    ]
+  },
+  {
+    "id": "A03",
+    "title": "LOANABLE FUNDS CHALLENGE",
+    "label": "ECONOMIC MODEL",
+    "seconds": 110,
+    "q": "If national saving falls, what happens to r?",
+    "c": [
+      [
+        "SAVING",
+        "S = S private + (T − G)"
+      ],
+      [
+        "PREDICT",
+        "A. rises   B. falls   C. unchanged"
+      ]
+    ],
+    "en": "In a closed economy, if private saving does not fully offset a fall in public saving, national saving falls. The vertical saving curve moves left. With investment demand unchanged, the real interest rate rises and investment falls. This is crowding out under model assumptions, not a direct empirical estimate for Greece.",
+    "vi": "Trong nền kinh tế đóng, tiết kiệm tư nhân không bù đủ tiết kiệm công giảm thì tiết kiệm quốc gia giảm. Đường cung dịch trái, lãi suất thực tăng và đầu tư giảm. Đây là lấn át theo giả định mô hình, không phải ước lượng thực nghiệm ở Hy Lạp.",
+    "src": "Course Ch.1",
+    "ask_en": "If national saving falls, will the real interest rate rise, fall or stay unchanged? Vote before we reveal the shift.",
+    "ask_vi": "Nếu tiết kiệm quốc gia giảm, lãi suất thực tăng, giảm hay không đổi? Bình chọn trước khi xem đồ thị dịch chuyển.",
+    "scriptEn": "If national saving falls, will the real interest rate rise, fall or stay unchanged? Vote before we reveal the shift.\n\n[Wait for responses / reveal when ready.]\n\nIn a closed economy, if private saving does not fully offset a fall in public saving, national saving falls. The vertical saving curve moves left. With investment demand unchanged, the real interest rate rises and investment falls. This is crowding out under model assumptions, not a direct empirical estimate for Greece.",
+    "scriptVi": "Nếu tiết kiệm quốc gia giảm, lãi suất thực tăng, giảm hay không đổi? Bình chọn trước khi xem đồ thị dịch chuyển.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nTrong nền kinh tế đóng, tiết kiệm tư nhân không bù đủ tiết kiệm công giảm thì tiết kiệm quốc gia giảm. Đường cung dịch trái, lãi suất thực tăng và đầu tư giảm. Đây là lấn át theo giả định mô hình, không phải ước lượng thực nghiệm ở Hy Lạp.",
+    "controls": "Mở mô phỏng ngay trong HTML, không mở tab mới. Chuyển sang A04.",
+    "number": 6,
+    "mission": "A",
+    "source": "Course Ch.1",
+    "expectedAnswer": "In a closed economy, if private saving does not fully offset a fall in public saving, national saving falls. The vertical saving curve moves left. With investment demand unchanged, the real interest rate rises and investment falls. This is crowding out under model assumptions, not a direct empirical estimate for Greece.",
+    "previous": "A02",
+    "next": "A04",
+    "game": 2,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  A03   •   ECONOMIC MODEL",
+      "06 / 28",
+      "LOANABLE FUNDS CHALLENGE",
+      "If national saving falls, what happens to r?",
+      "Real interest rate",
+      "Loanable funds",
+      "E₁",
+      "E₂",
+      "S₁",
+      "S₂",
+      "I",
+      "SAVING",
+      "S = S private + (T − G)",
+      "PREDICT",
+      "A. rises   B. falls   C. unchanged",
+      "Course Ch.1",
+      "HUB",
+      "BACK",
+      "NEXT",
+      "CHÈN GAME 2 | Mô phỏng thị trường vốn vay"
+    ]
+  },
+  {
+    "id": "A04",
+    "title": "INVESTMENT REALITY CHECK",
+    "label": "EVIDENCE / CHECK",
+    "seconds": 70,
+    "q": "Does weaker investment prove crowding out?",
+    "c": [
+      [
+        "2007",
+        "26.7%* of GDP"
+      ],
+      [
+        "2013",
+        "12.1%* of GDP"
+      ]
+    ],
+    "en": "These draft figures compare gross capital formation, not private investment alone. The decline does not prove government borrowing caused it: recession, credit constraints and confidence also mattered. The exact WDI values remain flagged for vintage verification; our conclusion is qualitative.",
+    "vi": "Bản gốc so sánh tổng vốn hình thành, không chỉ đầu tư tư nhân. Suy giảm không chứng minh vay nợ là nguyên nhân duy nhất; suy thoái, tín dụng và niềm tin cũng ảnh hưởng. Hai số WDI chưa chốt phiên bản; kết luận của chúng ta là định tính.",
+    "src": "*V2.1 / WDI NE.GDI.TOTL.ZS: pending",
+    "ask_en": "True or false: falling investment proves that government borrowing crowded it out.",
+    "ask_vi": "Đúng hay sai: đầu tư giảm chứng minh vay nợ của Chính phủ đã lấn át đầu tư.",
+    "scriptEn": "True or false: falling investment proves that government borrowing crowded it out.\n\n[Wait for responses / reveal when ready.]\n\nThese draft figures compare gross capital formation, not private investment alone. The decline does not prove government borrowing caused it: recession, credit constraints and confidence also mattered. The exact WDI values remain flagged for vintage verification; our conclusion is qualitative.",
+    "scriptVi": "Đúng hay sai: đầu tư giảm chứng minh vay nợ của Chính phủ đã lấn át đầu tư.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nBản gốc so sánh tổng vốn hình thành, không chỉ đầu tư tư nhân. Suy giảm không chứng minh vay nợ là nguyên nhân duy nhất; suy thoái, tín dụng và niềm tin cũng ảnh hưởng. Hai số WDI chưa chốt phiên bản; kết luận của chúng ta là định tính.",
+    "controls": "Chuyển sang A05.",
+    "number": 7,
+    "mission": "A",
+    "source": "*V2.1 / WDI NE.GDI.TOTL.ZS: pending",
+    "expectedAnswer": "These draft figures compare gross capital formation, not private investment alone. The decline does not prove government borrowing caused it: recession, credit constraints and confidence also mattered. The exact WDI values remain flagged for vintage verification; our conclusion is qualitative.",
+    "previous": "A03",
+    "next": "A05",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  A04   •   EVIDENCE / CHECK",
+      "07 / 28",
+      "INVESTMENT REALITY CHECK",
+      "Does weaker investment prove crowding out?",
+      "2007",
+      "26.7%* of GDP",
+      "2013",
+      "12.1%* of GDP",
+      "*V2.1 / WDI NE.GDI.TOTL.ZS: pending",
+      "HUB",
+      "BACK",
+      "NEXT"
+    ],
+    "warning": "SOURCE VINTAGE UNRESOLVED — *V2.1 / WDI NE.GDI.TOTL.ZS: pending"
+  },
+  {
+    "id": "A05",
+    "title": "FOLLOW THE FOREIGN CAPITAL",
+    "label": "ECONOMIC MODEL / DATA CHECK",
+    "seconds": 100,
+    "q": "Calculate net exports. Why is CA different?",
+    "c": [
+      [
+        "EXPORTS",
+        "18.7%* of GDP"
+      ],
+      [
+        "IMPORTS",
+        "27.6%* of GDP"
+      ],
+      [
+        "ACCOUNTING",
+        "CA = S − I"
+      ]
+    ],
+    "en": "Using the draft values as a calculation exercise, NX equals minus 8.9 percent of GDP. Current account also includes net primary and secondary income; IMF reports a deficit around 11 percent. In the simplified model NX equals S minus I; in full accounting CA equals S minus I. Foreign financing supported the imbalance. Exact trade shares are pending source-vintage verification.",
+    "vi": "Dùng số bản gốc để tính NX = −8,9% GDP. CA còn gồm thu nhập sơ cấp và thứ cấp ròng; IMF ghi nhận thâm hụt khoảng 11%. NX = S − I trong mô hình đơn giản; CA = S − I trong hạch toán đầy đủ. Tỷ trọng xuất nhập khẩu cần kiểm tra phiên bản.",
+    "src": "IMF 2019; *V2.1 WDI NE.EXP.GNFS.ZS / NE.IMP.GNFS.ZS pending",
+    "ask_en": "Subtract imports from exports using the draft figures on screen. What is net exports as a share of GDP?",
+    "ask_vi": "Dùng số liệu bản gốc trên màn hình, lấy xuất khẩu trừ nhập khẩu. Xuất khẩu ròng chiếm bao nhiêu phần trăm GDP?",
+    "scriptEn": "Subtract imports from exports using the draft figures on screen. What is net exports as a share of GDP?\n\n[Wait for responses / reveal when ready.]\n\nUsing the draft values as a calculation exercise, NX equals minus 8.9 percent of GDP. Current account also includes net primary and secondary income; IMF reports a deficit around 11 percent. In the simplified model NX equals S minus I; in full accounting CA equals S minus I. Foreign financing supported the imbalance. Exact trade shares are pending source-vintage verification.",
+    "scriptVi": "Dùng số liệu bản gốc trên màn hình, lấy xuất khẩu trừ nhập khẩu. Xuất khẩu ròng chiếm bao nhiêu phần trăm GDP?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nDùng số bản gốc để tính NX = −8,9% GDP. CA còn gồm thu nhập sơ cấp và thứ cấp ròng; IMF ghi nhận thâm hụt khoảng 11%. NX = S − I trong mô hình đơn giản; CA = S − I trong hạch toán đầy đủ. Tỷ trọng xuất nhập khẩu cần kiểm tra phiên bản.",
+    "controls": "Chuyển sang A06.",
+    "number": 8,
+    "mission": "A",
+    "source": "IMF 2019; *V2.1 WDI NE.EXP.GNFS.ZS / NE.IMP.GNFS.ZS pending",
+    "expectedAnswer": "Using the draft values as a calculation exercise, NX equals minus 8.9 percent of GDP. Current account also includes net primary and secondary income; IMF reports a deficit around 11 percent. In the simplified model NX equals S minus I; in full accounting CA equals S minus I. Foreign financing supported the imbalance. Exact trade shares are pending source-vintage verification.",
+    "previous": "A04",
+    "next": "A06",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  A05   •   ECONOMIC MODEL / DATA CHECK",
+      "08 / 28",
+      "FOLLOW THE FOREIGN CAPITAL",
+      "Calculate net exports. Why is CA different?",
+      "EXPORTS",
+      "18.7%* of GDP",
+      "IMPORTS",
+      "27.6%* of GDP",
+      "ACCOUNTING",
+      "CA = S − I",
+      "IMF 2019; *V2.1 WDI NE.EXP.GNFS.ZS / NE.IMP.GNFS.ZS pending",
+      "HUB",
+      "BACK",
+      "NEXT"
+    ],
+    "warning": "SOURCE VINTAGE UNRESOLVED — IMF 2019; *V2.1 WDI NE.EXP.GNFS.ZS / NE.IMP.GNFS.ZS pending"
+  },
+  {
+    "id": "A06",
+    "title": "THE SUDDEN STOP & VERDICT",
+    "label": "MISSION A / CONCLUSION",
+    "seconds": 85,
+    "q": "Why did foreign financing become a vulnerability?",
+    "c": [
+      [
+        "IS",
+        "Goods market"
+      ],
+      [
+        "LM",
+        "Money market"
+      ],
+      [
+        "BP",
+        "External balance"
+      ]
+    ],
+    "en": "IS–LM–BP links the three markets. We use it as an analytical framework, not a complete model of a euro member. When confidence fell, financing became difficult. Greece could not independently set monetary policy or devalue. The root cause was interacting imbalances, exposed by the sudden stop.",
+    "vi": "IS–LM–BP liên kết ba thị trường, chỉ dùng như khung phân tích, không mô tả đầy đủ thành viên Eurozone. Niềm tin giảm làm tài trợ khó khăn. Hy Lạp không tự quyết tiền tệ hoặc phá giá. Nguyên nhân là các mất cân đối tương tác, bộc lộ khi vốn dừng đột ngột.",
+    "src": "Course Ch.2,9; IMF 2014/151",
+    "ask_en": "What happens when investors stop providing new financing? Can Greece independently devalue its currency?",
+    "ask_vi": "Điều gì xảy ra khi nhà đầu tư ngừng cấp vốn mới? Hy Lạp có thể tự phá giá đồng tiền không?",
+    "scriptEn": "What happens when investors stop providing new financing? Can Greece independently devalue its currency?\n\n[Wait for responses / reveal when ready.]\n\nIS–LM–BP links the three markets. We use it as an analytical framework, not a complete model of a euro member. When confidence fell, financing became difficult. Greece could not independently set monetary policy or devalue. The root cause was interacting imbalances, exposed by the sudden stop.",
+    "scriptVi": "Điều gì xảy ra khi nhà đầu tư ngừng cấp vốn mới? Hy Lạp có thể tự phá giá đồng tiền không?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nIS–LM–BP liên kết ba thị trường, chỉ dùng như khung phân tích, không mô tả đầy đủ thành viên Eurozone. Niềm tin giảm làm tài trợ khó khăn. Hy Lạp không tự quyết tiền tệ hoặc phá giá. Nguyên nhân là các mất cân đối tương tác, bộc lộ khi vốn dừng đột ngột.",
+    "controls": "Về H03 nếu cần nhiệm vụ khác; nếu không, chọn Final Verdict (END).",
+    "number": 9,
+    "mission": "A",
+    "source": "Course Ch.2,9; IMF 2014/151",
+    "expectedAnswer": "IS–LM–BP links the three markets. We use it as an analytical framework, not a complete model of a euro member. When confidence fell, financing became difficult. Greece could not independently set monetary policy or devalue. The root cause was interacting imbalances, exposed by the sudden stop.",
+    "previous": "A05",
+    "next": "H03",
+    "game": null,
+    "isMissionFinal": true,
+    "pptText": [
+      "MISSION GREECE  /  A06   •   MISSION A / CONCLUSION",
+      "09 / 28",
+      "THE SUDDEN STOP & VERDICT",
+      "Why did foreign financing become a vulnerability?",
+      "IS",
+      "Goods market",
+      "LM",
+      "Money market",
+      "BP",
+      "External balance",
+      "Course Ch.2,9; IMF 2014/151",
+      "HUB",
+      "BACK",
+      "FINISH",
+      "ACHIEVEMENT UNLOCKED  /  ECONOMIC INVESTIGATOR"
+    ]
+  },
+  {
+    "id": "B01",
+    "title": "EMERGENCY FINANCING",
+    "label": "MISSION B / BRIEFING",
+    "seconds": 70,
+    "q": "What can rescue loans achieve immediately?",
+    "c": [
+      [
+        "A",
+        "Cover urgent payments"
+      ],
+      [
+        "B",
+        "Guarantee instant recovery"
+      ],
+      [
+        "C",
+        "Eliminate all debt"
+      ]
+    ],
+    "en": "Answer A. Liquidity is the ability to meet immediate payments. Solvency concerns meeting obligations over time. Conditional loans buy time and can support adjustment, but cannot guarantee recovery or erase debt.",
+    "vi": "Đáp án A. Thanh khoản là khả năng thanh toán trước mắt; khả năng trả nợ dài hạn là vấn đề khác. Vay có điều kiện tạo thời gian điều chỉnh nhưng không bảo đảm phục hồi hoặc xóa nợ.",
+    "src": "ESM explainer",
+    "ask_en": "Choose A, B or C. What can emergency rescue loans achieve immediately?",
+    "ask_vi": "Chọn A, B hoặc C. Khoản vay cứu trợ khẩn cấp có thể đạt được điều gì ngay lập tức?",
+    "scriptEn": "Choose A, B or C. What can emergency rescue loans achieve immediately?\n\n[Wait for responses / reveal when ready.]\n\nAnswer A. Liquidity is the ability to meet immediate payments. Solvency concerns meeting obligations over time. Conditional loans buy time and can support adjustment, but cannot guarantee recovery or erase debt.",
+    "scriptVi": "Chọn A, B hoặc C. Khoản vay cứu trợ khẩn cấp có thể đạt được điều gì ngay lập tức?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nĐáp án A. Thanh khoản là khả năng thanh toán trước mắt; khả năng trả nợ dài hạn là vấn đề khác. Vay có điều kiện tạo thời gian điều chỉnh nhưng không bảo đảm phục hồi hoặc xóa nợ.",
+    "controls": "Chuyển sang B02.",
+    "number": 10,
+    "mission": "B",
+    "source": "ESM explainer",
+    "expectedAnswer": "Answer A. Liquidity is the ability to meet immediate payments. Solvency concerns meeting obligations over time. Conditional loans buy time and can support adjustment, but cannot guarantee recovery or erase debt.",
+    "previous": "A06",
+    "next": "B02",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  B01   •   MISSION B / BRIEFING",
+      "10 / 28",
+      "EMERGENCY FINANCING",
+      "What can rescue loans achieve immediately?",
+      "A",
+      "Cover urgent payments",
+      "B",
+      "Guarantee instant recovery",
+      "C",
+      "Eliminate all debt",
+      "ESM explainer",
+      "HUB",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "B02",
+    "title": "THREE RESCUE FILES",
+    "label": "HISTORICAL EVIDENCE",
+    "seconds": 110,
+    "q": "Match each programme with its purpose.",
+    "c": [
+      [
+        "2010–12",
+        "€73.0bn • GLF + IMF"
+      ],
+      [
+        "2012–15",
+        "€153.8bn • EFSF + IMF"
+      ],
+      [
+        "2015–18",
+        "€61.9bn • ESM"
+      ]
+    ],
+    "en": "First programme: initial envelope EUR110bn, urgent financing and fiscal adjustment. Second: PSI debt exchange cut face value of participating private bonds by 53.5%. Third: up to EUR86bn, actual disbursement EUR61.9bn; ended 20 August 2018. The actual disbursements were 73.0, 153.8 and 61.9 billion euros, respectively.",
+    "vi": "Gói một cam kết ban đầu 110 tỷ euro, tài trợ và điều chỉnh tài khóa. Gói hai có PSI giảm 53,5% mệnh giá trái phiếu tư nhân tham gia. Gói ba tối đa 86 tỷ, giải ngân 61,9 tỷ, kết thúc 20/8/2018. Giải ngân thực tế lần lượt là 73,0; 153,8 và 61,9 tỷ euro.",
+    "src": "ESM assistance; ESM evaluation annex 1.1",
+    "ask_en": "Match the three programmes with their periods and main features. Which one included the PSI debt exchange?",
+    "ask_vi": "Ghép ba chương trình với giai đoạn và đặc điểm chính. Chương trình nào có hoán đổi nợ PSI?",
+    "scriptEn": "Match the three programmes with their periods and main features. Which one included the PSI debt exchange?\n\n[Wait for responses / reveal when ready.]\n\nFirst programme: initial envelope EUR110bn, urgent financing and fiscal adjustment. Second: PSI debt exchange cut face value of participating private bonds by 53.5%. Third: up to EUR86bn, actual disbursement EUR61.9bn; ended 20 August 2018. The actual disbursements were 73.0, 153.8 and 61.9 billion euros, respectively.",
+    "scriptVi": "Ghép ba chương trình với giai đoạn và đặc điểm chính. Chương trình nào có hoán đổi nợ PSI?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nGói một cam kết ban đầu 110 tỷ euro, tài trợ và điều chỉnh tài khóa. Gói hai có PSI giảm 53,5% mệnh giá trái phiếu tư nhân tham gia. Gói ba tối đa 86 tỷ, giải ngân 61,9 tỷ, kết thúc 20/8/2018. Giải ngân thực tế lần lượt là 73,0; 153,8 và 61,9 tỷ euro.",
+    "controls": "Chuyển sang B03.",
+    "number": 11,
+    "mission": "B",
+    "source": "ESM assistance; ESM evaluation annex 1.1",
+    "expectedAnswer": "First programme: initial envelope EUR110bn, urgent financing and fiscal adjustment. Second: PSI debt exchange cut face value of participating private bonds by 53.5%. Third: up to EUR86bn, actual disbursement EUR61.9bn; ended 20 August 2018. The actual disbursements were 73.0, 153.8 and 61.9 billion euros, respectively.",
+    "previous": "B01",
+    "next": "B03",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  B02   •   HISTORICAL EVIDENCE",
+      "11 / 28",
+      "THREE RESCUE FILES",
+      "Match each programme with its purpose.",
+      "2010–12",
+      "€73.0bn • GLF + IMF",
+      "2012–15",
+      "€153.8bn • EFSF + IMF",
+      "2015–18",
+      "€61.9bn • ESM",
+      "ESM assistance; ESM evaluation annex 1.1",
+      "HUB",
+      "BACK",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "B03",
+    "title": "FOLLOW THE €288.7 BILLION",
+    "label": "HISTORICAL EVIDENCE",
+    "seconds": 110,
+    "q": "Add the three loans. Is this outstanding debt?",
+    "c": [
+      [
+        "GLF / IMF 1",
+        "52.9 + 20.1"
+      ],
+      [
+        "EFSF / IMF 2",
+        "141.8 + 12.0"
+      ],
+      [
+        "ESM",
+        "61.9"
+      ]
+    ],
+    "en": "The sum is EUR288.7bn in gross programme disbursements. It is not grants, commitments or outstanding debt. EUR10.9bn unused EFSF recapitalisation funding was returned. The ESM programme used EUR36.3bn for debt servicing and EUR5.4bn for bank recapitalisation, among other uses.",
+    "vi": "Tổng giải ngân gộp 288,7 tỷ euro, không phải viện trợ, cam kết hay dư nợ. 10,9 tỷ EFSF chưa dùng được hoàn trả. Gói ESM dùng 36,3 tỷ trả nợ và 5,4 tỷ bổ sung vốn ngân hàng, cùng mục đích khác.",
+    "src": "ESM assistance; evaluation annex 1.1; final disbursement explainer",
+    "ask_en": "Add these five disbursements. Is the total the amount Greece still owed?",
+    "ask_vi": "Cộng năm khoản giải ngân này. Tổng đó có phải số tiền Hy Lạp còn nợ không?",
+    "scriptEn": "Add these five disbursements. Is the total the amount Greece still owed?\n\n[Wait for responses / reveal when ready.]\n\nThe sum is EUR288.7bn in gross programme disbursements. It is not grants, commitments or outstanding debt. EUR10.9bn unused EFSF recapitalisation funding was returned. The ESM programme used EUR36.3bn for debt servicing and EUR5.4bn for bank recapitalisation, among other uses.",
+    "scriptVi": "Cộng năm khoản giải ngân này. Tổng đó có phải số tiền Hy Lạp còn nợ không?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nTổng giải ngân gộp 288,7 tỷ euro, không phải viện trợ, cam kết hay dư nợ. 10,9 tỷ EFSF chưa dùng được hoàn trả. Gói ESM dùng 36,3 tỷ trả nợ và 5,4 tỷ bổ sung vốn ngân hàng, cùng mục đích khác.",
+    "controls": "Chuyển sang B04.",
+    "number": 12,
+    "mission": "B",
+    "source": "ESM assistance; evaluation annex 1.1; final disbursement explainer",
+    "expectedAnswer": "The sum is EUR288.7bn in gross programme disbursements. It is not grants, commitments or outstanding debt. EUR10.9bn unused EFSF recapitalisation funding was returned. The ESM programme used EUR36.3bn for debt servicing and EUR5.4bn for bank recapitalisation, among other uses.",
+    "previous": "B02",
+    "next": "B04",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  B03   •   HISTORICAL EVIDENCE",
+      "12 / 28",
+      "FOLLOW THE €288.7 BILLION",
+      "Add the three loans. Is this outstanding debt?",
+      "GLF / IMF 1",
+      "52.9 + 20.1",
+      "EFSF / IMF 2",
+      "141.8 + 12.0",
+      "ESM",
+      "61.9",
+      "ESM assistance; evaluation annex 1.1; final disbursement explainer",
+      "HUB",
+      "BACK",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "B04",
+    "title": "RESCUE OR RECOVERY?",
+    "label": "HYPOTHETICAL SCENARIO",
+    "seconds": 85,
+    "q": "You receive €10bn. What changes if all goes to old debt?",
+    "c": [
+      [
+        "OPTION A",
+        "Repay maturing debt"
+      ],
+      [
+        "OPTION B",
+        "Support productive projects / bank capital"
+      ]
+    ],
+    "en": "Refinancing can prevent missed payments without immediately raising productive capacity. Investment may support future output, but has costs, delays and risks. Actual programme funds had conditions; this is not a historical allocation.",
+    "vi": "Tái tài trợ tránh vỡ nợ trước mắt nhưng không lập tức tăng năng lực sản xuất. Đầu tư có thể tăng sản lượng tương lai nhưng có chi phí, độ trễ, rủi ro. Gói thực tế có điều kiện; đây chỉ là giả định.",
+    "src": "Classroom scenario; ESM",
+    "ask_en": "Imagine receiving ten billion euros. In pairs, compare repaying old debt with supporting productive projects or bank capital.",
+    "ask_vi": "Giả sử nhận 10 tỷ euro. Theo cặp, so sánh trả nợ cũ với hỗ trợ dự án sản xuất hoặc vốn ngân hàng.",
+    "scriptEn": "Imagine receiving ten billion euros. In pairs, compare repaying old debt with supporting productive projects or bank capital.\n\n[Wait for responses / reveal when ready.]\n\nRefinancing can prevent missed payments without immediately raising productive capacity. Investment may support future output, but has costs, delays and risks. Actual programme funds had conditions; this is not a historical allocation.",
+    "scriptVi": "Giả sử nhận 10 tỷ euro. Theo cặp, so sánh trả nợ cũ với hỗ trợ dự án sản xuất hoặc vốn ngân hàng.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nTái tài trợ tránh vỡ nợ trước mắt nhưng không lập tức tăng năng lực sản xuất. Đầu tư có thể tăng sản lượng tương lai nhưng có chi phí, độ trễ, rủi ro. Gói thực tế có điều kiện; đây chỉ là giả định.",
+    "controls": "Chuyển sang B05.",
+    "number": 13,
+    "mission": "B",
+    "source": "Classroom scenario; ESM",
+    "expectedAnswer": "Refinancing can prevent missed payments without immediately raising productive capacity. Investment may support future output, but has costs, delays and risks. Actual programme funds had conditions; this is not a historical allocation.",
+    "previous": "B03",
+    "next": "B05",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  B04   •   HYPOTHETICAL SCENARIO",
+      "13 / 28",
+      "RESCUE OR RECOVERY?",
+      "You receive €10bn. What changes if all goes to old debt?",
+      "OPTION A",
+      "Repay maturing debt",
+      "OPTION B",
+      "Support productive projects / bank capital",
+      "Classroom scenario; ESM",
+      "HUB",
+      "BACK",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "B05",
+    "title": "AUSTERITY SIMULATION",
+    "label": "ECONOMIC MODEL",
+    "seconds": 145,
+    "q": "Which curve shifts after a reduction in G?",
+    "c": [
+      [
+        "AD = C + I + G + NX",
+        "Predict the direction before reveal"
+      ],
+      [
+        "SHORT RUN",
+        "Hold SRAS and other factors fixed"
+      ]
+    ],
+    "en": "Fiscal tightening can lower G and household consumption via taxes. AD shifts left and short-run real output and price level fall, other things equal. Lower nominal GDP can worsen the debt ratio. Blanchard and Leigh discuss underestimated consolidation costs across countries, not proof of a single cause in Greece. Banking stress, uncertainty and investment also matter.",
+    "vi": "Thắt chặt tài khóa giảm G và có thể giảm tiêu dùng do thuế. AD dịch trái, sản lượng thực và mức giá ngắn hạn giảm khi yếu tố khác giữ nguyên. GDP danh nghĩa giảm có thể làm tỷ lệ nợ xấu đi. Nghiên cứu Blanchard–Leigh không chứng minh một nguyên nhân duy nhất tại Hy Lạp; còn ngân hàng, bất ổn, đầu tư.",
+    "src": "Course Ch.7; Blanchard & Leigh 2013",
+    "ask_en": "If government spending falls, which curve shifts and in which direction? Everyone predict before we reveal.",
+    "ask_vi": "Nếu chi tiêu Chính phủ giảm, đường nào dịch chuyển và theo hướng nào? Cả lớp dự đoán trước khi mở kết quả.",
+    "scriptEn": "If government spending falls, which curve shifts and in which direction? Everyone predict before we reveal.\n\n[Wait for responses / reveal when ready.]\n\nFiscal tightening can lower G and household consumption via taxes. AD shifts left and short-run real output and price level fall, other things equal. Lower nominal GDP can worsen the debt ratio. Blanchard and Leigh discuss underestimated consolidation costs across countries, not proof of a single cause in Greece. Banking stress, uncertainty and investment also matter.",
+    "scriptVi": "Nếu chi tiêu Chính phủ giảm, đường nào dịch chuyển và theo hướng nào? Cả lớp dự đoán trước khi mở kết quả.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nThắt chặt tài khóa giảm G và có thể giảm tiêu dùng do thuế. AD dịch trái, sản lượng thực và mức giá ngắn hạn giảm khi yếu tố khác giữ nguyên. GDP danh nghĩa giảm có thể làm tỷ lệ nợ xấu đi. Nghiên cứu Blanchard–Leigh không chứng minh một nguyên nhân duy nhất tại Hy Lạp; còn ngân hàng, bất ổn, đầu tư.",
+    "controls": "Mở mô phỏng ngay trong HTML, không mở tab mới. Chuyển sang B06.",
+    "number": 14,
+    "mission": "B",
+    "source": "Course Ch.7; Blanchard & Leigh 2013",
+    "expectedAnswer": "Fiscal tightening can lower G and household consumption via taxes. AD shifts left and short-run real output and price level fall, other things equal. Lower nominal GDP can worsen the debt ratio. Blanchard and Leigh discuss underestimated consolidation costs across countries, not proof of a single cause in Greece. Banking stress, uncertainty and investment also matter.",
+    "previous": "B04",
+    "next": "B06",
+    "game": 3,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  B05   •   ECONOMIC MODEL",
+      "14 / 28",
+      "AUSTERITY SIMULATION",
+      "Which curve shifts after a reduction in G?",
+      "Price level",
+      "Real GDP",
+      "E₁",
+      "E₂",
+      "SRAS",
+      "AD₁",
+      "AD₂",
+      "AD = C + I + G + NX",
+      "Predict the direction before reveal",
+      "SHORT RUN",
+      "Hold SRAS and other factors fixed",
+      "Course Ch.7; Blanchard & Leigh 2013",
+      "HUB",
+      "BACK",
+      "NEXT",
+      "CHÈN GAME 3 | Mô phỏng thắt chặt tài khóa"
+    ]
+  },
+  {
+    "id": "B06",
+    "title": "FINAL RESCUE ASSESSMENT",
+    "label": "MISSION B / CONCLUSION",
+    "seconds": 110,
+    "q": "A. Complete success   B. Partial success   C. Immediate growth",
+    "c": [
+      [
+        "ACHIEVEMENT",
+        "Programme exit: 20 Aug 2018"
+      ],
+      [
+        "COST",
+        "27.5% unemployment in 2013"
+      ],
+      [
+        "VERDICT",
+        "Financial rescue ≠ economic recovery"
+      ]
+    ],
+    "en": "Answer B. The rescue met financing needs and reduced collapse risk. The ESM reported a EUR24.1bn exit cash buffer. However, deep recession, unemployment and a large debt burden persisted. Partial success is our assessment, not a claim that rescue caused every cost.",
+    "vi": "Đáp án B. Cứu trợ đáp ứng nhu cầu tài trợ, giảm nguy cơ đổ vỡ. ESM công bố đệm tiền mặt 24,1 tỷ euro khi kết thúc. Nhưng suy thoái sâu, thất nghiệp và gánh nợ vẫn còn. Thành công một phần là đánh giá nhóm, không quy mọi chi phí cho cứu trợ.",
+    "src": "ESM 2018 exit; ECA 2017",
+    "ask_en": "Vote: complete success, partial success, or immediate growth? Give one reason.",
+    "ask_vi": "Bình chọn: thành công hoàn toàn, thành công một phần hay tăng trưởng ngay lập tức? Nêu một lý do.",
+    "scriptEn": "Vote: complete success, partial success, or immediate growth? Give one reason.\n\n[Wait for responses / reveal when ready.]\n\nAnswer B. The rescue met financing needs and reduced collapse risk. The ESM reported a EUR24.1bn exit cash buffer. However, deep recession, unemployment and a large debt burden persisted. Partial success is our assessment, not a claim that rescue caused every cost.",
+    "scriptVi": "Bình chọn: thành công hoàn toàn, thành công một phần hay tăng trưởng ngay lập tức? Nêu một lý do.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nĐáp án B. Cứu trợ đáp ứng nhu cầu tài trợ, giảm nguy cơ đổ vỡ. ESM công bố đệm tiền mặt 24,1 tỷ euro khi kết thúc. Nhưng suy thoái sâu, thất nghiệp và gánh nợ vẫn còn. Thành công một phần là đánh giá nhóm, không quy mọi chi phí cho cứu trợ.",
+    "controls": "Về H03 nếu cần nhiệm vụ khác; nếu không, chọn Final Verdict (END).",
+    "number": 15,
+    "mission": "B",
+    "source": "ESM 2018 exit; ECA 2017",
+    "expectedAnswer": "Answer B. The rescue met financing needs and reduced collapse risk. The ESM reported a EUR24.1bn exit cash buffer. However, deep recession, unemployment and a large debt burden persisted. Partial success is our assessment, not a claim that rescue caused every cost.",
+    "previous": "B05",
+    "next": "H03",
+    "game": null,
+    "isMissionFinal": true,
+    "pptText": [
+      "MISSION GREECE  /  B06   •   MISSION B / CONCLUSION",
+      "15 / 28",
+      "FINAL RESCUE ASSESSMENT",
+      "A. Complete success   B. Partial success   C. Immediate growth",
+      "ACHIEVEMENT",
+      "Programme exit: 20 Aug 2018",
+      "COST",
+      "27.5% unemployment in 2013",
+      "VERDICT",
+      "Financial rescue ≠ economic recovery",
+      "ESM 2018 exit; ECA 2017",
+      "HUB",
+      "BACK",
+      "FINISH",
+      "ACHIEVEMENT UNLOCKED  /  RESCUE ANALYST"
+    ]
+  },
+  {
+    "id": "C01",
+    "title": "THE DEBT PARADOX",
+    "label": "HYPOTHETICAL SCENARIO",
+    "seconds": 105,
+    "q": "Same debt. Smaller economy. New ratio?",
+    "c": [
+      [
+        "BASELINE",
+        "€100bn debt / €100bn nominal GDP"
+      ],
+      [
+        "RECESSION",
+        "€100bn debt / €80bn nominal GDP"
+      ],
+      [
+        "RECOVERY",
+        "€100bn debt / €120bn nominal GDP"
+      ]
+    ],
+    "en": "Ratios are 100%, 125% and 83.3%. The denominator is nominal GDP. Even with unchanged debt, a smaller economy can have a higher debt ratio. These are fictional figures.",
+    "vi": "Kết quả là 100%, 125%, 83,3%. Mẫu số là GDP danh nghĩa. Nợ không đổi nhưng quy mô kinh tế giảm có thể làm tỷ lệ nợ tăng. Số giả định.",
+    "src": "Debt ratio identity",
+    "ask_en": "Calculate all three debt ratios individually. What changes when debt stays the same but nominal GDP falls?",
+    "ask_vi": "Tự tính cả ba tỷ lệ nợ. Điều gì thay đổi khi nợ không đổi nhưng GDP danh nghĩa giảm?",
+    "scriptEn": "Calculate all three debt ratios individually. What changes when debt stays the same but nominal GDP falls?\n\n[Wait for responses / reveal when ready.]\n\nRatios are 100%, 125% and 83.3%. The denominator is nominal GDP. Even with unchanged debt, a smaller economy can have a higher debt ratio. These are fictional figures.",
+    "scriptVi": "Tự tính cả ba tỷ lệ nợ. Điều gì thay đổi khi nợ không đổi nhưng GDP danh nghĩa giảm?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nKết quả là 100%, 125%, 83,3%. Mẫu số là GDP danh nghĩa. Nợ không đổi nhưng quy mô kinh tế giảm có thể làm tỷ lệ nợ tăng. Số giả định.",
+    "controls": "Mở mô phỏng ngay trong HTML, không mở tab mới. Chuyển sang C02.",
+    "number": 16,
+    "mission": "C",
+    "source": "Debt ratio identity",
+    "expectedAnswer": "Ratios are 100%, 125% and 83.3%. The denominator is nominal GDP. Even with unchanged debt, a smaller economy can have a higher debt ratio. These are fictional figures.",
+    "previous": "B06",
+    "next": "C02",
+    "game": 4,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  C01   •   HYPOTHETICAL SCENARIO",
+      "16 / 28",
+      "THE DEBT PARADOX",
+      "Same debt. Smaller economy. New ratio?",
+      "BASELINE",
+      "€100bn debt / €100bn nominal GDP",
+      "RECESSION",
+      "€100bn debt / €80bn nominal GDP",
+      "RECOVERY",
+      "€100bn debt / €120bn nominal GDP",
+      "Debt ratio identity",
+      "HUB",
+      "NEXT",
+      "CHÈN GAME 4 | Tính tỷ lệ nợ/GDP"
+    ]
+  },
+  {
+    "id": "C02",
+    "title": "DEBT DYNAMICS",
+    "label": "HISTORICAL EVIDENCE / MODEL",
+    "seconds": 145,
+    "q": "Which component drove the 2011 increase?",
+    "c": [
+      [
+        "+3.0 pp",
+        "Primary deficit"
+      ],
+      [
+        "+20.7 pp",
+        "Interest–growth effect"
+      ],
+      [
+        "+2.1 pp",
+        "Stock-flow adjustment"
+      ]
+    ],
+    "en": "Total is +25.8 percentage points. Debt dynamics: delta d = pd + (i − g)/(1 + g) × previous d + sfa. Primary deficit is positive, surplus negative; i and g are nominal rates. Stock-flow changes include transactions not captured in the deficit. The interest-growth contribution is not interest alone.",
+    "vi": "Tổng +25,8 điểm phần trăm. Công thức biến động nợ gồm thâm hụt sơ cấp, hiệu ứng lãi suất–tăng trưởng và điều chỉnh tồn lượng–dòng. Thâm hụt dương, thặng dư âm; i và g danh nghĩa. Hiệu ứng 20,7 không chỉ là lãi vay.",
+    "src": "Bank of Greece, Annual Report 2016 summary, Table 12; 2015 summary Table 12 corroborates",
+    "ask_en": "Which component contributed most to the increase in 2011? Add the three contributions.",
+    "ask_vi": "Thành phần nào đóng góp lớn nhất vào mức tăng năm 2011? Cộng ba thành phần.",
+    "scriptEn": "Which component contributed most to the increase in 2011? Add the three contributions.\n\n[Wait for responses / reveal when ready.]\n\nTotal is +25.8 percentage points. Debt dynamics: delta d = pd + (i − g)/(1 + g) × previous d + sfa. Primary deficit is positive, surplus negative; i and g are nominal rates. Stock-flow changes include transactions not captured in the deficit. The interest-growth contribution is not interest alone.",
+    "scriptVi": "Thành phần nào đóng góp lớn nhất vào mức tăng năm 2011? Cộng ba thành phần.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nTổng +25,8 điểm phần trăm. Công thức biến động nợ gồm thâm hụt sơ cấp, hiệu ứng lãi suất–tăng trưởng và điều chỉnh tồn lượng–dòng. Thâm hụt dương, thặng dư âm; i và g danh nghĩa. Hiệu ứng 20,7 không chỉ là lãi vay.",
+    "controls": "Chuyển sang C03.",
+    "number": 17,
+    "mission": "C",
+    "source": "Bank of Greece, Annual Report 2016 summary, Table 12; 2015 summary Table 12 corroborates",
+    "expectedAnswer": "Total is +25.8 percentage points. Debt dynamics: delta d = pd + (i − g)/(1 + g) × previous d + sfa. Primary deficit is positive, surplus negative; i and g are nominal rates. Stock-flow changes include transactions not captured in the deficit. The interest-growth contribution is not interest alone.",
+    "previous": "C01",
+    "next": "C03",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  C02   •   HISTORICAL EVIDENCE / MODEL",
+      "17 / 28",
+      "DEBT DYNAMICS",
+      "Which component drove the 2011 increase?",
+      "+3.0 pp",
+      "Primary deficit",
+      "+20.7 pp",
+      "Interest–growth effect",
+      "+2.1 pp",
+      "Stock-flow adjustment",
+      "Δd = pd + [(i − g)/(1 + g)] × d previous + sfa",
+      "Bank of Greece, Annual Report 2016 summary, Table 12; 2015 summary Table 12 corroborates",
+      "HUB",
+      "BACK",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "C03",
+    "title": "FOUR DEBT RISKS",
+    "label": "ECONOMIC MODEL",
+    "seconds": 105,
+    "q": "Match each risk to its mechanism.",
+    "c": [
+      [
+        "DEBT SERVICE",
+        "Less room for spending"
+      ],
+      [
+        "CROWDING OUT",
+        "Possible weaker investment"
+      ],
+      [
+        "REFINANCING",
+        "Liquidity and solvency risk"
+      ],
+      [
+        "FISCAL SPACE",
+        "Less room to respond to shocks"
+      ]
+    ],
+    "en": "High debt can raise interest costs, crowd out investment under conditions, increase refinancing risk and restrict fiscal space. These effects depend on maturity, interest rates, currency, growth and institutions. Liquidity and solvency are distinct.",
+    "vi": "Nợ cao có thể tăng chi phí lãi, lấn át đầu tư trong điều kiện nhất định, tăng rủi ro tái cấp vốn và hạn chế dư địa tài khóa. Tác động phụ thuộc kỳ hạn, lãi suất, tiền tệ, tăng trưởng, thể chế. Thanh khoản khác khả năng trả nợ.",
+    "src": "Course Ch.1,10",
+    "ask_en": "In pairs, choose one risk and explain its economic mechanism.",
+    "ask_vi": "Theo cặp, chọn một rủi ro và giải thích cơ chế kinh tế của nó.",
+    "scriptEn": "In pairs, choose one risk and explain its economic mechanism.\n\n[Wait for responses / reveal when ready.]\n\nHigh debt can raise interest costs, crowd out investment under conditions, increase refinancing risk and restrict fiscal space. These effects depend on maturity, interest rates, currency, growth and institutions. Liquidity and solvency are distinct.",
+    "scriptVi": "Theo cặp, chọn một rủi ro và giải thích cơ chế kinh tế của nó.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nNợ cao có thể tăng chi phí lãi, lấn át đầu tư trong điều kiện nhất định, tăng rủi ro tái cấp vốn và hạn chế dư địa tài khóa. Tác động phụ thuộc kỳ hạn, lãi suất, tiền tệ, tăng trưởng, thể chế. Thanh khoản khác khả năng trả nợ.",
+    "controls": "Chuyển sang C04.",
+    "number": 18,
+    "mission": "C",
+    "source": "Course Ch.1,10",
+    "expectedAnswer": "High debt can raise interest costs, crowd out investment under conditions, increase refinancing risk and restrict fiscal space. These effects depend on maturity, interest rates, currency, growth and institutions. Liquidity and solvency are distinct.",
+    "previous": "C02",
+    "next": "C04",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  C03   •   ECONOMIC MODEL",
+      "18 / 28",
+      "FOUR DEBT RISKS",
+      "Match each risk to its mechanism.",
+      "DEBT SERVICE",
+      "Less room for spending",
+      "CROWDING OUT",
+      "Possible weaker investment",
+      "REFINANCING",
+      "Liquidity and solvency risk",
+      "FISCAL SPACE",
+      "Less room to respond to shocks",
+      "Course Ch.1,10",
+      "HUB",
+      "BACK",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "C04",
+    "title": "TRADITIONAL VIEW",
+    "label": "HYPOTHETICAL SCENARIO",
+    "seconds": 115,
+    "q": "A debt-financed €100 tax cut. Spend, save or both?",
+    "c": [
+      [
+        "SPEND",
+        "Raise consumption"
+      ],
+      [
+        "SAVE",
+        "Increase private saving"
+      ],
+      [
+        "BOTH",
+        "A mix of decisions"
+      ]
+    ],
+    "en": "With unchanged government purchases, a tax cut reduces public saving. If private saving does not fully offset it, national saving falls. Short-run aggregate demand may rise; in the closed-economy model long-run investment and capital can fall. In an open economy foreign borrowing may instead rise.",
+    "vi": "Chi tiêu Chính phủ không đổi, giảm thuế làm tiết kiệm công giảm. Nếu tiết kiệm tư nhân không bù đủ, tiết kiệm quốc gia giảm. Tổng cầu ngắn hạn có thể tăng; trong mô hình đóng đầu tư và vốn dài hạn có thể giảm. Nền kinh tế mở có thể vay nước ngoài nhiều hơn.",
+    "src": "Course Ch.10",
+    "ask_en": "Imagine a debt-financed tax cut of one hundred euros. Would you spend it, save it, or do both? Vote now.",
+    "ask_vi": "Giả sử được giảm thuế 100 euro bằng vay nợ. Bạn sẽ tiêu, tiết kiệm hay cả hai? Hãy bình chọn.",
+    "scriptEn": "Imagine a debt-financed tax cut of one hundred euros. Would you spend it, save it, or do both? Vote now.\n\n[Wait for responses / reveal when ready.]\n\nWith unchanged government purchases, a tax cut reduces public saving. If private saving does not fully offset it, national saving falls. Short-run aggregate demand may rise; in the closed-economy model long-run investment and capital can fall. In an open economy foreign borrowing may instead rise.",
+    "scriptVi": "Giả sử được giảm thuế 100 euro bằng vay nợ. Bạn sẽ tiêu, tiết kiệm hay cả hai? Hãy bình chọn.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nChi tiêu Chính phủ không đổi, giảm thuế làm tiết kiệm công giảm. Nếu tiết kiệm tư nhân không bù đủ, tiết kiệm quốc gia giảm. Tổng cầu ngắn hạn có thể tăng; trong mô hình đóng đầu tư và vốn dài hạn có thể giảm. Nền kinh tế mở có thể vay nước ngoài nhiều hơn.",
+    "controls": "Chuyển sang C05.",
+    "number": 19,
+    "mission": "C",
+    "source": "Course Ch.10",
+    "expectedAnswer": "With unchanged government purchases, a tax cut reduces public saving. If private saving does not fully offset it, national saving falls. Short-run aggregate demand may rise; in the closed-economy model long-run investment and capital can fall. In an open economy foreign borrowing may instead rise.",
+    "previous": "C03",
+    "next": "C05",
+    "game": 5,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  C04   •   HYPOTHETICAL SCENARIO",
+      "19 / 28",
+      "TRADITIONAL VIEW",
+      "A debt-financed €100 tax cut. Spend, save or both?",
+      "SPEND",
+      "Raise consumption",
+      "SAVE",
+      "Increase private saving",
+      "BOTH",
+      "A mix of decisions",
+      "Course Ch.10",
+      "HUB",
+      "BACK",
+      "NEXT",
+      "CHÈN GAME 5A | Bình chọn tiêu tiền / tiết kiệm"
+    ]
+  },
+  {
+    "id": "C05",
+    "title": "RICARDIAN VIEW",
+    "label": "ECONOMIC MODEL / ROUND 2",
+    "seconds": 110,
+    "q": "Future taxes may rise. Would you change your choice?",
+    "c": [
+      [
+        "TODAY",
+        "€100 tax reduction"
+      ],
+      [
+        "TOMORROW",
+        "Expected future tax burden"
+      ],
+      [
+        "PREDICT",
+        "What happens to national saving?"
+      ]
+    ],
+    "en": "Under Ricardian equivalence, forward-looking households save the full tax cut, so private saving offsets lower public saving and national saving is unchanged. This requires strong assumptions about future taxes, horizons and credit access. Actual votes do not prove the theory; constraints matter.",
+    "vi": "Theo tương đương Ricardo, hộ gia đình nhìn xa tiết kiệm toàn bộ khoản giảm thuế, bù tiết kiệm công giảm, tiết kiệm quốc gia không đổi. Cần giả định mạnh về thuế tương lai, tầm nhìn và tín dụng. Bình chọn không chứng minh lý thuyết.",
+    "src": "Course Ch.10; Barro 1974",
+    "ask_en": "Now imagine that future taxes may rise. Would you change your choice? Vote again.",
+    "ask_vi": "Bây giờ giả sử thuế tương lai có thể tăng. Bạn có đổi lựa chọn không? Bình chọn lại.",
+    "scriptEn": "Now imagine that future taxes may rise. Would you change your choice? Vote again.\n\n[Wait for responses / reveal when ready.]\n\nUnder Ricardian equivalence, forward-looking households save the full tax cut, so private saving offsets lower public saving and national saving is unchanged. This requires strong assumptions about future taxes, horizons and credit access. Actual votes do not prove the theory; constraints matter.",
+    "scriptVi": "Bây giờ giả sử thuế tương lai có thể tăng. Bạn có đổi lựa chọn không? Bình chọn lại.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nTheo tương đương Ricardo, hộ gia đình nhìn xa tiết kiệm toàn bộ khoản giảm thuế, bù tiết kiệm công giảm, tiết kiệm quốc gia không đổi. Cần giả định mạnh về thuế tương lai, tầm nhìn và tín dụng. Bình chọn không chứng minh lý thuyết.",
+    "controls": "Chuyển sang C06.",
+    "number": 20,
+    "mission": "C",
+    "source": "Course Ch.10; Barro 1974",
+    "expectedAnswer": "Under Ricardian equivalence, forward-looking households save the full tax cut, so private saving offsets lower public saving and national saving is unchanged. This requires strong assumptions about future taxes, horizons and credit access. Actual votes do not prove the theory; constraints matter.",
+    "previous": "C04",
+    "next": "C06",
+    "game": 5,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  C05   •   ECONOMIC MODEL / ROUND 2",
+      "20 / 28",
+      "RICARDIAN VIEW",
+      "Future taxes may rise. Would you change your choice?",
+      "TODAY",
+      "€100 tax reduction",
+      "TOMORROW",
+      "Expected future tax burden",
+      "PREDICT",
+      "What happens to national saving?",
+      "Course Ch.10; Barro 1974",
+      "HUB",
+      "BACK",
+      "NEXT",
+      "CHÈN GAME 5B | Bình chọn lại sau thông tin mới"
+    ]
+  },
+  {
+    "id": "C06",
+    "title": "BANKING FEEDBACK LOOP",
+    "label": "HISTORICAL EVIDENCE / MODEL",
+    "seconds": 155,
+    "q": "Rebuild the feedback loop.",
+    "c": [
+      [
+        "SOVEREIGN STRESS",
+        "Bank bond losses"
+      ],
+      [
+        "BANK WEAKNESS",
+        "Credit constraints"
+      ],
+      [
+        "RECESSION",
+        "Weaker public finances"
+      ]
+    ],
+    "en": "Start with sovereign stress. Bank losses and funding constraints reduce credit; recession worsens revenues and fiscal stress. Bank of Greece reported about EUR38bn PSI-related losses and EUR117bn (44%) decline in deposits between Sep 2009 and Dec 2015. Deposits fell through uncertainty and negative loan growth; not all were withdrawals.",
+    "vi": "Bắt đầu từ căng thẳng nợ công. Tổn thất ngân hàng và hạn chế vốn giảm tín dụng; suy thoái làm yếu thu ngân sách. BoG ghi nhận khoảng 38 tỷ tổn thất liên quan PSI và tiền gửi giảm 117 tỷ (44%) từ 9/2009–12/2015; do bất định và tín dụng giảm, không chỉ rút tiền.",
+    "src": "Bank of Greece Stournaras speech 2016",
+    "ask_en": "Arrange the four links in the feedback loop, starting with sovereign debt stress.",
+    "ask_vi": "Sắp xếp bốn mắt xích của vòng phản hồi, bắt đầu từ căng thẳng nợ công.",
+    "scriptEn": "Arrange the four links in the feedback loop, starting with sovereign debt stress.\n\n[Wait for responses / reveal when ready.]\n\nStart with sovereign stress. Bank losses and funding constraints reduce credit; recession worsens revenues and fiscal stress. Bank of Greece reported about EUR38bn PSI-related losses and EUR117bn (44%) decline in deposits between Sep 2009 and Dec 2015. Deposits fell through uncertainty and negative loan growth; not all were withdrawals.",
+    "scriptVi": "Sắp xếp bốn mắt xích của vòng phản hồi, bắt đầu từ căng thẳng nợ công.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nBắt đầu từ căng thẳng nợ công. Tổn thất ngân hàng và hạn chế vốn giảm tín dụng; suy thoái làm yếu thu ngân sách. BoG ghi nhận khoảng 38 tỷ tổn thất liên quan PSI và tiền gửi giảm 117 tỷ (44%) từ 9/2009–12/2015; do bất định và tín dụng giảm, không chỉ rút tiền.",
+    "controls": "Chuyển sang C07.",
+    "number": 21,
+    "mission": "C",
+    "source": "Bank of Greece Stournaras speech 2016",
+    "expectedAnswer": "Start with sovereign stress. Bank losses and funding constraints reduce credit; recession worsens revenues and fiscal stress. Bank of Greece reported about EUR38bn PSI-related losses and EUR117bn (44%) decline in deposits between Sep 2009 and Dec 2015. Deposits fell through uncertainty and negative loan growth; not all were withdrawals.",
+    "previous": "C05",
+    "next": "C07",
+    "game": 6,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  C06   •   HISTORICAL EVIDENCE / MODEL",
+      "21 / 28",
+      "BANKING FEEDBACK LOOP",
+      "Rebuild the feedback loop.",
+      "SOVEREIGN STRESS",
+      "Bank bond losses",
+      "BANK WEAKNESS",
+      "Credit constraints",
+      "RECESSION",
+      "Weaker public finances",
+      "Bank of Greece Stournaras speech 2016",
+      "HUB",
+      "BACK",
+      "NEXT",
+      "CHÈN GAME 6 | Sắp xếp vòng xoáy nợ – ngân hàng"
+    ]
+  },
+  {
+    "id": "C07",
+    "title": "MISSION VERDICT",
+    "label": "MISSION C / CONCLUSION",
+    "seconds": 90,
+    "q": "Why can debt become dangerous even during fiscal adjustment?",
+    "c": [
+      [
+        "DYNAMICS",
+        "Interest, growth and primary balance"
+      ],
+      [
+        "TRANSMISSION",
+        "Investment, refinancing, banking"
+      ],
+      [
+        "JUDGEMENT",
+        "Risk depends on economic conditions"
+      ]
+    ],
+    "en": "High debt is dangerous when servicing and refinancing weaken growth and stability, which can worsen debt dynamics. High debt alone does not establish insolvency.",
+    "vi": "Nợ cao nguy hiểm khi trả nợ và tái tài trợ làm yếu tăng trưởng, ổn định và khiến động lực nợ xấu đi. Nợ cao không tự chứng minh mất khả năng trả nợ.",
+    "src": "Synthesis Ch.1,10; BoG",
+    "ask_en": "Why can high debt remain dangerous even during fiscal adjustment? Connect the debt ratio and banking risks.",
+    "ask_vi": "Vì sao nợ cao vẫn nguy hiểm trong quá trình điều chỉnh tài khóa? Hãy nối tỷ lệ nợ với rủi ro ngân hàng.",
+    "scriptEn": "Why can high debt remain dangerous even during fiscal adjustment? Connect the debt ratio and banking risks.\n\n[Wait for responses / reveal when ready.]\n\nHigh debt is dangerous when servicing and refinancing weaken growth and stability, which can worsen debt dynamics. High debt alone does not establish insolvency.",
+    "scriptVi": "Vì sao nợ cao vẫn nguy hiểm trong quá trình điều chỉnh tài khóa? Hãy nối tỷ lệ nợ với rủi ro ngân hàng.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nNợ cao nguy hiểm khi trả nợ và tái tài trợ làm yếu tăng trưởng, ổn định và khiến động lực nợ xấu đi. Nợ cao không tự chứng minh mất khả năng trả nợ.",
+    "controls": "Về H03 nếu cần nhiệm vụ khác; nếu không, chọn Final Verdict (END).",
+    "number": 22,
+    "mission": "C",
+    "source": "Synthesis Ch.1,10; BoG",
+    "expectedAnswer": "High debt is dangerous when servicing and refinancing weaken growth and stability, which can worsen debt dynamics. High debt alone does not establish insolvency.",
+    "previous": "C06",
+    "next": "H03",
+    "game": null,
+    "isMissionFinal": true,
+    "pptText": [
+      "MISSION GREECE  /  C07   •   MISSION C / CONCLUSION",
+      "22 / 28",
+      "MISSION VERDICT",
+      "Why can debt become dangerous even during fiscal adjustment?",
+      "DYNAMICS",
+      "Interest, growth and primary balance",
+      "TRANSMISSION",
+      "Investment, refinancing, banking",
+      "JUDGEMENT",
+      "Risk depends on economic conditions",
+      "Synthesis Ch.1,10; BoG",
+      "HUB",
+      "BACK",
+      "FINISH",
+      "ACHIEVEMENT UNLOCKED  /  RISK SPECIALIST"
+    ]
+  },
+  {
+    "id": "D01",
+    "title": "ECONOMIC POLICY CHALLENGE",
+    "label": "MISSION D / BRIEFING",
+    "seconds": 45,
+    "q": "Can Greece restore sustainability without sacrificing recovery?",
+    "c": [
+      [
+        "2015",
+        "High debt, weak growth"
+      ],
+      [
+        "CONSTRAINT",
+        "Unemployment, banking stress, limited resources"
+      ]
+    ],
+    "en": "Imagine an advisory team considering Greece’s actual 2015 challenges. Our task is to weigh policies, not to reenact a real cabinet meeting. Fiscal stability and recovery must be considered together.",
+    "vi": "Nhóm cố vấn giả định trước thách thức có thật năm 2015. Cân nhắc chính sách, không tái hiện cuộc họp nội các thật. Cần xem xét ổn định tài khóa và phục hồi cùng nhau.",
+    "src": "BoG 2016; hypothetical framing",
+    "ask_en": "In 2015, Greece faced a difficult choice. Can it restore debt sustainability without sacrificing recovery?",
+    "ask_vi": "Năm 2015, Hy Lạp đối mặt lựa chọn khó khăn. Có thể khôi phục tính bền vững nợ mà không hy sinh phục hồi không?",
+    "scriptEn": "In 2015, Greece faced a difficult choice. Can it restore debt sustainability without sacrificing recovery?\n\n[Wait for responses / reveal when ready.]\n\nImagine an advisory team considering Greece’s actual 2015 challenges. Our task is to weigh policies, not to reenact a real cabinet meeting. Fiscal stability and recovery must be considered together.",
+    "scriptVi": "Năm 2015, Hy Lạp đối mặt lựa chọn khó khăn. Có thể khôi phục tính bền vững nợ mà không hy sinh phục hồi không?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nNhóm cố vấn giả định trước thách thức có thật năm 2015. Cân nhắc chính sách, không tái hiện cuộc họp nội các thật. Cần xem xét ổn định tài khóa và phục hồi cùng nhau.",
+    "controls": "Chuyển sang D02.",
+    "number": 23,
+    "mission": "D",
+    "source": "BoG 2016; hypothetical framing",
+    "expectedAnswer": "Imagine an advisory team considering Greece’s actual 2015 challenges. Our task is to weigh policies, not to reenact a real cabinet meeting. Fiscal stability and recovery must be considered together.",
+    "previous": "C07",
+    "next": "D02",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  D01   •   MISSION D / BRIEFING",
+      "23 / 28",
+      "ECONOMIC POLICY CHALLENGE",
+      "Can Greece restore sustainability without sacrificing recovery?",
+      "2015",
+      "High debt, weak growth",
+      "CONSTRAINT",
+      "Unemployment, banking stress, limited resources",
+      "BoG 2016; hypothetical framing",
+      "HUB",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "D02",
+    "title": "FOUR POLICY OPTIONS",
+    "label": "POLICY ANALYSIS",
+    "seconds": 80,
+    "q": "Choose one priority and explain a trade-off.",
+    "c": [
+      [
+        "FISCAL",
+        "Tax collection, transparent and efficient spending"
+      ],
+      [
+        "INVESTMENT",
+        "Infrastructure, education, technology"
+      ],
+      [
+        "REFORMS",
+        "Productivity, competition, business climate"
+      ],
+      [
+        "STABILITY",
+        "Debt maturity, bank capital and supervision"
+      ]
+    ],
+    "en": "Improve tax collection and spending quality without excessive contraction. Protect productive projects. Structural reforms can raise productivity but may have transition costs. Manage debt maturity and borrowing costs, and strengthen banks. No single option solves the crisis.",
+    "vi": "Cải thiện thu thuế, chi tiêu hiệu quả không thắt chặt quá mức. Bảo vệ đầu tư hiệu quả. Cải cách nâng năng suất nhưng có chi phí chuyển tiếp. Quản lý kỳ hạn, chi phí vay và củng cố ngân hàng. Không giải pháp đơn lẻ nào đủ.",
+    "src": "Course Ch.4,7,10",
+    "ask_en": "Choose one of these four policies. What is its benefit and one possible trade-off?",
+    "ask_vi": "Chọn một trong bốn chính sách. Lợi ích và một đánh đổi có thể có là gì?",
+    "scriptEn": "Choose one of these four policies. What is its benefit and one possible trade-off?\n\n[Wait for responses / reveal when ready.]\n\nImprove tax collection and spending quality without excessive contraction. Protect productive projects. Structural reforms can raise productivity but may have transition costs. Manage debt maturity and borrowing costs, and strengthen banks. No single option solves the crisis.",
+    "scriptVi": "Chọn một trong bốn chính sách. Lợi ích và một đánh đổi có thể có là gì?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nCải thiện thu thuế, chi tiêu hiệu quả không thắt chặt quá mức. Bảo vệ đầu tư hiệu quả. Cải cách nâng năng suất nhưng có chi phí chuyển tiếp. Quản lý kỳ hạn, chi phí vay và củng cố ngân hàng. Không giải pháp đơn lẻ nào đủ.",
+    "controls": "Chuyển sang D03.",
+    "number": 24,
+    "mission": "D",
+    "source": "Course Ch.4,7,10",
+    "expectedAnswer": "Improve tax collection and spending quality without excessive contraction. Protect productive projects. Structural reforms can raise productivity but may have transition costs. Manage debt maturity and borrowing costs, and strengthen banks. No single option solves the crisis.",
+    "previous": "D01",
+    "next": "D03",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  D02   •   POLICY ANALYSIS",
+      "24 / 28",
+      "FOUR POLICY OPTIONS",
+      "Choose one priority and explain a trade-off.",
+      "FISCAL",
+      "Tax collection, transparent and efficient spending",
+      "INVESTMENT",
+      "Infrastructure, education, technology",
+      "REFORMS",
+      "Productivity, competition, business climate",
+      "STABILITY",
+      "Debt maturity, bank capital and supervision",
+      "Course Ch.4,7,10",
+      "HUB",
+      "BACK",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "D03",
+    "title": "THE GROWTH ENGINE",
+    "label": "ECONOMIC MODEL",
+    "seconds": 65,
+    "q": "Can more capital generate permanent per-capita growth?",
+    "c": [
+      [
+        "CAPITAL",
+        "Higher output level / transitional growth"
+      ],
+      [
+        "TECHNOLOGY",
+        "Sustained per-capita growth in Solow"
+      ]
+    ],
+    "en": "In the Solow model, more saving and capital raise the steady-state level of output per worker, with diminishing returns. Sustained growth per worker depends on technological progress in the standard model. Better growth can support debt sustainability but does not guarantee it.",
+    "vi": "Trong Solow, tiết kiệm và vốn cao hơn nâng mức sản lượng bình quân lao động dài hạn, với lợi suất giảm dần. Tăng trưởng bình quân bền vững phụ thuộc tiến bộ công nghệ trong mô hình chuẩn. Tăng trưởng hỗ trợ bền vững nợ nhưng không bảo đảm.",
+    "src": "Course Ch.4",
+    "ask_en": "Can accumulating more capital alone sustain growth per worker forever?",
+    "ask_vi": "Chỉ tích lũy thêm vốn có thể duy trì tăng trưởng trên mỗi lao động mãi mãi không?",
+    "scriptEn": "Can accumulating more capital alone sustain growth per worker forever?\n\n[Wait for responses / reveal when ready.]\n\nIn the Solow model, more saving and capital raise the steady-state level of output per worker, with diminishing returns. Sustained growth per worker depends on technological progress in the standard model. Better growth can support debt sustainability but does not guarantee it.",
+    "scriptVi": "Chỉ tích lũy thêm vốn có thể duy trì tăng trưởng trên mỗi lao động mãi mãi không?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nTrong Solow, tiết kiệm và vốn cao hơn nâng mức sản lượng bình quân lao động dài hạn, với lợi suất giảm dần. Tăng trưởng bình quân bền vững phụ thuộc tiến bộ công nghệ trong mô hình chuẩn. Tăng trưởng hỗ trợ bền vững nợ nhưng không bảo đảm.",
+    "controls": "Chuyển sang D04.",
+    "number": 25,
+    "mission": "D",
+    "source": "Course Ch.4",
+    "expectedAnswer": "In the Solow model, more saving and capital raise the steady-state level of output per worker, with diminishing returns. Sustained growth per worker depends on technological progress in the standard model. Better growth can support debt sustainability but does not guarantee it.",
+    "previous": "D02",
+    "next": "D04",
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  D03   •   ECONOMIC MODEL",
+      "25 / 28",
+      "THE GROWTH ENGINE",
+      "Can more capital generate permanent per-capita growth?",
+      "CAPITAL",
+      "Higher output level / transitional growth",
+      "TECHNOLOGY",
+      "Sustained per-capita growth in Solow",
+      "Course Ch.4",
+      "HUB",
+      "BACK",
+      "NEXT"
+    ]
+  },
+  {
+    "id": "D04",
+    "title": "RECOVERY CHALLENGE",
+    "label": "HYPOTHETICAL SCENARIO",
+    "seconds": 90,
+    "q": "Allocate 100 priority points. Defend one trade-off.",
+    "c": [
+      [
+        "FISCAL",
+        "Governance"
+      ],
+      [
+        "INVESTMENT",
+        "Productive capital"
+      ],
+      [
+        "REFORMS",
+        "Competitiveness"
+      ],
+      [
+        "STABILITY",
+        "Debt and banks"
+      ]
+    ],
+    "en": "Our illustrative comparison is 25/30/25/20. These are priorities, not budget shares or a proven optimum. Different priorities may be reasonable under different constraints.",
+    "vi": "So sánh minh họa nhóm 25/30/25/20. Đây là ưu tiên, không phải tỷ trọng ngân sách hay tối ưu đã chứng minh. Các ưu tiên khác nhau có thể hợp lý tùy điều kiện.",
+    "src": "Group proposal; hypothetical",
+    "ask_en": "In pairs, allocate exactly one hundred priority points across the four policies. Defend your highest priority.",
+    "ask_vi": "Theo cặp, phân bổ đúng 100 điểm ưu tiên cho bốn chính sách. Bảo vệ ưu tiên cao nhất.",
+    "scriptEn": "In pairs, allocate exactly one hundred priority points across the four policies. Defend your highest priority.\n\n[Wait for responses / reveal when ready.]\n\nOur illustrative comparison is 25/30/25/20. These are priorities, not budget shares or a proven optimum. Different priorities may be reasonable under different constraints.",
+    "scriptVi": "Theo cặp, phân bổ đúng 100 điểm ưu tiên cho bốn chính sách. Bảo vệ ưu tiên cao nhất.\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nSo sánh minh họa nhóm 25/30/25/20. Đây là ưu tiên, không phải tỷ trọng ngân sách hay tối ưu đã chứng minh. Các ưu tiên khác nhau có thể hợp lý tùy điều kiện.",
+    "controls": "Mở mô phỏng ngay trong HTML, không mở tab mới. Chuyển sang D05.",
+    "number": 26,
+    "mission": "D",
+    "source": "Group proposal; hypothetical",
+    "expectedAnswer": "Our illustrative comparison is 25/30/25/20. These are priorities, not budget shares or a proven optimum. Different priorities may be reasonable under different constraints.",
+    "previous": "D03",
+    "next": "D05",
+    "game": 7,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  D04   •   HYPOTHETICAL SCENARIO",
+      "26 / 28",
+      "RECOVERY CHALLENGE",
+      "Allocate 100 priority points. Defend one trade-off.",
+      "FISCAL",
+      "Governance",
+      "INVESTMENT",
+      "Productive capital",
+      "REFORMS",
+      "Competitiveness",
+      "STABILITY",
+      "Debt and banks",
+      "Group proposal; hypothetical",
+      "HUB",
+      "BACK",
+      "NEXT",
+      "CHÈN GAME 7 | Phân bổ 100 điểm chính sách"
+    ]
+  },
+  {
+    "id": "D05",
+    "title": "REALITY CHECK & VERDICT",
+    "label": "MISSION D / CONCLUSION",
+    "seconds": 50,
+    "q": "What policy mix supports sustainable recovery?",
+    "c": [
+      [
+        "EXIT",
+        "ESM programme ended in 2018"
+      ],
+      [
+        "LESSON",
+        "Fiscal credibility + growth + stability"
+      ]
+    ],
+    "en": "Greece improved fiscal outcomes but still had high public debt. The exact 2018 debt and primary balance vary by statistical vintage and definition; so we avoid quoting an unconfirmed figure. Our conclusion is a balanced policy mix, not immediate debt elimination.",
+    "vi": "Hy Lạp cải thiện tài khóa nhưng nợ vẫn cao. Tỷ lệ nợ và cân đối sơ cấp 2018 khác theo phiên bản và định nghĩa; vì vậy chúng ta không trích số chưa thống nhất. Kết luận là phối hợp chính sách, không xóa nợ ngay.",
+    "src": "ESM annual report 2018; V2.1 figures flagged",
+    "ask_en": "What combination of policies would support sustainable recovery?",
+    "ask_vi": "Phối hợp những chính sách nào để hỗ trợ phục hồi bền vững?",
+    "scriptEn": "What combination of policies would support sustainable recovery?\n\n[Wait for responses / reveal when ready.]\n\nGreece improved fiscal outcomes but still had high public debt. The exact 2018 debt and primary balance vary by statistical vintage and definition; so we avoid quoting an unconfirmed figure. Our conclusion is a balanced policy mix, not immediate debt elimination.",
+    "scriptVi": "Phối hợp những chính sách nào để hỗ trợ phục hồi bền vững?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nHy Lạp cải thiện tài khóa nhưng nợ vẫn cao. Tỷ lệ nợ và cân đối sơ cấp 2018 khác theo phiên bản và định nghĩa; vì vậy chúng ta không trích số chưa thống nhất. Kết luận là phối hợp chính sách, không xóa nợ ngay.",
+    "controls": "Về H03 nếu cần nhiệm vụ khác; nếu không, chọn Final Verdict (END).",
+    "number": 27,
+    "mission": "D",
+    "source": "ESM annual report 2018; V2.1 figures flagged",
+    "expectedAnswer": "Greece improved fiscal outcomes but still had high public debt. The exact 2018 debt and primary balance vary by statistical vintage and definition; so we avoid quoting an unconfirmed figure. Our conclusion is a balanced policy mix, not immediate debt elimination.",
+    "previous": "D04",
+    "next": "H03",
+    "game": null,
+    "isMissionFinal": true,
+    "pptText": [
+      "MISSION GREECE  /  D05   •   MISSION D / CONCLUSION",
+      "27 / 28",
+      "REALITY CHECK & VERDICT",
+      "What policy mix supports sustainable recovery?",
+      "EXIT",
+      "ESM programme ended in 2018",
+      "LESSON",
+      "Fiscal credibility + growth + stability",
+      "ESM annual report 2018; V2.1 figures flagged",
+      "HUB",
+      "BACK",
+      "FINISH",
+      "ACHIEVEMENT UNLOCKED  /  RECOVERY STRATEGIST"
+    ],
+    "warning": "SOURCE VINTAGE UNRESOLVED — ESM annual report 2018; V2.1 figures flagged"
+  },
+  {
+    "id": "END",
+    "title": "FINAL ECONOMIC VERDICT",
+    "label": "DEBRIEF / Q&A",
+    "seconds": 60,
+    "q": "What lesson will you take from Greece?",
+    "c": [
+      [
+        "A",
+        "Understand interacting imbalances"
+      ],
+      [
+        "B",
+        "Distinguish rescue from recovery"
+      ],
+      [
+        "C",
+        "Manage debt and banking risks"
+      ],
+      [
+        "D",
+        "Combine credibility and productive growth"
+      ]
+    ],
+    "en": "Our case shows that solving a debt crisis is not just about reducing borrowing: it also requires stronger growth and financial stability. Thank you for taking part. We welcome your questions.",
+    "vi": "Trường hợp này cho thấy giải quyết khủng hoảng nợ không chỉ là giảm vay mà còn cần tăng trưởng và ổn định tài chính. Cảm ơn các bạn đã tham gia. Nhóm xin mời các câu hỏi phản biện.",
+    "src": "Case synthesis",
+    "ask_en": "What is the most important lesson from our mission today?",
+    "ask_vi": "Bài học quan trọng nhất từ nhiệm vụ hôm nay là gì?",
+    "scriptEn": "What is the most important lesson from our mission today?\n\n[Wait for responses / reveal when ready.]\n\nOur case shows that solving a debt crisis is not just about reducing borrowing: it also requires stronger growth and financial stability. Thank you for taking part. We welcome your questions.",
+    "scriptVi": "Bài học quan trọng nhất từ nhiệm vụ hôm nay là gì?\n\n[Chờ cả lớp trả lời / mở kết quả.]\n\nTrường hợp này cho thấy giải quyết khủng hoảng nợ không chỉ là giảm vay mà còn cần tăng trưởng và ổn định tài chính. Cảm ơn các bạn đã tham gia. Nhóm xin mời các câu hỏi phản biện.",
+    "controls": "Mời phản biện; kết thúc.",
+    "number": 28,
+    "mission": "H",
+    "source": "Case synthesis",
+    "expectedAnswer": "Our case shows that solving a debt crisis is not just about reducing borrowing: it also requires stronger growth and financial stability. Thank you for taking part. We welcome your questions.",
+    "previous": "D05",
+    "next": null,
+    "game": null,
+    "isMissionFinal": false,
+    "pptText": [
+      "MISSION GREECE  /  END   •   DEBRIEF / Q&A",
+      "28 / 28",
+      "FINAL ECONOMIC VERDICT",
+      "What lesson will you take from Greece?",
+      "A",
+      "Understand interacting imbalances",
+      "B",
+      "Distinguish rescue from recovery",
+      "C",
+      "Manage debt and banking risks",
+      "D",
+      "Combine credibility and productive growth",
+      "Case synthesis",
+      "HUB"
+    ]
+  }
+]

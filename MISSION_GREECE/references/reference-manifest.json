@@ -1,0 +1,26 @@
+{
+  "master": {
+    "filename": "Văn bản đã dán.txt",
+    "sha256": "07de2e1c3b96c054c72dae5c61321e827d6b19318ae264fc559020e13ec595c8"
+  },
+  "legacy": {
+    "filename": "Văn bản đã dán (1)(4).txt",
+    "sha256": "27db9e1b421b8b39c5b9bbcf9675d89178c4be082e16a511d5309210b2a91144"
+  },
+  "script": {
+    "filename": "MISSION_GREECE_SPEAKER_SCRIPT_EN_VI.docx",
+    "sha256": "9515b12b94bf6a58152c49dfecb49d5c4e104bd4b59ddde9277e34ebf359b61e"
+  },
+  "register": {
+    "filename": "05_ACADEMIC_SOURCE_REGISTER.pdf",
+    "sha256": "2e6af0b670013d9d4c1c95d6e60ca4253bf4489782af72307cd2cf3bbe40ce6b"
+  },
+  "ppt": {
+    "filename": "MISSION_GREECE_CANVA_DANH_DAU_GAME.pptx",
+    "sha256": "a313b8eaed4fc461585f3ef2799d087f057eef2d889bc38a951507287ba000f2"
+  },
+  "game": {
+    "filename": "MISSION_GREECE_GAME.html",
+    "sha256": "6e0c3401a1dfd6fff2f66e01d88217a8dcfb7a3e06b6b41c1f93b41b59ef63c7"
+  }
+}

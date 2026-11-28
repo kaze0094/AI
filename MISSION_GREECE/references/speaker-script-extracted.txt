@@ -1,0 +1,417 @@
+01  |  H01 — MISSION GREECE
+CORE 2:35  •  FICTIONAL BRIEFING
+SYSTEM — opening only
+Welcome, analysts. Your mission is to investigate the Greek debt crisis from 2009 to 2018. Choose the assigned mission: the roots, the rescue, the risks, or the way out. Everyone must predict, discuss and explain. Use historical evidence and economic models to defend your conclusion. This is a fictional briefing about a real historical crisis. Your mission starts now.
+Chào mừng các nhà phân tích. Nhiệm vụ của các bạn là điều tra cuộc khủng hoảng nợ Hy Lạp từ năm 2009 đến 2018. Chọn nhiệm vụ được giao: nguyên nhân, cứu trợ, rủi ro hoặc lối thoát. Mọi người đều phải dự đoán, thảo luận và giải thích. Hãy sử dụng bằng chứng lịch sử và mô hình kinh tế để bảo vệ kết luận. Đây là lời giao nhiệm vụ giả định về một cuộc khủng hoảng có thật. Nhiệm vụ bắt đầu ngay bây giờ.
+Phát video có giọng đọc và phụ đề theo từng câu (32 giây). Dùng phần thời gian còn lại để cả lớp chọn vai trò và thảo luận dấu hiệu khủng hoảng; không phát giọng SYSTEM ở các màn hình sau.
+ENGLISH — presenter
+Our mission is clear. We will use real evidence and economic theory, and we will distinguish classroom scenarios from historical facts. Let us examine the first warning signs.
+TIẾNG VIỆT — người thuyết trình
+Nhiệm vụ đã rõ. Chúng ta sẽ dùng bằng chứng thực tế và lý thuyết kinh tế, đồng thời phân biệt tình huống giả định với sự kiện lịch sử. Hãy xem các dấu hiệu cảnh báo đầu tiên.
+Điều khiển & chuyển cảnh
+Chuyển sang H02.
+Nguồn / ghi chú: Intro scenario; EC 2017
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+02  |  H02 — THE FIRST WARNING
+CORE 1:05  •  HISTORICAL EVIDENCE
+ENGLISH — presenter
+Look at these three numbers. Which one would you investigate first? Raise your hand for one and tell us why.
+[Wait for responses / reveal when ready.]
+Each tells a different story: the deficit is a flow, debt is a stock, and unemployment reflects the real economy. We need all three to understand the crisis.
+TIẾNG VIỆT — người thuyết trình
+Hãy nhìn ba con số. Bạn muốn điều tra chỉ số nào trước? Giơ tay chọn một chỉ số và giải thích.
+[Chờ cả lớp trả lời / mở kết quả.]
+Thâm hụt là dòng, nợ là lượng tích lũy, thất nghiệp phản ánh nền kinh tế thực. Cần cả ba để hiểu khủng hoảng.
+Điều khiển & chuyển cảnh
+Chuyển sang H03.
+Nguồn / ghi chú: EC 2017 §1.3.1; ECA 2017 §130
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+03  |  H03 — MISSION CONTROL
+CORE 1:05  •  CHOOSE YOUR QUEST
+ENGLISH — presenter
+Here are our four guiding questions. Today we will focus on the mission assigned to our group.
+[Wait for responses / reveal when ready.]
+Our four missions are independent but connected. Choose the assigned question. In each mission, everyone predicts, a few people explain, and we conclude using economics.
+TIẾNG VIỆT — người thuyết trình
+Đây là bốn câu hỏi định hướng. Hôm nay chúng ta tập trung vào nhiệm vụ được giao.
+[Chờ cả lớp trả lời / mở kết quả.]
+Bốn nhiệm vụ độc lập nhưng liên kết. Chọn câu hỏi được giao. Mỗi nhiệm vụ gồm dự đoán, giải thích và chốt kiến thức kinh tế.
+Điều khiển & chuyển cảnh
+Chọn nhiệm vụ được giao A/B/C/D.
+Nguồn / ghi chú: Guiding questions; approved blueprint
+
+04  |  A01 — OPEN THE CRISIS FILE
+CORE 0:55  •  MISSION A / BRIEFING
+ENGLISH — presenter
+What made Greece vulnerable? Choose one of the four possible causes.
+[Wait for responses / reveal when ready.]
+No single factor explains the crisis. Fiscal and external imbalances interacted with weak competitiveness and euro-area constraints. The global crisis exposed these vulnerabilities.
+TIẾNG VIỆT — người thuyết trình
+Điều gì khiến Hy Lạp dễ tổn thương? Hãy chọn một trong bốn nguyên nhân.
+[Chờ cả lớp trả lời / mở kết quả.]
+Không có nguyên nhân đơn lẻ. Mất cân đối tài khóa, đối ngoại, năng lực cạnh tranh và ràng buộc đồng euro tương tác; khủng hoảng toàn cầu bộc lộ các điểm yếu.
+Điều khiển & chuyển cảnh
+Chuyển sang A02.
+Nguồn / ghi chú: EC 2017; IMF 2019
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+05  |  A02 — FOUR PIECES OF EVIDENCE
+CORE 1:45  •  HISTORICAL EVIDENCE
+ENGLISH — presenter
+Which evidence file should we open first? As we open all four, look for a connection between them.
+[Wait for responses / reveal when ready.]
+Weak tax administration and spending pressures contributed to fiscal imbalances; the current account deficit required external financing. Unit labour costs rose faster than in the euro area. Greece could not independently devalue its currency. These weaknesses reinforced each other.
+TIẾNG VIỆT — người thuyết trình
+Chúng ta nên mở hồ sơ nào trước? Khi mở đủ bốn hồ sơ, hãy tìm mối liên hệ giữa chúng.
+[Chờ cả lớp trả lời / mở kết quả.]
+Thu thuế yếu và áp lực chi tiêu; thâm hụt vãng lai cần vốn nước ngoài. Chi phí lao động đơn vị tăng nhanh hơn khu vực euro. Hy Lạp không thể tự phá giá đồng tiền. Các điểm yếu tác động qua lại.
+Điều khiển & chuyển cảnh
+Chuyển sang A03.
+Nguồn / ghi chú: EC 2017; IMF 2019, Selected Issues pp.3–4
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+06  |  A03 — LOANABLE FUNDS CHALLENGE
+CORE 1:50  •  ECONOMIC MODEL
+ENGLISH — presenter
+If national saving falls, will the real interest rate rise, fall or stay unchanged? Vote before we reveal the shift.
+[Wait for responses / reveal when ready.]
+In a closed economy, if private saving does not fully offset a fall in public saving, national saving falls. The vertical saving curve moves left. With investment demand unchanged, the real interest rate rises and investment falls. This is crowding out under model assumptions, not a direct empirical estimate for Greece.
+TIẾNG VIỆT — người thuyết trình
+Nếu tiết kiệm quốc gia giảm, lãi suất thực tăng, giảm hay không đổi? Bình chọn trước khi xem đồ thị dịch chuyển.
+[Chờ cả lớp trả lời / mở kết quả.]
+Trong nền kinh tế đóng, tiết kiệm tư nhân không bù đủ tiết kiệm công giảm thì tiết kiệm quốc gia giảm. Đường cung dịch trái, lãi suất thực tăng và đầu tư giảm. Đây là lấn át theo giả định mô hình, không phải ước lượng thực nghiệm ở Hy Lạp.
+Điều khiển & chuyển cảnh
+Mở mô phỏng ngay trong HTML, không mở tab mới. Chuyển sang A04.
+Nguồn / ghi chú: Course Ch.1
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+07  |  A04 — INVESTMENT REALITY CHECK
+CORE 1:10  •  EVIDENCE / CHECK
+ENGLISH — presenter
+True or false: falling investment proves that government borrowing crowded it out.
+[Wait for responses / reveal when ready.]
+These draft figures compare gross capital formation, not private investment alone. The decline does not prove government borrowing caused it: recession, credit constraints and confidence also mattered. The exact WDI values remain flagged for vintage verification; our conclusion is qualitative.
+TIẾNG VIỆT — người thuyết trình
+Đúng hay sai: đầu tư giảm chứng minh vay nợ của Chính phủ đã lấn át đầu tư.
+[Chờ cả lớp trả lời / mở kết quả.]
+Bản gốc so sánh tổng vốn hình thành, không chỉ đầu tư tư nhân. Suy giảm không chứng minh vay nợ là nguyên nhân duy nhất; suy thoái, tín dụng và niềm tin cũng ảnh hưởng. Hai số WDI chưa chốt phiên bản; kết luận của chúng ta là định tính.
+Điều khiển & chuyển cảnh
+Chuyển sang A05.
+Nguồn / ghi chú: *V2.1 / WDI NE.GDI.TOTL.ZS: pending
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+08  |  A05 — FOLLOW THE FOREIGN CAPITAL
+CORE 1:40  •  ECONOMIC MODEL / DATA CHECK
+ENGLISH — presenter
+Subtract imports from exports using the draft figures on screen. What is net exports as a share of GDP?
+[Wait for responses / reveal when ready.]
+Using the draft values as a calculation exercise, NX equals minus 8.9 percent of GDP. Current account also includes net primary and secondary income; IMF reports a deficit around 11 percent. In the simplified model NX equals S minus I; in full accounting CA equals S minus I. Foreign financing supported the imbalance. Exact trade shares are pending source-vintage verification.
+TIẾNG VIỆT — người thuyết trình
+Dùng số liệu bản gốc trên màn hình, lấy xuất khẩu trừ nhập khẩu. Xuất khẩu ròng chiếm bao nhiêu phần trăm GDP?
+[Chờ cả lớp trả lời / mở kết quả.]
+Dùng số bản gốc để tính NX = −8,9% GDP. CA còn gồm thu nhập sơ cấp và thứ cấp ròng; IMF ghi nhận thâm hụt khoảng 11%. NX = S − I trong mô hình đơn giản; CA = S − I trong hạch toán đầy đủ. Tỷ trọng xuất nhập khẩu cần kiểm tra phiên bản.
+Điều khiển & chuyển cảnh
+Chuyển sang A06.
+Nguồn / ghi chú: IMF 2019; *V2.1 WDI NE.EXP.GNFS.ZS / NE.IMP.GNFS.ZS pending
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+09  |  A06 — THE SUDDEN STOP & VERDICT
+CORE 1:25  •  MISSION A / CONCLUSION
+ENGLISH — presenter
+What happens when investors stop providing new financing? Can Greece independently devalue its currency?
+[Wait for responses / reveal when ready.]
+IS–LM–BP links the three markets. We use it as an analytical framework, not a complete model of a euro member. When confidence fell, financing became difficult. Greece could not independently set monetary policy or devalue. The root cause was interacting imbalances, exposed by the sudden stop.
+TIẾNG VIỆT — người thuyết trình
+Điều gì xảy ra khi nhà đầu tư ngừng cấp vốn mới? Hy Lạp có thể tự phá giá đồng tiền không?
+[Chờ cả lớp trả lời / mở kết quả.]
+IS–LM–BP liên kết ba thị trường, chỉ dùng như khung phân tích, không mô tả đầy đủ thành viên Eurozone. Niềm tin giảm làm tài trợ khó khăn. Hy Lạp không tự quyết tiền tệ hoặc phá giá. Nguyên nhân là các mất cân đối tương tác, bộc lộ khi vốn dừng đột ngột.
+Điều khiển & chuyển cảnh
+Về H03 nếu cần nhiệm vụ khác; nếu không, chọn Final Verdict (END).
+Nguồn / ghi chú: Course Ch.2,9; IMF 2014/151
+EN transition: We have completed this mission. Let us return to Mission Control or give our final verdict.VI: Chúng ta đã hoàn thành nhiệm vụ. Hãy trở về trung tâm hoặc đưa ra kết luận cuối cùng.
+
+10  |  B01 — EMERGENCY FINANCING
+CORE 1:10  •  MISSION B / BRIEFING
+ENGLISH — presenter
+Choose A, B or C. What can emergency rescue loans achieve immediately?
+[Wait for responses / reveal when ready.]
+Answer A. Liquidity is the ability to meet immediate payments. Solvency concerns meeting obligations over time. Conditional loans buy time and can support adjustment, but cannot guarantee recovery or erase debt.
+TIẾNG VIỆT — người thuyết trình
+Chọn A, B hoặc C. Khoản vay cứu trợ khẩn cấp có thể đạt được điều gì ngay lập tức?
+[Chờ cả lớp trả lời / mở kết quả.]
+Đáp án A. Thanh khoản là khả năng thanh toán trước mắt; khả năng trả nợ dài hạn là vấn đề khác. Vay có điều kiện tạo thời gian điều chỉnh nhưng không bảo đảm phục hồi hoặc xóa nợ.
+Điều khiển & chuyển cảnh
+Chuyển sang B02.
+Nguồn / ghi chú: ESM explainer
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+11  |  B02 — THREE RESCUE FILES
+CORE 1:50  •  HISTORICAL EVIDENCE
+ENGLISH — presenter
+Match the three programmes with their periods and main features. Which one included the PSI debt exchange?
+[Wait for responses / reveal when ready.]
+First programme: initial envelope EUR110bn, urgent financing and fiscal adjustment. Second: PSI debt exchange cut face value of participating private bonds by 53.5%. Third: up to EUR86bn, actual disbursement EUR61.9bn; ended 20 August 2018. The actual disbursements were 73.0, 153.8 and 61.9 billion euros, respectively.
+TIẾNG VIỆT — người thuyết trình
+Ghép ba chương trình với giai đoạn và đặc điểm chính. Chương trình nào có hoán đổi nợ PSI?
+[Chờ cả lớp trả lời / mở kết quả.]
+Gói một cam kết ban đầu 110 tỷ euro, tài trợ và điều chỉnh tài khóa. Gói hai có PSI giảm 53,5% mệnh giá trái phiếu tư nhân tham gia. Gói ba tối đa 86 tỷ, giải ngân 61,9 tỷ, kết thúc 20/8/2018. Giải ngân thực tế lần lượt là 73,0; 153,8 và 61,9 tỷ euro.
+Điều khiển & chuyển cảnh
+Chuyển sang B03.
+Nguồn / ghi chú: ESM assistance; ESM evaluation annex 1.1
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+12  |  B03 — FOLLOW THE €288.7 BILLION
+CORE 1:50  •  HISTORICAL EVIDENCE
+ENGLISH — presenter
+Add these five disbursements. Is the total the amount Greece still owed?
+[Wait for responses / reveal when ready.]
+The sum is EUR288.7bn in gross programme disbursements. It is not grants, commitments or outstanding debt. EUR10.9bn unused EFSF recapitalisation funding was returned. The ESM programme used EUR36.3bn for debt servicing and EUR5.4bn for bank recapitalisation, among other uses.
+TIẾNG VIỆT — người thuyết trình
+Cộng năm khoản giải ngân này. Tổng đó có phải số tiền Hy Lạp còn nợ không?
+[Chờ cả lớp trả lời / mở kết quả.]
+Tổng giải ngân gộp 288,7 tỷ euro, không phải viện trợ, cam kết hay dư nợ. 10,9 tỷ EFSF chưa dùng được hoàn trả. Gói ESM dùng 36,3 tỷ trả nợ và 5,4 tỷ bổ sung vốn ngân hàng, cùng mục đích khác.
+Điều khiển & chuyển cảnh
+Chuyển sang B04.
+Nguồn / ghi chú: ESM assistance; evaluation annex 1.1; final disbursement explainer
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+13  |  B04 — RESCUE OR RECOVERY?
+CORE 1:25  •  HYPOTHETICAL SCENARIO
+ENGLISH — presenter
+Imagine receiving ten billion euros. In pairs, compare repaying old debt with supporting productive projects or bank capital.
+[Wait for responses / reveal when ready.]
+Refinancing can prevent missed payments without immediately raising productive capacity. Investment may support future output, but has costs, delays and risks. Actual programme funds had conditions; this is not a historical allocation.
+TIẾNG VIỆT — người thuyết trình
+Giả sử nhận 10 tỷ euro. Theo cặp, so sánh trả nợ cũ với hỗ trợ dự án sản xuất hoặc vốn ngân hàng.
+[Chờ cả lớp trả lời / mở kết quả.]
+Tái tài trợ tránh vỡ nợ trước mắt nhưng không lập tức tăng năng lực sản xuất. Đầu tư có thể tăng sản lượng tương lai nhưng có chi phí, độ trễ, rủi ro. Gói thực tế có điều kiện; đây chỉ là giả định.
+Điều khiển & chuyển cảnh
+Chuyển sang B05.
+Nguồn / ghi chú: Classroom scenario; ESM
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+14  |  B05 — AUSTERITY SIMULATION
+CORE 2:25  •  ECONOMIC MODEL
+ENGLISH — presenter
+If government spending falls, which curve shifts and in which direction? Everyone predict before we reveal.
+[Wait for responses / reveal when ready.]
+Fiscal tightening can lower G and household consumption via taxes. AD shifts left and short-run real output and price level fall, other things equal. Lower nominal GDP can worsen the debt ratio. Blanchard and Leigh discuss underestimated consolidation costs across countries, not proof of a single cause in Greece. Banking stress, uncertainty and investment also matter.
+TIẾNG VIỆT — người thuyết trình
+Nếu chi tiêu Chính phủ giảm, đường nào dịch chuyển và theo hướng nào? Cả lớp dự đoán trước khi mở kết quả.
+[Chờ cả lớp trả lời / mở kết quả.]
+Thắt chặt tài khóa giảm G và có thể giảm tiêu dùng do thuế. AD dịch trái, sản lượng thực và mức giá ngắn hạn giảm khi yếu tố khác giữ nguyên. GDP danh nghĩa giảm có thể làm tỷ lệ nợ xấu đi. Nghiên cứu Blanchard–Leigh không chứng minh một nguyên nhân duy nhất tại Hy Lạp; còn ngân hàng, bất ổn, đầu tư.
+Điều khiển & chuyển cảnh
+Mở mô phỏng ngay trong HTML, không mở tab mới. Chuyển sang B06.
+Nguồn / ghi chú: Course Ch.7; Blanchard & Leigh 2013
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+15  |  B06 — FINAL RESCUE ASSESSMENT
+CORE 1:50  •  MISSION B / CONCLUSION
+ENGLISH — presenter
+Vote: complete success, partial success, or immediate growth? Give one reason.
+[Wait for responses / reveal when ready.]
+Answer B. The rescue met financing needs and reduced collapse risk. The ESM reported a EUR24.1bn exit cash buffer. However, deep recession, unemployment and a large debt burden persisted. Partial success is our assessment, not a claim that rescue caused every cost.
+TIẾNG VIỆT — người thuyết trình
+Bình chọn: thành công hoàn toàn, thành công một phần hay tăng trưởng ngay lập tức? Nêu một lý do.
+[Chờ cả lớp trả lời / mở kết quả.]
+Đáp án B. Cứu trợ đáp ứng nhu cầu tài trợ, giảm nguy cơ đổ vỡ. ESM công bố đệm tiền mặt 24,1 tỷ euro khi kết thúc. Nhưng suy thoái sâu, thất nghiệp và gánh nợ vẫn còn. Thành công một phần là đánh giá nhóm, không quy mọi chi phí cho cứu trợ.
+Điều khiển & chuyển cảnh
+Về H03 nếu cần nhiệm vụ khác; nếu không, chọn Final Verdict (END).
+Nguồn / ghi chú: ESM 2018 exit; ECA 2017
+EN transition: We have completed this mission. Let us return to Mission Control or give our final verdict.VI: Chúng ta đã hoàn thành nhiệm vụ. Hãy trở về trung tâm hoặc đưa ra kết luận cuối cùng.
+
+16  |  C01 — THE DEBT PARADOX
+CORE 1:45  •  HYPOTHETICAL SCENARIO
+ENGLISH — presenter
+Calculate all three debt ratios individually. What changes when debt stays the same but nominal GDP falls?
+[Wait for responses / reveal when ready.]
+Ratios are 100%, 125% and 83.3%. The denominator is nominal GDP. Even with unchanged debt, a smaller economy can have a higher debt ratio. These are fictional figures.
+TIẾNG VIỆT — người thuyết trình
+Tự tính cả ba tỷ lệ nợ. Điều gì thay đổi khi nợ không đổi nhưng GDP danh nghĩa giảm?
+[Chờ cả lớp trả lời / mở kết quả.]
+Kết quả là 100%, 125%, 83,3%. Mẫu số là GDP danh nghĩa. Nợ không đổi nhưng quy mô kinh tế giảm có thể làm tỷ lệ nợ tăng. Số giả định.
+Điều khiển & chuyển cảnh
+Mở mô phỏng ngay trong HTML, không mở tab mới. Chuyển sang C02.
+Nguồn / ghi chú: Debt ratio identity
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+17  |  C02 — DEBT DYNAMICS
+CORE 2:25  •  HISTORICAL EVIDENCE / MODEL
+ENGLISH — presenter
+Which component contributed most to the increase in 2011? Add the three contributions.
+[Wait for responses / reveal when ready.]
+Total is +25.8 percentage points. Debt dynamics: delta d = pd + (i − g)/(1 + g) × previous d + sfa. Primary deficit is positive, surplus negative; i and g are nominal rates. Stock-flow changes include transactions not captured in the deficit. The interest-growth contribution is not interest alone.
+TIẾNG VIỆT — người thuyết trình
+Thành phần nào đóng góp lớn nhất vào mức tăng năm 2011? Cộng ba thành phần.
+[Chờ cả lớp trả lời / mở kết quả.]
+Tổng +25,8 điểm phần trăm. Công thức biến động nợ gồm thâm hụt sơ cấp, hiệu ứng lãi suất–tăng trưởng và điều chỉnh tồn lượng–dòng. Thâm hụt dương, thặng dư âm; i và g danh nghĩa. Hiệu ứng 20,7 không chỉ là lãi vay.
+Điều khiển & chuyển cảnh
+Chuyển sang C03.
+Nguồn / ghi chú: Bank of Greece, Annual Report 2016 summary, Table 12; 2015 summary Table 12 corroborates
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+18  |  C03 — FOUR DEBT RISKS
+CORE 1:45  •  ECONOMIC MODEL
+ENGLISH — presenter
+In pairs, choose one risk and explain its economic mechanism.
+[Wait for responses / reveal when ready.]
+High debt can raise interest costs, crowd out investment under conditions, increase refinancing risk and restrict fiscal space. These effects depend on maturity, interest rates, currency, growth and institutions. Liquidity and solvency are distinct.
+TIẾNG VIỆT — người thuyết trình
+Theo cặp, chọn một rủi ro và giải thích cơ chế kinh tế của nó.
+[Chờ cả lớp trả lời / mở kết quả.]
+Nợ cao có thể tăng chi phí lãi, lấn át đầu tư trong điều kiện nhất định, tăng rủi ro tái cấp vốn và hạn chế dư địa tài khóa. Tác động phụ thuộc kỳ hạn, lãi suất, tiền tệ, tăng trưởng, thể chế. Thanh khoản khác khả năng trả nợ.
+Điều khiển & chuyển cảnh
+Chuyển sang C04.
+Nguồn / ghi chú: Course Ch.1,10
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+19  |  C04 — TRADITIONAL VIEW
+CORE 1:55  •  HYPOTHETICAL SCENARIO
+ENGLISH — presenter
+Imagine a debt-financed tax cut of one hundred euros. Would you spend it, save it, or do both? Vote now.
+[Wait for responses / reveal when ready.]
+With unchanged government purchases, a tax cut reduces public saving. If private saving does not fully offset it, national saving falls. Short-run aggregate demand may rise; in the closed-economy model long-run investment and capital can fall. In an open economy foreign borrowing may instead rise.
+TIẾNG VIỆT — người thuyết trình
+Giả sử được giảm thuế 100 euro bằng vay nợ. Bạn sẽ tiêu, tiết kiệm hay cả hai? Hãy bình chọn.
+[Chờ cả lớp trả lời / mở kết quả.]
+Chi tiêu Chính phủ không đổi, giảm thuế làm tiết kiệm công giảm. Nếu tiết kiệm tư nhân không bù đủ, tiết kiệm quốc gia giảm. Tổng cầu ngắn hạn có thể tăng; trong mô hình đóng đầu tư và vốn dài hạn có thể giảm. Nền kinh tế mở có thể vay nước ngoài nhiều hơn.
+Điều khiển & chuyển cảnh
+Chuyển sang C05.
+Nguồn / ghi chú: Course Ch.10
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+20  |  C05 — RICARDIAN VIEW
+CORE 1:50  •  ECONOMIC MODEL / ROUND 2
+ENGLISH — presenter
+Now imagine that future taxes may rise. Would you change your choice? Vote again.
+[Wait for responses / reveal when ready.]
+Under Ricardian equivalence, forward-looking households save the full tax cut, so private saving offsets lower public saving and national saving is unchanged. This requires strong assumptions about future taxes, horizons and credit access. Actual votes do not prove the theory; constraints matter.
+TIẾNG VIỆT — người thuyết trình
+Bây giờ giả sử thuế tương lai có thể tăng. Bạn có đổi lựa chọn không? Bình chọn lại.
+[Chờ cả lớp trả lời / mở kết quả.]
+Theo tương đương Ricardo, hộ gia đình nhìn xa tiết kiệm toàn bộ khoản giảm thuế, bù tiết kiệm công giảm, tiết kiệm quốc gia không đổi. Cần giả định mạnh về thuế tương lai, tầm nhìn và tín dụng. Bình chọn không chứng minh lý thuyết.
+Điều khiển & chuyển cảnh
+Chuyển sang C06.
+Nguồn / ghi chú: Course Ch.10; Barro 1974
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+21  |  C06 — BANKING FEEDBACK LOOP
+CORE 2:35  •  HISTORICAL EVIDENCE / MODEL
+ENGLISH — presenter
+Arrange the four links in the feedback loop, starting with sovereign debt stress.
+[Wait for responses / reveal when ready.]
+Start with sovereign stress. Bank losses and funding constraints reduce credit; recession worsens revenues and fiscal stress. Bank of Greece reported about EUR38bn PSI-related losses and EUR117bn (44%) decline in deposits between Sep 2009 and Dec 2015. Deposits fell through uncertainty and negative loan growth; not all were withdrawals.
+TIẾNG VIỆT — người thuyết trình
+Sắp xếp bốn mắt xích của vòng phản hồi, bắt đầu từ căng thẳng nợ công.
+[Chờ cả lớp trả lời / mở kết quả.]
+Bắt đầu từ căng thẳng nợ công. Tổn thất ngân hàng và hạn chế vốn giảm tín dụng; suy thoái làm yếu thu ngân sách. BoG ghi nhận khoảng 38 tỷ tổn thất liên quan PSI và tiền gửi giảm 117 tỷ (44%) từ 9/2009–12/2015; do bất định và tín dụng giảm, không chỉ rút tiền.
+Điều khiển & chuyển cảnh
+Chuyển sang C07.
+Nguồn / ghi chú: Bank of Greece Stournaras speech 2016
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+22  |  C07 — MISSION VERDICT
+CORE 1:30  •  MISSION C / CONCLUSION
+ENGLISH — presenter
+Why can high debt remain dangerous even during fiscal adjustment? Connect the debt ratio and banking risks.
+[Wait for responses / reveal when ready.]
+High debt is dangerous when servicing and refinancing weaken growth and stability, which can worsen debt dynamics. High debt alone does not establish insolvency.
+TIẾNG VIỆT — người thuyết trình
+Vì sao nợ cao vẫn nguy hiểm trong quá trình điều chỉnh tài khóa? Hãy nối tỷ lệ nợ với rủi ro ngân hàng.
+[Chờ cả lớp trả lời / mở kết quả.]
+Nợ cao nguy hiểm khi trả nợ và tái tài trợ làm yếu tăng trưởng, ổn định và khiến động lực nợ xấu đi. Nợ cao không tự chứng minh mất khả năng trả nợ.
+Điều khiển & chuyển cảnh
+Về H03 nếu cần nhiệm vụ khác; nếu không, chọn Final Verdict (END).
+Nguồn / ghi chú: Synthesis Ch.1,10; BoG
+EN transition: We have completed this mission. Let us return to Mission Control or give our final verdict.VI: Chúng ta đã hoàn thành nhiệm vụ. Hãy trở về trung tâm hoặc đưa ra kết luận cuối cùng.
+
+23  |  D01 — ECONOMIC POLICY CHALLENGE
+CORE 0:45  •  MISSION D / BRIEFING
+ENGLISH — presenter
+In 2015, Greece faced a difficult choice. Can it restore debt sustainability without sacrificing recovery?
+[Wait for responses / reveal when ready.]
+Imagine an advisory team considering Greece’s actual 2015 challenges. Our task is to weigh policies, not to reenact a real cabinet meeting. Fiscal stability and recovery must be considered together.
+TIẾNG VIỆT — người thuyết trình
+Năm 2015, Hy Lạp đối mặt lựa chọn khó khăn. Có thể khôi phục tính bền vững nợ mà không hy sinh phục hồi không?
+[Chờ cả lớp trả lời / mở kết quả.]
+Nhóm cố vấn giả định trước thách thức có thật năm 2015. Cân nhắc chính sách, không tái hiện cuộc họp nội các thật. Cần xem xét ổn định tài khóa và phục hồi cùng nhau.
+Điều khiển & chuyển cảnh
+Chuyển sang D02.
+Nguồn / ghi chú: BoG 2016; hypothetical framing
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+24  |  D02 — FOUR POLICY OPTIONS
+CORE 1:20  •  POLICY ANALYSIS
+ENGLISH — presenter
+Choose one of these four policies. What is its benefit and one possible trade-off?
+[Wait for responses / reveal when ready.]
+Improve tax collection and spending quality without excessive contraction. Protect productive projects. Structural reforms can raise productivity but may have transition costs. Manage debt maturity and borrowing costs, and strengthen banks. No single option solves the crisis.
+TIẾNG VIỆT — người thuyết trình
+Chọn một trong bốn chính sách. Lợi ích và một đánh đổi có thể có là gì?
+[Chờ cả lớp trả lời / mở kết quả.]
+Cải thiện thu thuế, chi tiêu hiệu quả không thắt chặt quá mức. Bảo vệ đầu tư hiệu quả. Cải cách nâng năng suất nhưng có chi phí chuyển tiếp. Quản lý kỳ hạn, chi phí vay và củng cố ngân hàng. Không giải pháp đơn lẻ nào đủ.
+Điều khiển & chuyển cảnh
+Chuyển sang D03.
+Nguồn / ghi chú: Course Ch.4,7,10
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+25  |  D03 — THE GROWTH ENGINE
+CORE 1:05  •  ECONOMIC MODEL
+ENGLISH — presenter
+Can accumulating more capital alone sustain growth per worker forever?
+[Wait for responses / reveal when ready.]
+In the Solow model, more saving and capital raise the steady-state level of output per worker, with diminishing returns. Sustained growth per worker depends on technological progress in the standard model. Better growth can support debt sustainability but does not guarantee it.
+TIẾNG VIỆT — người thuyết trình
+Chỉ tích lũy thêm vốn có thể duy trì tăng trưởng trên mỗi lao động mãi mãi không?
+[Chờ cả lớp trả lời / mở kết quả.]
+Trong Solow, tiết kiệm và vốn cao hơn nâng mức sản lượng bình quân lao động dài hạn, với lợi suất giảm dần. Tăng trưởng bình quân bền vững phụ thuộc tiến bộ công nghệ trong mô hình chuẩn. Tăng trưởng hỗ trợ bền vững nợ nhưng không bảo đảm.
+Điều khiển & chuyển cảnh
+Chuyển sang D04.
+Nguồn / ghi chú: Course Ch.4
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+26  |  D04 — RECOVERY CHALLENGE
+CORE 1:30  •  HYPOTHETICAL SCENARIO
+ENGLISH — presenter
+In pairs, allocate exactly one hundred priority points across the four policies. Defend your highest priority.
+[Wait for responses / reveal when ready.]
+Our illustrative comparison is 25/30/25/20. These are priorities, not budget shares or a proven optimum. Different priorities may be reasonable under different constraints.
+TIẾNG VIỆT — người thuyết trình
+Theo cặp, phân bổ đúng 100 điểm ưu tiên cho bốn chính sách. Bảo vệ ưu tiên cao nhất.
+[Chờ cả lớp trả lời / mở kết quả.]
+So sánh minh họa nhóm 25/30/25/20. Đây là ưu tiên, không phải tỷ trọng ngân sách hay tối ưu đã chứng minh. Các ưu tiên khác nhau có thể hợp lý tùy điều kiện.
+Điều khiển & chuyển cảnh
+Mở mô phỏng ngay trong HTML, không mở tab mới. Chuyển sang D05.
+Nguồn / ghi chú: Group proposal; hypothetical
+EN transition: Now let us move to the next step.VI: Bây giờ chúng ta chuyển sang bước tiếp theo.
+
+27  |  D05 — REALITY CHECK & VERDICT
+CORE 0:50  •  MISSION D / CONCLUSION
+ENGLISH — presenter
+What combination of policies would support sustainable recovery?
+[Wait for responses / reveal when ready.]
+Greece improved fiscal outcomes but still had high public debt. The exact 2018 debt and primary balance vary by statistical vintage and definition; so we avoid quoting an unconfirmed figure. Our conclusion is a balanced policy mix, not immediate debt elimination.
+TIẾNG VIỆT — người thuyết trình
+Phối hợp những chính sách nào để hỗ trợ phục hồi bền vững?
+[Chờ cả lớp trả lời / mở kết quả.]
+Hy Lạp cải thiện tài khóa nhưng nợ vẫn cao. Tỷ lệ nợ và cân đối sơ cấp 2018 khác theo phiên bản và định nghĩa; vì vậy chúng ta không trích số chưa thống nhất. Kết luận là phối hợp chính sách, không xóa nợ ngay.
+Điều khiển & chuyển cảnh
+Về H03 nếu cần nhiệm vụ khác; nếu không, chọn Final Verdict (END).
+Nguồn / ghi chú: ESM annual report 2018; V2.1 figures flagged
+EN transition: We have completed this mission. Let us return to Mission Control or give our final verdict.VI: Chúng ta đã hoàn thành nhiệm vụ. Hãy trở về trung tâm hoặc đưa ra kết luận cuối cùng.
+
+28  |  END — FINAL ECONOMIC VERDICT
+CORE 1:00  •  DEBRIEF / Q&A
+ENGLISH — presenter
+What is the most important lesson from our mission today?
+[Wait for responses / reveal when ready.]
+Our case shows that solving a debt crisis is not just about reducing borrowing: it also requires stronger growth and financial stability. Thank you for taking part. We welcome your questions.
+TIẾNG VIỆT — người thuyết trình
+Bài học quan trọng nhất từ nhiệm vụ hôm nay là gì?
+[Chờ cả lớp trả lời / mở kết quả.]
+Trường hợp này cho thấy giải quyết khủng hoảng nợ không chỉ là giảm vay mà còn cần tăng trưởng và ổn định tài chính. Cảm ơn các bạn đã tham gia. Nhóm xin mời các câu hỏi phản biện.
+Điều khiển & chuyển cảnh
+Mời phản biện; kết thúc.
+Nguồn / ghi chú: Case synthesis

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Mission starting index 3 Back returns hub",
+    "passed": true
+  },
+  {
+    "name": "Mission starting index 9 Back returns hub",
+    "passed": true
+  },
+  {
+    "name": "Mission starting index 15 Back returns hub",
+    "passed": true
+  },
+  {
+    "name": "Mission starting index 22 Back returns hub",
+    "passed": true
+  },
+  {
+    "name": "Mission Control Next requires explicit mission selection",
+    "passed": true
+  }
+]

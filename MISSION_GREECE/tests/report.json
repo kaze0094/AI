@@ -1,0 +1,277 @@
+{
+  "started": "2026-11-28T14:57:20.015Z",
+  "checks": [
+    {
+      "name": "Missing video Play gives accessible feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Missing video can be skipped",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Opening briefing remains within H01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Opening leads to H02",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Exactly 28 registry screens",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "84 responsive production screenshots captured",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 01 starts 0/4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 01 any-order folder completion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 01 reset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 02 saving shift",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 02 saving shift resets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 03 aggregate-demand shift",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 03 aggregate-demand shift resets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 04 recession gives 125%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 04 recovery gives 83.33%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 04 invalid GDP rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 05 round-one persists into comparison",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game session persistence after reload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 06 correct ordered loop",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 06 wrong order receives corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 07 submission disabled under 100",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 07 100-point ceiling",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Game 07 submission and comparison",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Extended Quest expected dynamics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Presenter bilingual complete current scripts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission boundary returns to Mission Control",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission A independently accessible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission B independently accessible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission C independently accessible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission D independently accessible",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Keyboard home",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Fullscreen API enters",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Presenter notes blocked in fullscreen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No uncaught runtime errors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Offline reload from local production server",
+      "passed": true,
+      "detail": "Application served by local static server; no remote assets required. External network blocked below."
+    },
+    {
+      "name": "App and game work with external network blocked",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "screenshots": [
+    "tests/screenshots/desktop-01.png",
+    "tests/screenshots/desktop-02.png",
+    "tests/screenshots/desktop-03.png",
+    "tests/screenshots/desktop-04.png",
+    "tests/screenshots/desktop-05.png",
+    "tests/screenshots/desktop-06.png",
+    "tests/screenshots/desktop-07.png",
+    "tests/screenshots/desktop-08.png",
+    "tests/screenshots/desktop-09.png",
+    "tests/screenshots/desktop-10.png",
+    "tests/screenshots/desktop-11.png",
+    "tests/screenshots/desktop-12.png",
+    "tests/screenshots/desktop-13.png",
+    "tests/screenshots/desktop-14.png",
+    "tests/screenshots/desktop-15.png",
+    "tests/screenshots/desktop-16.png",
+    "tests/screenshots/desktop-17.png",
+    "tests/screenshots/desktop-18.png",
+    "tests/screenshots/desktop-19.png",
+    "tests/screenshots/desktop-20.png",
+    "tests/screenshots/desktop-21.png",
+    "tests/screenshots/desktop-22.png",
+    "tests/screenshots/desktop-23.png",
+    "tests/screenshots/desktop-24.png",
+    "tests/screenshots/desktop-25.png",
+    "tests/screenshots/desktop-26.png",
+    "tests/screenshots/desktop-27.png",
+    "tests/screenshots/desktop-28.png",
+    "tests/screenshots/laptop-01.png",
+    "tests/screenshots/laptop-02.png",
+    "tests/screenshots/laptop-03.png",
+    "tests/screenshots/laptop-04.png",
+    "tests/screenshots/laptop-05.png",
+    "tests/screenshots/laptop-06.png",
+    "tests/screenshots/laptop-07.png",
+    "tests/screenshots/laptop-08.png",
+    "tests/screenshots/laptop-09.png",
+    "tests/screenshots/laptop-10.png",
+    "tests/screenshots/laptop-11.png",
+    "tests/screenshots/laptop-12.png",
+    "tests/screenshots/laptop-13.png",
+    "tests/screenshots/laptop-14.png",
+    "tests/screenshots/laptop-15.png",
+    "tests/screenshots/laptop-16.png",
+    "tests/screenshots/laptop-17.png",
+    "tests/screenshots/laptop-18.png",
+    "tests/screenshots/laptop-19.png",
+    "tests/screenshots/laptop-20.png",
+    "tests/screenshots/laptop-21.png",
+    "tests/screenshots/laptop-22.png",
+    "tests/screenshots/laptop-23.png",
+    "tests/screenshots/laptop-24.png",
+    "tests/screenshots/laptop-25.png",
+    "tests/screenshots/laptop-26.png",
+    "tests/screenshots/laptop-27.png",
+    "tests/screenshots/laptop-28.png",
+    "tests/screenshots/tablet-01.png",
+    "tests/screenshots/tablet-02.png",
+    "tests/screenshots/tablet-03.png",
+    "tests/screenshots/tablet-04.png",
+    "tests/screenshots/tablet-05.png",
+    "tests/screenshots/tablet-06.png",
+    "tests/screenshots/tablet-07.png",
+    "tests/screenshots/tablet-08.png",
+    "tests/screenshots/tablet-09.png",
+    "tests/screenshots/tablet-10.png",
+    "tests/screenshots/tablet-11.png",
+    "tests/screenshots/tablet-12.png",
+    "tests/screenshots/tablet-13.png",
+    "tests/screenshots/tablet-14.png",
+    "tests/screenshots/tablet-15.png",
+    "tests/screenshots/tablet-16.png",
+    "tests/screenshots/tablet-17.png",
+    "tests/screenshots/tablet-18.png",
+    "tests/screenshots/tablet-19.png",
+    "tests/screenshots/tablet-20.png",
+    "tests/screenshots/tablet-21.png",
+    "tests/screenshots/tablet-22.png",
+    "tests/screenshots/tablet-23.png",
+    "tests/screenshots/tablet-24.png",
+    "tests/screenshots/tablet-25.png",
+    "tests/screenshots/tablet-26.png",
+    "tests/screenshots/tablet-27.png",
+    "tests/screenshots/tablet-28.png"
+  ],
+  "errors": [],
+  "limits": [
+    "Screenshots captured at all three sizes; automated geometry checks do not substitute for human visual inspection.",
+    "Fullscreen tested only through API state in headless Chromium."
+  ],
+  "finished": "2026-11-28T14:58:00.331Z"
+}

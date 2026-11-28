@@ -1,0 +1,1409 @@
+[AGENT 2 – CONTENT COPYWRITER]
+THE GREEK DEBT CRISIS (2009–2018)
+SPEAKER SCRIPT V2.1 · BILINGUAL CONTENT · REVISION FOR APPROVAL
+
+Tôi giữ nguyên 18 slide, bốn chương A–B–C–D, hai phương án trình bày và giới hạn 30 phút. V2.1 tập trung khắc phục các lỗi của V2.0, không thay đổi những số liệu hay kết luận đã được phê duyệt.
+1. Kết quả chỉnh sửa V2.1
+Hạng mục	Cập nhật
+Slide 16	Khôi phục đầy đủ bốn lựa chọn chính sách; không video, không đóng vai
+Slide 3	Hai đoạn chuyển riêng cho Route A+B và C+D
+Slide 11	Thay biểu đồ lỗi bằng biểu đồ phân rã có nhãn, đơn vị, nguồn
+Slide 17	Khôi phục biểu đồ phân bổ 100 điểm, phân biệt đề xuất với dữ liệu thực
+Slide Titles	Khôi phục tên chính thức theo outline 18 slide
+Nguồn số liệu	Chuẩn hóa năm, đơn vị, định nghĩa, tổ chức công bố
+Kiểm chứng	Đánh dấu các số liệu đã xác nhận và những điểm cần kiểm tra
+Thời lượng	Giữ nguyên 30:00 cho cả hai tuyến
+
+Tôi sử dụng ba ký hiệu trong hồ sơ biên tập:
+V
+Đã đối chiếu với nguồn xác định
+P
+Giữ theo dữ liệu đã phê duyệt, chờ xác nhận phiên bản
+G
+Giả định lý thuyết hoặc đề xuất của nhóm
+
+Ký hiệu này chỉ dùng trong hồ sơ biên tập, không cần đặt trên slide trình chiếu.
+2. Thời lượng chính thức
+ROUTE A+B
+30:00
+The Fall & The Rescue
+ROUTE C+D
+30:00
+The Risks & The Recovery
+
+
+Slides 1–3, gồm video mở đầu	4:45
+7 slide nội dung của mỗi route	19:15
+Slide 18 – Closing	1:00
+Q&A	4:00
+Dự phòng	1:00
+Tổng	30:00
+
+
+Route A+B
+Slide	Nội dung	Thời gian
+1	Video + opening	2:35
+2	Crisis Snapshot	1:05
+3	Investigation Roadmap	1:05
+4	The Roots of the Crisis	2:30
+5	Loanable Funds Model	3:00
+6	Open Economy & Eurozone	3:15
+7	Three Bailout Programmes	2:15
+8	Financial Assistance	2:30
+9	AD–AS	3:15
+10	Economic Checkpoint	2:30
+18	Final Verdict	1:00
+
+Route C+D
+Slide	Nội dung	Thời gian
+1–3	Common Opening	4:45
+11	The Debt Paradox	3:15
+12	The Hidden Dangers	2:30
+13	Traditional View	2:30
+14	Ricardian View	2:30
+15	Sovereign Debt–Banking Loop	3:00
+16	The Emergency Cabinet	1:45
+17	Four Pillars of Recovery	3:45
+18	Final Verdict	1:00
+
+Thời lượng được giữ như V2.0; các câu chuyển tiếp đã nằm trong thời gian của từng slide. Đây là ngân sách thời gian cần kiểm tra bằng diễn tập, không phải thời lượng đã đo từ bản thu âm.
+
+3. COMMON OPENING — BẢN SCRIPT V2.1
+Slide 01 — The Greek Crisis: A Nation Under Pressure
+2:35 · Video mục tiêu 2:10 · Speaking 0:20 · Transition 0:05
+
+Key Message: The Greek debt crisis became a much wider economic and social crisis.
+
+On-slide Content: THE GREEK DEBT CRISIS (2009–2018) — A Nation Under Pressure.
+
+English Speaker Script
+
+[Play The Press Scramble — fictional reconstruction, approximately 2:10.]
+
+That was a fictional reconstruction of the Greek crisis. The scene was dramatic, but the economic problems were real.
+
+So, how serious was the crisis? Let's examine the evidence.
+
+Bản dịch tiếng Việt
+
+[Phát video The Press Scramble — cảnh tái hiện hư cấu, khoảng 2 phút 10 giây.]
+
+Đó là một cảnh tái hiện hư cấu về cuộc khủng hoảng Hy Lạp. Tình huống mang tính kịch tính, nhưng các vấn đề kinh tế là có thật.
+
+Vậy cuộc khủng hoảng nghiêm trọng đến mức nào? Hãy cùng xem xét các bằng chứng.
+
+Transition: “Let's examine the evidence.”
+
+Source: Kịch bản video do nhóm cung cấp; bộ dữ liệu case study.
+
+V2.1 Note: Giữ nguyên một video mở đầu, không bổ sung video khác. Đề nghị ghi trên video Fictional Reconstruction — Greece, 2009. Các số liệu được công bố hồi cố cần được hiểu là số liệu lịch sử đã được cập nhật, không phải trích nguyên văn một họp báo thực tế.
+
+Slide 02 — Crisis Snapshot: Three Numbers, One Warning
+1:05 · Speaking 0:55 · Transition 0:10
+
+Key Message: Three indicators show the scale and consequences of the crisis.
+
+On-slide Content
+15.1%
+Fiscal Deficit2009 · GDP
+
+126.7%
+Public Debt2009 · GDP
+
+27.5%
+Unemployment2013 · Annual
+
+
+English Speaker Script
+
+Before we examine the causes, let's look at three important numbers.
+
+In 2009, Greece's budget deficit reached 15.1 percent of GDP, while public debt was 126.7 percent of GDP.
+
+These figures show serious pressure on government finances.
+
+But the damage did not stop there. By 2013, unemployment had reached 27.5 percent.
+
+Notice that these figures come from different years. Together, they show how a debt crisis developed into a wider economic and social problem.
+
+Bản dịch tiếng Việt
+
+Trước khi xem xét nguyên nhân, hãy nhìn vào ba con số quan trọng.
+
+Năm 2009, thâm hụt ngân sách của Hy Lạp đạt 15,1% GDP, trong khi nợ công bằng 126,7% GDP.
+
+Những con số này cho thấy áp lực nghiêm trọng đối với tài chính Chính phủ.
+
+Nhưng thiệt hại không dừng lại ở đó. Đến năm 2013, tỷ lệ thất nghiệp đã đạt 27,5%.
+
+Cần lưu ý rằng những số liệu này thuộc các năm khác nhau. Khi đặt cạnh nhau, chúng cho thấy cuộc khủng hoảng nợ đã phát triển thành một vấn đề kinh tế và xã hội rộng lớn hơn như thế nào.
+
+Transition: “To understand what happened, we need to investigate the economic evidence.”
+
+Source: Bộ số liệu case study; Bank of Greece và dữ liệu thống kê thất nghiệp Hy Lạp. 
+
+bankofgreece.gr+1
+
+Data note: 15,1% là số liệu đã khóa từ case study; một số phiên bản thống kê lịch sử công bố mức khác. Giữ nguyên 15,1%, đánh dấu P để Agent 4 kiểm tra phiên bản.
+
+Slide 03 — Investigation Roadmap: Four Questions, One Economic Crisis
+1:05 · Speaking 0:55 · Transition 0:10
+
+Key Message: The investigation consists of four connected economic questions.
+
+On-slide Content
+Chapter	Research Question
+A – The Roots	What caused the crisis?
+B – The Rescue	Did the bailouts succeed?
+C – The Risks	Why is public debt dangerous?
+D – The Way Out	How can countries reduce debt problems?
+
+English Speaker Script — Common Part
+Our case study has four main questions.
+
+First, what caused Greece's government debt crisis?
+
+Second, how did the international bailout programmes work, and did they succeed?
+
+Third, what economic risks can high public debt create?
+
+And finally, what policies can help prevent or reduce public debt problems?
+
+These four questions form one connected economic story.
+Route-specific closing — Chỉ đọc đoạn tương ứng
+ROUTE A+B
+English
+
+Today, our part focuses on the first two questions: the causes of the crisis and the results of the rescue programmes.
+
+Let's begin with the roots of the crisis.
+
+Tiếng Việt
+
+Hôm nay, phần trình bày của nhóm chúng tôi tập trung vào hai câu hỏi đầu tiên: nguyên nhân cuộc khủng hoảng và kết quả của các chương trình cứu trợ.
+
+Hãy bắt đầu với những nguyên nhân của cuộc khủng hoảng.
+
+
+ROUTE C+D
+English
+
+Today, our part focuses on the last two questions: the dangers of high public debt and the policies that can reduce these risks.
+
+Let's start with a surprising problem in Greece's debt figures.
+
+Tiếng Việt
+
+Hôm nay, phần trình bày của nhóm chúng tôi tập trung vào hai câu hỏi cuối: những nguy cơ của nợ công cao và các chính sách giúp giảm thiểu những rủi ro đó.
+
+Hãy bắt đầu với một vấn đề đáng chú ý trong số liệu nợ công của Hy Lạp.
+
+
+Bản dịch đoạn chung
+
+Case study của chúng ta gồm bốn câu hỏi chính.
+
+Thứ nhất, điều gì gây ra cuộc khủng hoảng nợ Chính phủ Hy Lạp?
+
+Thứ hai, các chương trình cứu trợ quốc tế hoạt động như thế nào và có thành công hay không?
+
+Thứ ba, nợ công cao có thể tạo ra những rủi ro kinh tế gì?
+
+Và cuối cùng, những chính sách nào có thể giúp ngăn ngừa hoặc giảm thiểu các vấn đề nợ công?
+
+Bốn câu hỏi này tạo thành một câu chuyện kinh tế có sự liên kết chặt chẽ.
+
+Source: Bốn câu hỏi trong đề case study gốc.
+
+4. ROUTE A+B — THE FALL & THE RESCUE
+Các slide 4–10 giữ lập luận đã duyệt trong V2.0. Tôi chuẩn hóa tiêu đề và trình bày lại kịch bản đầy đủ dưới đây để V2.1 có thể được sử dụng thống nhất.
+Slide 04 — The Crisis Begins: Economic Crime Scene
+2:30 · Speaking 2:10 · Transition 0:20
+
+Key Message: Four connected weaknesses made Greece vulnerable to the debt crisis.
+
+On-slide Content: Fiscal Imbalances · External Imbalances · Weak Competitiveness · Eurozone Constraints.
+
+English Speaker Script
+
+Let's start with the main causes.
+
+The Greek crisis was not caused by one problem. Four connected weaknesses made the economy vulnerable.
+
+First, Greece had large fiscal imbalances. The government continued to spend more than it collected. In 2008, the budget deficit was 10.2 percent of GDP. By 2009, it had reached 15.1 percent.
+
+Second, Greece faced external imbalances. The country spent more on imports than it earned from exports, and it depended heavily on foreign financing. Its current account deficit was around 11 percent of GDP in 2009.
+
+Third, Greece had weak competitiveness. Between 2001 and 2009, nominal unit labour costs increased by about 50 percent in Greece, compared with around 20 percent in the Euro Area.
+
+This made Greek production relatively more expensive.
+
+Finally, Greece faced Eurozone constraints. Because it used the euro, it could not independently devalue a national currency or set its own monetary policy.
+
+When international investors lost confidence, these weaknesses became much more serious.
+
+Therefore, the crisis was not simply a problem of excessive government borrowing. It reflected several economic imbalances that had developed over time.
+
+Bản dịch tiếng Việt
+
+Hãy bắt đầu với những nguyên nhân chính.
+
+Cuộc khủng hoảng Hy Lạp không xuất phát từ một vấn đề duy nhất. Bốn điểm yếu có liên hệ với nhau khiến nền kinh tế trở nên dễ bị tổn thương.
+
+Thứ nhất, Hy Lạp có những mất cân đối tài khóa lớn. Chính phủ liên tục chi tiêu nhiều hơn nguồn thu. Năm 2008, thâm hụt ngân sách bằng 10,2% GDP. Đến năm 2009, con số này đạt 15,1%.
+
+Thứ hai, Hy Lạp phải đối mặt với mất cân đối đối ngoại. Quốc gia này chi tiêu cho nhập khẩu nhiều hơn thu nhập từ xuất khẩu và phụ thuộc lớn vào nguồn vốn nước ngoài. Thâm hụt tài khoản vãng lai năm 2009 khoảng 11% GDP.
+
+Thứ ba, năng lực cạnh tranh của Hy Lạp yếu. Giai đoạn 2001–2009, chi phí lao động đơn vị danh nghĩa tăng khoảng 50%, so với mức khoảng 20% của khu vực đồng euro.
+
+Điều này khiến sản xuất tại Hy Lạp trở nên tương đối đắt đỏ hơn.
+
+Cuối cùng, Hy Lạp chịu các hạn chế của Eurozone. Vì sử dụng đồng euro, quốc gia này không thể tự phá giá đồng tiền quốc gia hoặc tự quyết định chính sách tiền tệ.
+
+Khi nhà đầu tư quốc tế mất niềm tin, những điểm yếu này trở nên nghiêm trọng hơn nhiều.
+
+Vì vậy, cuộc khủng hoảng không đơn thuần là vấn đề Chính phủ vay nợ quá nhiều. Nó phản ánh nhiều mất cân đối kinh tế đã tích tụ qua thời gian.
+
+Transition: “Let's use the Loanable Funds Model to understand how government deficits can affect saving and investment.”
+
+Source: Case study; IMF Greece; phân tích nhóm. P: Cần chốt nguồn và định nghĩa thống kê cho mức tăng unit labour costs 50% và 20%.
+
+Slide 05 — Economic Lab: The Loanable Funds Model
+3:00 · Speaking 2:20 · Interaction 0:25 · Transition 0:15
+
+Key Message: Budget deficits can reduce national saving and crowd out private investment under the closed-economy assumptions.
+
+On-slide Content
+\[
+S=S_{\text{private}}+S_{\text{public}},\quad S_{\text{public}}=T-G
+\]
+
+Budget deficit ↑ → National saving ↓ → Real interest rate ↑ → Private investment ↓.
+
+English Speaker Script
+
+How can a budget deficit affect investment?
+
+We use the Loanable Funds Model from Chapter 1.
+
+In this model, saving is the supply of loanable funds, while investment is the demand for funds.
+
+National saving includes private saving and public saving. Public saving equals tax revenue minus government spending.
+
+When government spending exceeds tax revenue, public saving is negative. If private saving does not increase enough to offset this, national saving falls.
+
+[Audience prediction]
+
+Here is a quick question. If the supply of loanable funds decreases, what happens to the real interest rate?
+
+A: It rises. B: It falls. C: It stays the same.
+
+[Reveal A]
+
+Correct. In the closed-economy model, the supply curve shifts left. The real interest rate rises, and some private investment is crowded out.
+
+In Greece, gross capital formation decreased from 26.7 percent of GDP in 2007 to 12.1 percent in 2013.
+
+This shows a major investment decline, but it does not prove that crowding-out caused all of it. The recession, banking problems and weaker confidence also mattered.
+
+Greece was an open economy, so foreign financing was another important part of the story.
+
+Bản dịch tiếng Việt
+
+Thâm hụt ngân sách có thể ảnh hưởng đến đầu tư như thế nào?
+
+Chúng ta sử dụng mô hình thị trường vốn cho vay trong Chương 1.
+
+Trong mô hình này, tiết kiệm tạo ra nguồn cung vốn, còn đầu tư là nhu cầu vốn.
+
+Tiết kiệm quốc gia gồm tiết kiệm tư nhân và tiết kiệm công. Tiết kiệm công bằng thu ngân sách từ thuế trừ chi tiêu Chính phủ.
+
+Khi chi tiêu Chính phủ lớn hơn nguồn thu thuế, tiết kiệm công mang giá trị âm. Nếu tiết kiệm tư nhân không tăng đủ để bù đắp, tiết kiệm quốc gia giảm.
+
+[Khán giả dự đoán]
+
+Có một câu hỏi nhanh. Nếu cung vốn cho vay giảm, lãi suất thực sẽ thay đổi như thế nào?
+
+A: Tăng. B: Giảm. C: Không đổi.
+
+[Hiện đáp án A]
+
+Chính xác. Trong mô hình nền kinh tế đóng, đường cung dịch trái. Lãi suất thực tăng và một phần đầu tư tư nhân bị lấn át.
+
+Tại Hy Lạp, tổng vốn hình thành giảm từ 26,7% GDP năm 2007 xuống 12,1% năm 2013.
+
+Điều này cho thấy đầu tư suy giảm rất mạnh, nhưng không chứng minh toàn bộ sự suy giảm là do hiệu ứng lấn át. Suy thoái, các vấn đề ngân hàng và sự suy giảm niềm tin cũng có tác động.
+
+Hy Lạp là một nền kinh tế mở, vì vậy nguồn tài trợ nước ngoài là một phần quan trọng khác của câu chuyện.
+
+Transition: “But Greece was not a closed economy. Where did the additional financing come from?”
+
+Source: Intermediate Macroeconomics, Chapter 1–2. P: Gross capital formation, World Bank WDI, đơn vị % GDP; cần ghi mã chỉ tiêu và ngày truy xuất trong danh mục nguồn.
+
+Slide 06 — Open Economy: Why Did Greece Depend on Foreign Capital?
+3:15 · Speaking 2:50 · Transition 0:25
+
+Key Message: External deficits increased dependence on foreign capital, while Eurozone membership limited independent adjustment.
+
+On-slide Content
+\[
+NX=S-I \quad \text{(simplified model)}
+\]
+
+\[
+CA=S-I \quad \text{(full accounting identity)}
+\]
+
+IS–LM–BP: Goods market · Money market · External balance.
+
+English Speaker Script
+
+Now, let's move to the open economy.
+
+In the simplified model from Chapter 2, net exports equal national saving minus investment.
+
+If investment is greater than saving, a country needs financing from abroad.
+
+In the full national accounts, the current account equals saving minus investment. The current account also includes cross-border income and transfers, so it is not exactly the same as net exports.
+
+This distinction is important for Greece.
+
+In 2009, exports were 18.7 percent of GDP, while imports were 27.6 percent. The current account deficit was around 11 percent of GDP.
+
+Foreign capital helped finance this imbalance.
+
+The IS–LM–BP framework connects three markets. IS shows the goods market, LM shows the money market, and BP represents external balance in the simplified course framework.
+
+Before the crisis, private capital inflows helped finance Greece's external deficit.
+
+When investors lost confidence, capital inflows fell sharply and borrowing became more expensive. This is called a sudden stop.
+
+The problem was more difficult because Greece belonged to the Eurozone.
+
+It could not independently devalue its currency or set its own monetary policy.
+
+Instead, adjustment depended more heavily on wages, prices, fiscal policy and structural reforms.
+
+Bản dịch tiếng Việt
+
+Bây giờ, chúng ta chuyển sang nền kinh tế mở.
+
+Trong mô hình giản lược của Chương 2, xuất khẩu ròng bằng tiết kiệm quốc gia trừ đầu tư.
+
+Nếu đầu tư lớn hơn tiết kiệm, một quốc gia cần nguồn tài trợ từ nước ngoài.
+
+Trong hệ thống tài khoản quốc gia đầy đủ, tài khoản vãng lai bằng tiết kiệm trừ đầu tư. Tài khoản vãng lai còn bao gồm thu nhập và chuyển giao xuyên biên giới, nên không hoàn toàn giống xuất khẩu ròng.
+
+Sự phân biệt này rất quan trọng đối với Hy Lạp.
+
+Năm 2009, xuất khẩu bằng 18,7% GDP, trong khi nhập khẩu bằng 27,6%. Thâm hụt tài khoản vãng lai khoảng 11% GDP.
+
+Vốn nước ngoài giúp tài trợ cho sự mất cân đối này.
+
+Khung IS–LM–BP kết nối ba thị trường. IS thể hiện thị trường hàng hóa, LM thể hiện thị trường tiền tệ, còn BP thể hiện cân bằng đối ngoại trong mô hình giản lược của môn học.
+
+Trước khủng hoảng, dòng vốn tư nhân từ nước ngoài giúp tài trợ cho thâm hụt đối ngoại của Hy Lạp.
+
+Khi các nhà đầu tư mất niềm tin, dòng vốn vào giảm mạnh và chi phí vay tăng lên. Đây là hiện tượng dòng vốn dừng đột ngột.
+
+Vấn đề trở nên khó khăn hơn vì Hy Lạp thuộc Eurozone.
+
+Quốc gia này không thể tự phá giá đồng tiền hoặc tự quyết chính sách tiền tệ.
+
+Thay vào đó, quá trình điều chỉnh phụ thuộc nhiều hơn vào tiền lương, giá cả, chính sách tài khóa và cải cách cơ cấu.
+
+Transition: “When normal market financing became difficult, Greece needed international assistance.”
+
+Source: Intermediate Macroeconomics, Chapter 2 và Chapter 9. P: Xuất khẩu 18,7%, nhập khẩu 27,6%, tài khoản vãng lai khoảng −11% GDP năm 2009, cần chốt cùng nguồn và hệ quy chiếu.
+
+Slide 07 — Three Bailout Programmes: Three Attempts to Save Greece
+2:15 · Speaking 2:00 · Transition 0:15
+
+Key Message: Three rescue programmes provided financial support linked to policy reforms.
+
+On-slide Content
+Programme	Period	Actual Disbursement
+First	2010–2012	€73.0bn
+Second	2012–2015	€153.8bn
+Third	2015–2018	€61.9bn
+
+English Speaker Script
+
+Greece received three international assistance programmes between 2010 and 2018.
+
+The first programme began in 2010. Euro area governments and the IMF agreed on an initial package of 110 billion euros, but the actual disbursement was 73 billion euros.
+
+The main goals were to meet urgent financing needs, reduce fiscal deficits and restore confidence.
+
+The second programme began in 2012. It disbursed 153.8 billion euros.
+
+An important part was Private Sector Involvement, or PSI. Private bondholders accepted a reduction in the face value of Greek government bonds.
+
+This helped reduce part of the debt burden.
+
+The third programme began in 2015 under the European Stability Mechanism.
+
+Its maximum authorised size was 86 billion euros, but 61.9 billion euros was actually disbursed.
+
+The programme ended on 20 August 2018.
+
+Together, the three programmes provided 288.7 billion euros in financial assistance.
+
+But receiving financial support was only one part of the challenge.
+
+Bản dịch tiếng Việt
+
+Hy Lạp nhận ba chương trình hỗ trợ quốc tế trong giai đoạn 2010–2018.
+
+Chương trình thứ nhất bắt đầu năm 2010. Các Chính phủ Eurozone và IMF thống nhất gói hỗ trợ ban đầu 110 tỷ euro, nhưng số tiền thực tế giải ngân là 73 tỷ euro.
+
+Mục tiêu chính là đáp ứng nhu cầu tài trợ cấp bách, giảm thâm hụt tài khóa và khôi phục niềm tin.
+
+Chương trình thứ hai bắt đầu năm 2012, giải ngân 153,8 tỷ euro.
+
+Một phần quan trọng là sự tham gia của chủ nợ tư nhân, gọi là PSI. Những người nắm giữ trái phiếu tư nhân chấp nhận giảm mệnh giá trái phiếu Chính phủ Hy Lạp.
+
+Điều này giúp giảm một phần gánh nặng nợ.
+
+Chương trình thứ ba bắt đầu năm 2015 dưới sự quản lý của Cơ chế Bình ổn châu Âu.
+
+Quy mô được phê duyệt tối đa là 86 tỷ euro, nhưng thực tế giải ngân 61,9 tỷ euro.
+
+Chương trình kết thúc ngày 20/8/2018.
+
+Tổng cộng, ba chương trình cung cấp 288,7 tỷ euro hỗ trợ tài chính.
+
+Nhưng nhận được hỗ trợ tài chính mới chỉ là một phần của thách thức.
+
+Transition: “Let's examine where this money came from and what it was used for.”
+
+Source: European Stability Mechanism, Greece: Financial Assistance Programmes. 
+
+European Stability Mechanism
+
+
+Slide 08 — €288.7 Billion: Where Did the Money Come From?
+2:30 · Speaking 2:15 · Transition 0:15
+
+Key Message: Bailout loans addressed financing needs but did not automatically create new productive capacity.
+
+On-slide Content
+Lender	Disbursed
+GLF	€52.9bn
+IMF – Programme 1	€20.1bn
+EFSF	€141.8bn
+IMF – Programme 2	€12.0bn
+ESM	€61.9bn
+Total	€288.7bn
+
+English Speaker Script
+
+The total amount of assistance was 288.7 billion euros.
+
+However, these were loans with conditions, not free grants.
+
+In the first programme, euro area countries provided 52.9 billion euros, while the IMF provided 20.1 billion.
+
+In the second programme, the EFSF provided 141.8 billion euros, and the IMF provided another 12 billion.
+
+The third programme provided 61.9 billion euros through the ESM.
+
+Much of this funding helped Greece meet government obligations and repay existing debt.
+
+Some support also strengthened the banking system. The third programme included 5.4 billion euros for bank recapitalisation.
+
+This means providing capital to help banks remain financially stable.
+
+The key point is that borrowing to repay old debt does not automatically create new investment or higher productivity.
+
+Financial support can address liquidity problems, meaning a shortage of funds needed for immediate payments.
+
+But long-term debt sustainability also requires the ability to repay debt over time.
+
+Therefore, large rescue loans did not guarantee a strong economic recovery.
+
+Bản dịch tiếng Việt
+
+Tổng số tiền hỗ trợ là 288,7 tỷ euro.
+
+Tuy nhiên, đây là các khoản vay có điều kiện, không phải viện trợ miễn phí.
+
+Trong chương trình đầu tiên, các nước Eurozone cung cấp 52,9 tỷ euro, còn IMF cung cấp 20,1 tỷ euro.
+
+Trong chương trình thứ hai, EFSF cung cấp 141,8 tỷ euro và IMF cung cấp thêm 12 tỷ euro.
+
+Chương trình thứ ba cung cấp 61,9 tỷ euro thông qua ESM.
+
+Phần lớn nguồn vốn giúp Hy Lạp đáp ứng các nghĩa vụ của Chính phủ và thanh toán nợ hiện có.
+
+Một phần hỗ trợ cũng giúp củng cố hệ thống ngân hàng. Chương trình thứ ba bao gồm 5,4 tỷ euro dành cho tái cấp vốn ngân hàng.
+
+Điều này có nghĩa là bổ sung vốn để giúp các ngân hàng duy trì ổn định tài chính.
+
+Điểm quan trọng là vay để trả nợ cũ không tự động tạo ra đầu tư mới hoặc năng suất cao hơn.
+
+Hỗ trợ tài chính có thể giải quyết vấn đề thanh khoản, tức tình trạng thiếu tiền để thực hiện các khoản thanh toán trước mắt.
+
+Nhưng tính bền vững của nợ dài hạn còn đòi hỏi khả năng trả nợ theo thời gian.
+
+Vì vậy, các khoản cứu trợ lớn không bảo đảm nền kinh tế phục hồi mạnh mẽ.
+
+Transition: “The rescue loans provided time, but fiscal adjustment also created economic costs.”
+
+Source: ESM, số giải ngân ba chương trình và phân bổ sử dụng vốn chương trình thứ ba. 
+
+European Stability Mechanism+1
+
+
+Slide 09 — AD-AS Model: The Cost of Fiscal Adjustment
+3:15 · Speaking 2:50 · Transition 0:25
+
+Key Message: Fiscal adjustment can reduce aggregate demand and employment in the short run.
+
+On-slide Content
+\[
+AD=C+I+G+NX
+\]
+
+Fiscal consolidation → AD shifts left → Real GDP and employment may decline.
+
+English Speaker Script
+
+The rescue programmes required Greece to carry out major fiscal adjustments.
+
+These measures included higher taxes and lower government spending.
+
+Why could they make the recession worse in the short run?
+
+The AD–AS Model helps us explain this.
+
+Aggregate demand includes consumption, investment, government spending and net exports.
+
+When government spending falls, the G component decreases.
+
+Higher taxes can also reduce household disposable income and consumption.
+
+As a result, aggregate demand shifts to the left.
+
+In the short run, when prices and wages do not adjust immediately, real GDP and employment can fall.
+
+There is also a negative feedback effect.
+
+When GDP decreases, tax revenue may fall, unemployment may rise, and the debt-to-GDP ratio can remain high because GDP is the denominator.
+
+This was a serious problem for Greece.
+
+Research by Blanchard and Leigh suggests that the negative growth effects of fiscal consolidation during the crisis were sometimes underestimated.
+
+However, austerity was not the only cause of Greece's recession.
+
+Banking problems, reduced investment and political uncertainty also mattered.
+
+Because Greece belonged to the Eurozone, it could not independently devalue its currency or set its own monetary policy.
+
+Fiscal adjustment was important, but its timing and design involved major economic costs.
+
+Bản dịch tiếng Việt
+
+Các chương trình cứu trợ yêu cầu Hy Lạp thực hiện những điều chỉnh tài khóa lớn.
+
+Những biện pháp này bao gồm tăng thuế và giảm chi tiêu Chính phủ.
+
+Tại sao chúng có thể làm suy thoái nghiêm trọng hơn trong ngắn hạn?
+
+Mô hình AD–AS giúp chúng ta giải thích điều này.
+
+Tổng cầu bao gồm tiêu dùng, đầu tư, chi tiêu Chính phủ và xuất khẩu ròng.
+
+Khi chi tiêu Chính phủ giảm, thành phần G giảm.
+
+Thuế cao hơn cũng có thể làm giảm thu nhập khả dụng và tiêu dùng của hộ gia đình.
+
+Kết quả là đường tổng cầu dịch chuyển sang trái.
+
+Trong ngắn hạn, khi giá cả và tiền lương chưa điều chỉnh ngay lập tức, GDP thực và việc làm có thể giảm.
+
+Ngoài ra còn có một vòng phản hồi tiêu cực.
+
+Khi GDP giảm, nguồn thu thuế có thể giảm, thất nghiệp có thể tăng và tỷ lệ nợ/GDP vẫn có thể cao vì GDP là mẫu số.
+
+Đây là một vấn đề nghiêm trọng đối với Hy Lạp.
+
+Nghiên cứu của Blanchard và Leigh cho thấy tác động tiêu cực đến tăng trưởng của việc điều chỉnh tài khóa trong khủng hoảng đôi khi đã bị đánh giá thấp.
+
+Tuy nhiên, chính sách thắt lưng buộc bụng không phải nguyên nhân duy nhất gây suy thoái tại Hy Lạp.
+
+Các vấn đề ngân hàng, đầu tư giảm và bất ổn chính trị cũng đóng vai trò quan trọng.
+
+Vì Hy Lạp thuộc Eurozone, quốc gia này không thể tự phá giá đồng tiền hoặc tự quyết chính sách tiền tệ.
+
+Điều chỉnh tài khóa là quan trọng, nhưng thời điểm và cách thiết kế chính sách tạo ra những chi phí kinh tế lớn.
+
+Transition: “After considering these costs, we can evaluate the results of the rescue programmes.”
+
+Source: Intermediate Macroeconomics, Chapter 7; Blanchard & Leigh (2013).
+
+Slide 10 — Economic Checkpoint: Did the Bailouts Succeed?
+2:30 · Quizizz 1:00 · Assessment 1:15 · Transition 0:15
+
+Key Message: The bailout programmes were partially successful.
+
+On-slide Content: Financial stabilisation achieved · Economic recovery remained costly · Verdict: Partially successful.
+
+English Speaker Script
+
+We have examined the rescue programmes and their economic effects.
+
+Now, let's answer one question on Quizizz.
+
+Which statement best describes the results?
+
+A. The programmes completely solved the debt crisis.
+
+B. They provided important financial support, but recovery remained difficult.
+
+C. They immediately restored strong economic growth.
+
+[Reveal answer]
+
+The correct answer is B.
+
+The programmes helped Greece meet urgent financing needs and reduced the risk of a disorderly financial collapse.
+
+They supported important reforms, and the third programme ended in August 2018.
+
+However, Greece also experienced a deep recession, very high unemployment and a continuing debt burden.
+
+Our conclusion is that the rescue programmes were partially successful.
+
+They helped manage the immediate financial emergency, but they did not guarantee a fast economic recovery.
+
+Bản dịch tiếng Việt
+
+Chúng ta đã xem xét các chương trình cứu trợ và tác động kinh tế của chúng.
+
+Bây giờ, hãy trả lời một câu hỏi trên Quizizz.
+
+Nhận định nào mô tả chính xác nhất kết quả?
+
+A. Các chương trình giải quyết hoàn toàn khủng hoảng nợ.
+
+B. Chúng cung cấp hỗ trợ tài chính quan trọng, nhưng quá trình phục hồi vẫn khó khăn.
+
+C. Chúng ngay lập tức khôi phục tăng trưởng kinh tế mạnh mẽ.
+
+[Hiện đáp án]
+
+Đáp án đúng là B.
+
+Các chương trình giúp Hy Lạp đáp ứng nhu cầu tài trợ cấp bách và giảm nguy cơ đổ vỡ tài chính hỗn loạn.
+
+Chúng hỗ trợ các cải cách quan trọng và chương trình thứ ba kết thúc vào tháng 8/2018.
+
+Tuy nhiên, Hy Lạp cũng trải qua suy thoái sâu, thất nghiệp rất cao và gánh nặng nợ tiếp tục kéo dài.
+
+Kết luận của nhóm là các chương trình cứu trợ thành công một phần.
+
+Chúng giúp xử lý tình trạng khẩn cấp về tài chính, nhưng không bảo đảm phục hồi kinh tế nhanh chóng.
+
+Transition: “This shows that financial rescue and economic recovery are not the same thing.”
+
+Source: ESM; European Court of Auditors, Special Report 17/2017.
+
+5. ROUTE C+D — THE RISKS & THE RECOVERY
+Slide 11 — The Debt Paradox: Why Did the Debt Ratio Keep Rising?
+3:15 · Speaking 2:55 · Transition 0:20
+
+Key Message: Fiscal adjustment alone cannot determine the debt ratio; growth, interest costs and stock-flow changes also matter.
+
+On-slide Content
+\[
+\Delta d_t=pbdef_t+\frac{i_t-g_t}{1+g_t}d_{t-1}+sfa_t
+\]
+
+Greece, 2011 — Contributions to the change in Debt/GDP
+
+0 pp6 pp12 pp18 pp24 ppPrimary deficitSnowball effectStock-flow adjustment
+
+
+
+
+
+
+
+
+
+Bank of Greece, Summary of Annual Report 2016. Unit: percentage points.
+
+
+
+
+
+
+Primary deficit	'+3.0 pp
+Snowball effect	'+20.7 pp
+Deficit–debt adjustment	'+2.1 pp
+Total change	'+25.8 pp
+
+Source: Bank of Greece, Summary of the Annual Report 2016, Table 7. Contributions are percentage points of the debt-to-GDP ratio.
+English Speaker Script
+
+Let's begin with a puzzle.
+
+Greece introduced fiscal adjustment measures. So why did the debt-to-GDP ratio remain so high?
+
+The answer is that public debt depends on more than the annual budget deficit.
+
+The debt ratio compares government debt with the size of the economy. When GDP falls, this ratio can increase even if the government is trying to control borrowing.
+
+We use the Debt Dynamics Equation to explain this.
+
+It has three main components.
+
+The first is the primary deficit, which excludes interest payments.
+
+The second is the snowball effect. This depends on the difference between the average interest rate on government debt and nominal GDP growth.
+
+The third is stock-flow adjustment, which includes debt changes not fully explained by the budget deficit.
+
+Now, look at Greece in 2011.
+
+The primary deficit contributed 3.0 percentage points to the debt ratio increase.
+
+The snowball effect contributed 20.7 percentage points.
+
+And stock-flow adjustment added another 2.1 percentage points.
+
+Together, these factors increased the debt-to-GDP ratio by 25.8 percentage points.
+
+The snowball effect was the largest contributor.
+
+This shows why reducing fiscal deficits is important, but economic growth is also essential for debt sustainability.
+
+Bản dịch tiếng Việt
+
+Hãy bắt đầu bằng một nghịch lý.
+
+Hy Lạp đã thực hiện các biện pháp điều chỉnh tài khóa. Vậy tại sao tỷ lệ nợ/GDP vẫn cao như vậy?
+
+Câu trả lời là nợ công phụ thuộc vào nhiều yếu tố hơn thâm hụt ngân sách hằng năm.
+
+Tỷ lệ nợ so sánh nợ Chính phủ với quy mô nền kinh tế. Khi GDP giảm, tỷ lệ này có thể tăng ngay cả khi Chính phủ đang cố kiểm soát vay nợ.
+
+Chúng ta sử dụng phương trình động lực nợ công để giải thích.
+
+Phương trình có ba thành phần chính.
+
+Thứ nhất là thâm hụt sơ cấp, không bao gồm chi phí trả lãi.
+
+Thứ hai là hiệu ứng quả cầu tuyết. Nó phụ thuộc vào chênh lệch giữa lãi suất bình quân của nợ Chính phủ và tốc độ tăng GDP danh nghĩa.
+
+Thứ ba là điều chỉnh dòng–tồn kho, bao gồm các thay đổi của nợ không được giải thích đầy đủ bởi thâm hụt ngân sách.
+
+Bây giờ, hãy nhìn vào Hy Lạp năm 2011.
+
+Thâm hụt sơ cấp đóng góp 3,0 điểm phần trăm vào mức tăng tỷ lệ nợ.
+
+Hiệu ứng quả cầu tuyết đóng góp 20,7 điểm phần trăm.
+
+Điều chỉnh dòng–tồn kho đóng góp thêm 2,1 điểm phần trăm.
+
+Tổng cộng, những yếu tố này làm tỷ lệ nợ/GDP tăng 25,8 điểm phần trăm.
+
+Hiệu ứng quả cầu tuyết đóng góp lớn nhất.
+
+Điều này cho thấy giảm thâm hụt tài khóa là quan trọng, nhưng tăng trưởng kinh tế cũng rất cần thiết để bảo đảm tính bền vững của nợ.
+
+Transition: “Now that we understand why the debt ratio can rise, let's examine the risks this creates.”
+
+Source: Bank of Greece, Summary of the Annual Report 2016, Table 7, phần thay đổi tỷ lệ nợ Chính phủ. V 
+
+bankofgreece.gr
+
+Additional Academic Notes: Quy ước thâm hụt sơ cấp dương, thặng dư âm. \(i\) và \(g\) đều là đại lượng danh nghĩa; \(g\) là tăng trưởng GDP danh nghĩa, không phải tăng trưởng GDP thực. Stock-flow adjustment trong báo cáo gốc còn được gọi là deficit–debt adjustment. Không dùng từ “20,7% nợ tăng do lãi vay” vì đây là 20,7 điểm phần trăm đóng góp vào thay đổi tỷ lệ nợ/GDP, không phải phần trăm của tổng nợ.
+
+Slide 12 — The Hidden Dangers of Public Debt
+2:30 · Speaking 2:15 · Transition 0:15
+
+Key Message: Public debt creates risks through financial obligations, investment, liquidity and limited fiscal flexibility.
+
+On-slide Content: Debt Servicing Burden · Crowding-out · Liquidity & Solvency Risks · Limited Fiscal Space.
+
+English Speaker Script
+
+High public debt can create four major economic risks.
+
+First, the debt servicing burden. Governments may need to use more revenue to pay interest and repay debt, leaving fewer resources for public services and productive investment.
+
+Second, crowding-out. When financial resources are limited, higher government borrowing may put pressure on private investment.
+
+However, this is not an automatic result of every increase in public debt.
+
+Third, liquidity and solvency risks.
+
+Liquidity means having enough money to make payments on time.
+
+Solvency means being able to meet debt obligations over the long term.
+
+A government can face an immediate liquidity problem even when its long-term position is more manageable.
+
+Finally, high debt may reduce fiscal space.
+
+This means the government has less room to respond to recession or unexpected economic shocks without threatening debt sustainability.
+
+Greece faced these problems while its economy was already contracting.
+
+This made fiscal adjustment and economic recovery especially difficult.
+
+Bản dịch tiếng Việt
+
+Nợ công cao có thể tạo ra bốn rủi ro kinh tế lớn.
+
+Thứ nhất là gánh nặng trả nợ. Chính phủ có thể phải sử dụng nhiều nguồn thu hơn để trả lãi và nợ gốc, khiến nguồn lực dành cho dịch vụ công và đầu tư tạo năng suất giảm đi.
+
+Thứ hai là hiệu ứng lấn át. Khi nguồn lực tài chính bị giới hạn, Chính phủ vay nhiều hơn có thể gây áp lực lên đầu tư tư nhân.
+
+Tuy nhiên, đây không phải hệ quả tự động của mọi sự gia tăng nợ công.
+
+Thứ ba là rủi ro thanh khoản và khả năng thanh toán.
+
+Thanh khoản nghĩa là có đủ tiền để thực hiện các khoản thanh toán đúng hạn.
+
+Khả năng thanh toán nghĩa là có thể thực hiện nghĩa vụ nợ trong dài hạn.
+
+Một Chính phủ có thể gặp khó khăn thanh khoản trước mắt ngay cả khi vị thế dài hạn vẫn dễ quản lý hơn.
+
+Cuối cùng, nợ cao có thể làm giảm dư địa tài khóa.
+
+Điều này có nghĩa là Chính phủ có ít khả năng ứng phó với suy thoái hoặc những cú sốc kinh tế bất ngờ hơn mà không đe dọa tính bền vững của nợ.
+
+Hy Lạp phải đối mặt với những vấn đề này trong khi nền kinh tế đang suy giảm.
+
+Điều đó khiến việc điều chỉnh tài khóa và phục hồi kinh tế đặc biệt khó khăn.
+
+Transition: “Economists have different views about how public debt affects saving, investment and growth.”
+
+Source: Intermediate Macroeconomics, Chapters 1 và 10.
+
+Slide 13 — Traditional View: When Government Debt Reduces Private Investment
+2:30 · Speaking 2:15 · Transition 0:15
+
+Key Message: Debt-financed tax cuts may increase short-term demand but reduce saving and private investment over time.
+
+On-slide Content: Tax Cut → Consumption ↑ → National Saving ↓ → Potential Crowding-out.
+
+English Speaker Script
+
+The first perspective is the Traditional View of Government Debt.
+
+Imagine that the government cuts taxes but keeps its spending unchanged.
+
+Because tax revenue falls, the government needs to borrow more.
+
+In the short run, households have more disposable income. They may spend more, increasing aggregate demand and temporarily raising output and employment.
+
+But the long-run effect can be different.
+
+Lower government revenue reduces public saving.
+
+If private saving does not rise enough to offset this decrease, national saving falls.
+
+In the closed-economy Loanable Funds Model, the supply of funds shifts left, the real interest rate rises, and private investment may decrease.
+
+Over time, lower investment can reduce capital accumulation and productive capacity.
+
+In an open economy, some effects may also appear through international capital flows and net exports.
+
+This is a theoretical example. We are not claiming that Greece followed this exact tax-cut policy during the crisis.
+
+Bản dịch tiếng Việt
+
+Quan điểm đầu tiên là Quan điểm Truyền thống về nợ Chính phủ.
+
+Hãy tưởng tượng Chính phủ giảm thuế nhưng vẫn giữ nguyên chi tiêu.
+
+Vì nguồn thu thuế giảm, Chính phủ cần vay thêm.
+
+Trong ngắn hạn, hộ gia đình có nhiều thu nhập khả dụng hơn. Họ có thể chi tiêu nhiều hơn, làm tăng tổng cầu và tạm thời làm tăng sản lượng cùng việc làm.
+
+Nhưng tác động dài hạn có thể khác.
+
+Nguồn thu Chính phủ giảm làm tiết kiệm công giảm.
+
+Nếu tiết kiệm tư nhân không tăng đủ để bù đắp, tiết kiệm quốc gia giảm.
+
+Trong mô hình vốn cho vay của nền kinh tế đóng, cung vốn dịch trái, lãi suất thực tăng và đầu tư tư nhân có thể giảm.
+
+Theo thời gian, đầu tư thấp hơn có thể làm giảm tích lũy vốn và năng lực sản xuất.
+
+Trong nền kinh tế mở, một số tác động còn có thể xuất hiện qua dòng vốn quốc tế và xuất khẩu ròng.
+
+Đây là một ví dụ lý thuyết. Chúng ta không khẳng định Hy Lạp đã thực hiện chính xác chính sách giảm thuế này trong khủng hoảng.
+
+Transition: “But what happens if households expect higher taxes in the future?”
+
+Source: Intermediate Macroeconomics, Chapter 10.
+
+Slide 14 — Ricardian View: Is Public Debt Really a Burden?
+2:30 · Speaking 2:15 · Transition 0:15
+
+Key Message: Under strong assumptions, households may save a debt-financed tax cut instead of spending it.
+
+On-slide Content: Tax Cut Today → Expected Future Taxes ↑ → Private Saving ↑ → National Saving Unchanged.
+
+English Speaker Script
+
+The second perspective is Ricardian Equivalence.
+
+This idea is associated with David Ricardo and was developed further by Robert Barro.
+
+The main question is: if the government cuts taxes today, will households really feel richer?
+
+According to the Ricardian View, government debt today may mean higher taxes in the future.
+
+If households understand this, they may save the extra income instead of spending it.
+
+In the ideal case, private saving increases by exactly the same amount that public saving decreases.
+
+National saving therefore remains unchanged.
+
+This means the tax cut does not increase consumption or crowd out investment through the saving channel.
+
+However, this result depends on strong assumptions.
+
+Households must plan for the future, understand future tax obligations and have access to financial markets.
+
+In real life, some people face borrowing limits, uncertain incomes and immediate spending needs.
+
+Therefore, Ricardian Equivalence is an important theoretical perspective, but it is not a rule that always holds in practice.
+
+Bản dịch tiếng Việt
+
+Quan điểm thứ hai là Tương đương Ricardo.
+
+Ý tưởng này gắn với David Ricardo và được Robert Barro phát triển thêm.
+
+Câu hỏi chính là: nếu Chính phủ giảm thuế hôm nay, các hộ gia đình có thực sự cảm thấy giàu hơn không?
+
+Theo quan điểm Ricardo, nợ Chính phủ hôm nay có thể đồng nghĩa với thuế cao hơn trong tương lai.
+
+Nếu các hộ gia đình hiểu điều đó, họ có thể tiết kiệm thu nhập tăng thêm thay vì chi tiêu.
+
+Trong trường hợp lý tưởng, tiết kiệm tư nhân tăng đúng bằng mức giảm tiết kiệm công.
+
+Vì vậy, tiết kiệm quốc gia không thay đổi.
+
+Điều này có nghĩa là giảm thuế không làm tăng tiêu dùng hoặc lấn át đầu tư thông qua kênh tiết kiệm.
+
+Tuy nhiên, kết quả này phụ thuộc vào những giả định chặt chẽ.
+
+Các hộ gia đình phải lập kế hoạch cho tương lai, hiểu nghĩa vụ thuế tương lai và có khả năng tiếp cận thị trường tài chính.
+
+Trong thực tế, một số người bị hạn chế vay vốn, thu nhập không chắc chắn và có nhu cầu chi tiêu ngay.
+
+Vì vậy, Tương đương Ricardo là một quan điểm lý thuyết quan trọng, nhưng không phải quy luật luôn đúng trong thực tế.
+
+Transition: “In Greece, debt also created another serious problem through the banking system.”
+
+Source: Intermediate Macroeconomics, Chapter 10; Barro (1974).
+
+Slide 15 — Sovereign Debt-Banking Feedback Loop
+3:00 · Speaking 2:40 · Transition 0:20
+
+Key Message: Government debt stress and banking-system weakness can reinforce one another.
+
+On-slide Content
+
+Government Bond Losses → Weaker Bank Capital
+
+Deposit Withdrawals → Liquidity Pressure
+
+Credit ↓ → Investment ↓ → Economic Activity ↓
+
+English Speaker Script
+
+In Greece, government debt problems also damaged the banking system.
+
+This relationship is called the sovereign debt–banking feedback loop.
+
+There were two important channels.
+
+The first was losses on government bonds.
+
+Greek banks held Greek government bonds as financial assets.
+
+During the debt restructuring process known as PSI, banks suffered losses of around 38 billion euros related to their government bond holdings.
+
+These losses seriously weakened bank capital.
+
+The second channel was deposit withdrawals.
+
+Between September 2009 and December 2015, bank deposits fell by around 117 billion euros, or 44 percent.
+
+Many depositors were worried about financial stability and Greece's future in the Eurozone.
+
+These two problems were different.
+
+Bond losses reduced bank capital, while deposit withdrawals increased liquidity pressure.
+
+Together, they made it harder for banks to provide credit to businesses and households.
+
+As credit became more limited, investment and economic activity suffered.
+
+A weaker economy then made the government's debt problems even harder to solve.
+
+This is why debt sustainability and banking stability must be considered together.
+
+Bản dịch tiếng Việt
+
+Tại Hy Lạp, vấn đề nợ Chính phủ cũng gây tổn hại cho hệ thống ngân hàng.
+
+Mối quan hệ này được gọi là vòng phản hồi giữa nợ Chính phủ và hệ thống ngân hàng.
+
+Có hai kênh quan trọng.
+
+Kênh thứ nhất là tổn thất từ trái phiếu Chính phủ.
+
+Các ngân hàng Hy Lạp nắm giữ trái phiếu Chính phủ như tài sản tài chính.
+
+Trong quá trình tái cơ cấu nợ gọi là PSI, các ngân hàng chịu tổn thất khoảng 38 tỷ euro liên quan đến lượng trái phiếu Chính phủ mà họ nắm giữ.
+
+Những tổn thất này làm suy yếu nghiêm trọng vốn ngân hàng.
+
+Kênh thứ hai là rút tiền gửi.
+
+Từ tháng 9/2009 đến tháng 12/2015, tiền gửi ngân hàng giảm khoảng 117 tỷ euro, tương đương 44%.
+
+Nhiều người gửi tiền lo ngại về sự ổn định tài chính và tương lai của Hy Lạp trong Eurozone.
+
+Hai vấn đề này khác nhau.
+
+Tổn thất trái phiếu làm giảm vốn ngân hàng, còn việc rút tiền gửi làm tăng áp lực thanh khoản.
+
+Khi kết hợp, chúng khiến các ngân hàng khó cung cấp tín dụng cho doanh nghiệp và hộ gia đình hơn.
+
+Khi tín dụng bị hạn chế, đầu tư và hoạt động kinh tế chịu ảnh hưởng.
+
+Nền kinh tế suy yếu lại khiến vấn đề nợ Chính phủ càng khó giải quyết.
+
+Đó là lý do phải xem xét tính bền vững của nợ và ổn định ngân hàng cùng nhau.
+
+Transition: “After examining these risks, we now need to consider the policy choices.”
+
+Source: Bank of Greece, phát biểu của Thống đốc Yannis Stournaras về khủng hoảng nợ và ngân hàng, năm 2016. V 
+
+bankofgreece.gr
+
+
+6. HAI SLIDE CHỈNH SỬA TRỌNG TÂM
+Slide 16 — The Emergency Cabinet: Greece Must Choose
+1:45
+Speaking 1:25 · Transition 0:20
+
+Key Message: A government facing a debt crisis must compare policy choices and their economic trade-offs.
+
+On-slide Content — Restored Four Policy Choices
+THE EMERGENCY CABINET — GREECE, 2015
+Policy challenge: Very high debt · Weak growth · High unemployment · Banking stress
+
+A. Improve Tax Collection
+
+Strengthen revenue without unnecessarily increasing tax rates.
+
+
+B. Control Public Expenditure
+
+Improve spending efficiency and reduce waste.
+
+
+C. Protect Productive Investment
+
+Support infrastructure, education and long-term productivity.
+
+
+D. Improve Public Debt Management
+
+Reduce refinancing risks and manage borrowing costs.
+
+
+
+Which policy should Greece prioritise — and why?
+
+English Speaker Script — V2.1 Revised
+We have now examined the main dangers of public debt.
+
+So, what should a government do when it faces a crisis like Greece in 2015?
+
+There were four important policy choices.
+
+Option A was to improve tax collection. This could increase government revenue and reduce the need for borrowing.
+
+Option B was to control public expenditure. Better spending efficiency could improve the budget, but excessive cuts could weaken economic activity.
+
+Option C was to protect productive investment. Investment in infrastructure, education and technology could support long-term growth.
+
+Option D was to improve public debt management. This could reduce refinancing risks and help the government manage its debt obligations.
+
+Each option had potential benefits and costs.
+
+The important question was not simply which policy was best.
+
+It was how to combine these policies to improve public finances without damaging economic recovery.
+
+Our next slide presents a balanced strategy based on these four choices.
+Bản dịch tiếng Việt
+Chúng ta đã xem xét những nguy cơ chính của nợ công.
+
+Vậy một Chính phủ nên làm gì khi phải đối mặt với cuộc khủng hoảng như Hy Lạp năm 2015?
+
+Có bốn lựa chọn chính sách quan trọng.
+
+Phương án A là cải thiện công tác thu thuế. Biện pháp này có thể tăng nguồn thu Chính phủ và giảm nhu cầu vay nợ.
+
+Phương án B là kiểm soát chi tiêu công. Nâng cao hiệu quả chi tiêu có thể cải thiện ngân sách, nhưng cắt giảm quá mức có thể làm suy yếu hoạt động kinh tế.
+
+Phương án C là bảo vệ đầu tư tạo năng suất. Đầu tư vào hạ tầng, giáo dục và công nghệ có thể hỗ trợ tăng trưởng dài hạn.
+
+Phương án D là cải thiện quản lý nợ công. Biện pháp này có thể giảm rủi ro tái cấp vốn và giúp Chính phủ quản lý các nghĩa vụ nợ.
+
+Mỗi lựa chọn đều có những lợi ích và chi phí tiềm năng.
+
+Câu hỏi quan trọng không đơn giản là chính sách nào tốt nhất.
+
+Vấn đề là kết hợp các chính sách như thế nào để cải thiện tài chính công mà không gây tổn hại đến phục hồi kinh tế.
+
+Slide tiếp theo trình bày một chiến lược cân bằng dựa trên bốn lựa chọn này.
+
+Transition: “Let's turn these four policy choices into a practical recovery strategy.”
+
+Source: Intermediate Macroeconomics, Chapters 4, 7 và 10; bốn lựa chọn chính sách theo chiến lược đã thống nhất.
+
+Additional Speaker Notes: Đây là bài toán đánh đổi chính sách (policy trade-off), không phải mô phỏng một cuộc họp nội các lịch sử. Bốn phương án đều có cơ sở kinh tế, nhưng hiệu quả phụ thuộc vào trình tự, thiết kế và tình hình thực tế.
+
+V2.1 Production Rule: Không dùng video, không có nhân vật Bộ trưởng hoặc lời thoại đóng vai, không tổ chức bỏ phiếu tại Slide 16. Hoạt động tương tác chính được giữ ở Slide 17.
+
+Slide 17 — Four Pillars of Sustainable Recovery
+3:45
+Speaking 2:20 · Interaction 1:10 · Transition 0:15
+
+Key Message: Fiscal discipline must be combined with productive investment, competitiveness and financial stability.
+
+On-slide Content
+01 · Fiscal Governance
+
+Better tax collection, transparency and efficient spending.
+
+
+02 · Productive Investment
+
+Protect infrastructure, human capital and technology.
+
+
+03 · Competitiveness
+
+Improve productivity, business conditions and exports.
+
+
+04 · Debt & Financial Stability
+
+Manage borrowing costs, debt maturity and banking risks.
+
+
+
+
+100-Point Recovery Cabinet — Proposed Allocation
+
+0 points8 points16 points24 points32 pointsFiscal governanceProductive investmentCompetitivenessDebt & financial stability
+
+
+
+
+
+
+
+
+
+Group's proposed allocation. Unit: points out of 100. Not actual Greek budget expenditure.
+
+
+
+
+
+
+Fiscal Governance	25
+Productive Investment	30
+Competitiveness	25
+Debt & Financial Stability	20
+Total	100
+
+Illustrative classroom allocation proposed by the group, not actual government budget shares.
+English Speaker Script — V2.1 Revised
+Based on Greece's experience, our group proposes four pillars for sustainable recovery.
+
+The first pillar is fiscal governance. Better tax collection, transparent budgets and efficient public spending can improve government finances.
+
+The second is productive investment. Governments should protect valuable investment in infrastructure, education and technology.
+
+The Solow Growth Model shows why capital and technological progress matter for long-term growth.
+
+The third pillar is competitiveness. Improving productivity and business conditions can help increase exports and national income.
+
+The fourth is debt and financial stability. Managing debt maturity, borrowing costs and banking risks can make the economy more stable.
+
+[Interactive activity — 70 seconds]
+
+Now, imagine you have 100 points to allocate across these four areas.
+
+Which area would you prioritise?
+
+Our group proposes 25 points for fiscal governance, 30 for productive investment, 25 for competitiveness and 20 for debt and financial stability.
+
+This is our proposed policy priority, not Greece's actual budget allocation.
+
+We give productive investment the highest share because long-term growth is essential for debt sustainability.
+
+In 2018, Greece's primary fiscal balance had improved, but the debt-to-GDP ratio remained at 181.2 percent in our selected data series.
+
+This reminds us that better public finances are important, but not enough by themselves.
+Bản dịch tiếng Việt
+Dựa trên kinh nghiệm của Hy Lạp, nhóm chúng tôi đề xuất bốn trụ cột cho phục hồi bền vững.
+
+Trụ cột thứ nhất là quản trị tài khóa. Cải thiện thu thuế, minh bạch ngân sách và nâng cao hiệu quả chi tiêu công có thể giúp cải thiện tài chính Chính phủ.
+
+Trụ cột thứ hai là đầu tư tạo năng suất. Chính phủ nên bảo vệ các khoản đầu tư có giá trị vào hạ tầng, giáo dục và công nghệ.
+
+Mô hình tăng trưởng Solow cho thấy vì sao vốn và tiến bộ công nghệ quan trọng đối với tăng trưởng dài hạn.
+
+Trụ cột thứ ba là năng lực cạnh tranh. Nâng cao năng suất và cải thiện môi trường kinh doanh có thể giúp tăng xuất khẩu và thu nhập quốc gia.
+
+Trụ cột thứ tư là quản lý nợ và ổn định tài chính. Quản lý kỳ hạn nợ, chi phí vay và rủi ro ngân hàng có thể giúp nền kinh tế ổn định hơn.
+
+[Hoạt động tương tác — 70 giây]
+
+Bây giờ, hãy tưởng tượng bạn có 100 điểm để phân bổ cho bốn lĩnh vực này.
+
+Bạn sẽ ưu tiên lĩnh vực nào?
+
+Nhóm chúng tôi đề xuất 25 điểm cho quản trị tài khóa, 30 điểm cho đầu tư tạo năng suất, 25 điểm cho năng lực cạnh tranh và 20 điểm cho quản lý nợ cùng ổn định tài chính.
+
+Đây là đề xuất ưu tiên chính sách của nhóm, không phải phân bổ ngân sách thực tế của Hy Lạp.
+
+Chúng tôi dành tỷ trọng cao nhất cho đầu tư tạo năng suất vì tăng trưởng dài hạn rất cần thiết đối với tính bền vững của nợ.
+
+Năm 2018, cán cân tài khóa sơ cấp Hy Lạp đã cải thiện, nhưng tỷ lệ nợ/GDP vẫn ở mức 181,2% theo chuỗi số liệu nhóm đang sử dụng.
+
+Điều này nhắc nhở chúng ta rằng cải thiện tài chính công rất quan trọng, nhưng chỉ riêng điều đó là chưa đủ.
+
+Transition: “These four pillars lead us to three important lessons from the Greek debt crisis.”
+
+Source: Intermediate Macroeconomics, Chapter 4 và Chapter 10; Bank of Greece; phương án nhóm đề xuất.
+
+Data Notes
+- 25–30–25–20 là điểm phân bổ giả định của nhóm, đơn vị points, không phải % GDP hoặc tỷ trọng ngân sách thực tế. G
+- Thặng dư sơ cấp năm 2018: 4,3% GDP theo ESA 2010; 4,16% GDP theo định nghĩa chương trình. Hai cách tính không đồng nhất. P
+- Nợ/GDP năm 2018: 181,2% theo bộ dữ liệu đã khóa. Cần ghi rõ phiên bản dữ liệu, vì tài liệu môn học có số liệu khác. P
+
+Slide 18 — Final Verdict: What Can the World Learn from Greece?
+1:00 · Speaking 0:50 · Q&A Transition 0:10
+
+Key Message: Debt sustainability depends on sound fiscal policy, stronger growth and financial stability.
+
+On-slide Content
+
+Three Lessons
+1. Debt can reflect deeper economic imbalances.
+2. Austerity alone cannot guarantee recovery.
+3. Sustainable recovery requires balance.
+English Speaker Script
+
+To conclude, the Greek debt crisis gives us three important lessons.
+
+First, high public debt can reflect deeper problems in government finances, external balance and competitiveness.
+
+Second, austerity alone cannot guarantee economic recovery. Fiscal adjustment must also consider growth and employment.
+
+Third, sustainable recovery requires a balance between fiscal discipline, productive investment and financial stability.
+
+Greece reminds us that solving a debt crisis is not just about reducing debt. It is also about building a stronger economy.
+
+Thank you for listening. We are ready for your questions.
+
+Bản dịch tiếng Việt
+
+Để kết luận, cuộc khủng hoảng nợ Hy Lạp mang lại ba bài học quan trọng.
+
+Thứ nhất, nợ công cao có thể phản ánh những vấn đề sâu xa hơn trong tài chính Chính phủ, cân bằng đối ngoại và năng lực cạnh tranh.
+
+Thứ hai, chỉ riêng chính sách thắt lưng buộc bụng không thể bảo đảm phục hồi kinh tế. Điều chỉnh tài khóa phải xem xét cả tăng trưởng và việc làm.
+
+Thứ ba, phục hồi bền vững đòi hỏi sự cân bằng giữa kỷ luật tài khóa, đầu tư tạo năng suất và ổn định tài chính.
+
+Hy Lạp nhắc nhở chúng ta rằng giải quyết khủng hoảng nợ không chỉ là giảm nợ. Đó còn là xây dựng một nền kinh tế mạnh hơn.
+
+Cảm ơn mọi người đã lắng nghe. Chúng tôi sẵn sàng trả lời các câu hỏi.
+
+Transition: Q&A session.
+
+Source: Tổng hợp kết luận từ case study và các mô hình đã trình bày.
+
+7. Bảng chuẩn hóa số liệu và nguồn — V2.1
+Bảng dưới đây là danh mục kiểm soát dữ liệu dành cho nhóm. Các thông tin trong cột “Định nghĩa” cần được giữ nhất quán giữa PowerPoint, Speaker Notes và tài liệu Q&A.
+Slide	Số liệu	Năm và đơn vị	Nguồn / Tình trạng
+2, 4	Fiscal deficit 15.1	2009, % GDP	P – Theo case study đã khóa; cần đối chiếu phiên bản thống kê
+2	Public debt 126.7	2009, % GDP	V – Bank of Greece  bankofgreece.gr
+2, 9	Unemployment 27.5	2013, tỷ lệ thất nghiệp bình quân năm	V – Báo cáo tổng hợp của EU  2014-2020.espa.gr
+4	Unit labour costs +50 / +20	2001–2009, % tăng tích lũy, Greece / Euro Area	P – Cần kiểm tra bảng và phương pháp thống kê gốc
+5	Gross capital formation 26.7 / 12.1	2007 / 2013, % GDP	P – World Bank WDI theo phân tích nhóm; cần xác nhận mã chỉ tiêu
+6	Exports 18.7; Imports 27.6	2009, % GDP	P – WDI theo phân tích nhóm
+6	Current account deficit ~11	2009, % GDP	P – Cần xác định bảng thống kê và định nghĩa
+7–8	Total disbursements 288.7	2010–2018, € billion	V – ESM, tổng giải ngân gộp  European Stability Mechanism
+8	Bank recapitalisation 5.4	Chương trình thứ ba, € billion	V – ESM  European Stability Mechanism
+11	3.0 / 20.7 / 2.1 / 25.8	2011, điểm phần trăm tỷ lệ Debt/GDP	V – Bank of Greece  bankofgreece.gr
+15	Bank losses ~38	Gắn với PSI 2011–2012, € billion	V – Bank of Greece  bankofgreece.gr
+15	Deposit decline 117 / 44	09/2009–12/2015, € billion / % giảm	V – Bank of Greece, phát biểu năm 2016  bankofgreece.gr
+17	Primary surplus 4.3 / 4.16	2018, % GDP; hai định nghĩa	P – Cần kiểm định báo cáo gốc tương ứng
+17	Debt/GDP 181.2	2018, % GDP	P – Giữ theo bộ dữ liệu đã khóa, cần chốt phiên bản
+17	25 / 30 / 25 / 20	Điểm phân bổ, tổng 100	G – Phương án hoạt động nhóm
+
+Lưu ý quan trọng: Với thâm hụt ngân sách năm 2009, các công bố đã được điều chỉnh qua thời gian. Báo cáo IMF năm 2010 ghi nhận mức 15,4%, trong khi một bảng thống kê Bank of Greece công bố sau đó thể hiện 15,2%. Tôi không thay giá trị 15,1% đã được nhóm phê duyệt, nhưng đây là một điểm cần giải trình bằng phiên bản thống kê cụ thể trước khi trình bày. 
+
+elibrary.imf.org+1
+
+8. Các biểu đồ V2.1 — Quy tắc bàn giao cho thiết kế
+Slide 11: Biểu đồ cột gồm ba thành phần Primary deficit, Snowball effect và Deficit–debt adjustment. Trục tung sử dụng percentage points, không phải %. Tổng +25,8 điểm phần trăm được trình bày riêng, không phải cột thứ tư cộng thêm vào ba cột thành phần.
+
+Slide 17: Biểu đồ phân bổ đúng bốn giá trị 25, 30, 25, 20; tổng 100 điểm. Không ghi nguồn Bank of Greece dưới biểu đồ phân bổ giả định vì đây là đề xuất của nhóm. Chỉ sử dụng nguồn thống kê cho phần dữ liệu Hy Lạp năm 2018.
+
+Cả hai biểu đồ đã có bảng dữ liệu đối chiếu trực tiếp trong V2.1 để tránh lỗi hiển thị hoặc hiểu sai đơn vị khi chuyển sang PowerPoint.
+9. Những thay đổi so với V2.0
+Nội dung	V2.0	V2.1
+Slide 3	Một lời dẫn chung	Hai đoạn chuyển riêng A+B và C+D
+Slide 11	Biểu đồ phân rã chưa rõ thông tin hiển thị	Biểu đồ + bảng số liệu + đơn vị + nguồn
+Slide 16	Bốn lựa chọn chỉ được nhắc chung	Khôi phục A–B–C–D, có lợi ích và sự đánh đổi
+Slide 17	Biểu đồ phân bổ chưa rõ trạng thái dữ liệu	Biểu đồ + bảng điểm + chú thích giả định
+Slide Titles	Một số tên được rút gọn	Khôi phục tên đầy đủ theo outline
+Dữ liệu	Có nguồn nhưng chưa đồng nhất định nghĩa	Bảng kiểm soát số liệu, năm, đơn vị và trạng thái
+Nội dung khác	Script V2.0 đã duyệt về nguyên tắc	Giữ logic và kết luận, chuẩn hóa cách trình bày
+Thời gian	30 phút mỗi phương án	Không thay đổi
+
+10. Danh sách bàn giao cho Agent 4 kiểm định
+Có năm vấn đề nên được ưu tiên kiểm định học thuật, nhưng chỉ chuyển cho Agent 4 khi bạn phê duyệt V2.1:
+1. Phiên bản dữ liệu: Đối chiếu các con số P, đặc biệt 15,1% thâm hụt năm 2009 và 181,2% nợ/GDP năm 2018, bảo đảm nguồn thống nhất.
+2. Tính phù hợp của mô hình: Loanable Funds kinh tế đóng; Open Economy; IS–LM–BP trong bối cảnh Eurozone; giới hạn của Ricardian Equivalence.
+3. Quan hệ nhân quả: Không đồng nhất đầu tư giảm với toàn bộ hiệu ứng crowding-out, hoặc suy thoái với toàn bộ tác động của austerity.
+4. Debt Dynamics: Kiểm tra cách giải thích phương trình, quy ước dấu và phân rã năm 2011.
+5. Khả năng thực thi: Đo thời lượng video thực tế, đọc script ở tốc độ nói tự nhiên, chạy thử Quizizz và phần phân bổ 100 điểm để bảo đảm không vượt 30 phút.
+
+11. Approval Gate — Speaker Script V2.1
+Xác nhận nội dung V2.1
+Bản này đã khôi phục bốn lựa chọn Slide 16, bổ sung lời dẫn theo hai route, chuẩn hóa biểu đồ và lập danh mục kiểm soát nguồn. Chưa tự ý điều chỉnh các số liệu đã khóa.
+
+Phê duyệt V2.1 để chuyển sang Agent 4 kiểm định học thuật.
+
+Yêu cầu Agent 2 chỉnh sửa tiếp.
+
+Giữ V2.1, chuẩn bị thêm bản luyện nói có ngắt nhịp và nhấn giọng.
+
+Góp ý bổ sung (không bắt buộc)
+Xác nhận
+Trạng thái: Speaker Script V2.1 đã được biên tập đầy đủ theo cấu trúc 18 slide và hai phương án 30 phút. Những dữ liệu chưa kiểm chứng được đánh dấu rõ thay vì thay thế bằng số liệu khác. Bản V2.1 đang chờ phê duyệt và chưa chuyển sang Agent 3 hoặc Agent 4.
