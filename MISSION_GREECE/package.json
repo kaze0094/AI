@@ -1,6 +1,6 @@
 {
   "name": "mission-greece",
-  "version": "1.0.0",
+  "version": "6.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "test": "tsx --test src/*.test.ts",
-    "test:browser": "node tests/v5-production.mjs"
+    "test:browser": "node tests/v6-production.mjs",
+    "test:motion": "node tests/v6-gate.mjs"
   },
   "dependencies": {
     "gsap": "^3.15.1",

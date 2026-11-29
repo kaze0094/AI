@@ -1,29 +1,58 @@
-import {useEffect,useRef} from 'react';
 import './art.css';
-/** Original architectural/editorial illustration. Never documentary footage. */
+type Subject='marble'|'euro'|'fracture'|'coast'|'civic'|'document'|'temple';
+type ArtScene={subject:Subject;secondary?:Subject;composition:string;word:string;quiet?:boolean};
+/** Scene-specific original layered 2D editorial art; never documentary photography. */
+export const sceneArt:Record<string,ArtScene>={
+ H01:{subject:'marble',secondary:'document',composition:'sculptural-opening',word:'GREECE'},
+ H02:{subject:'civic',secondary:'document',composition:'documentary-warning',word:'2009'},
+ H03:{subject:'marble',composition:'atlas-interlude',word:'QUEST'},
+ A01:{subject:'document',secondary:'marble',composition:'archive-desk',word:'ROOTS'},
+ A02:{subject:'marble',secondary:'document',composition:'evidence-collage',word:'EVIDENCE'},
+ A03:{subject:'civic',composition:'precision-lab',word:'S / I',quiet:true},
+ A04:{subject:'document',composition:'editorial-comparison',word:'INVEST',quiet:true},
+ A05:{subject:'euro',composition:'capital-ribbon',word:'CAPITAL',quiet:true},
+ A06:{subject:'temple',secondary:'document',composition:'sudden-stop',word:'STOP'},
+ B01:{subject:'euro',secondary:'civic',composition:'financial-intervention',word:'RESCUE'},
+ B02:{subject:'civic',secondary:'document',composition:'institutional-timeline',word:'2010'},
+ B03:{subject:'euro',composition:'financial-magnitude',word:'€288.7',quiet:true},
+ B04:{subject:'euro',secondary:'coast',composition:'split-futures',word:'OR'},
+ B05:{subject:'document',composition:'adjustment-lab',word:'AD / AS',quiet:true},
+ B06:{subject:'civic',secondary:'fracture',composition:'rescue-balance',word:'≠'},
+ C01:{subject:'fracture',composition:'debt-scale',word:'DEBT',quiet:true},
+ C02:{subject:'document',composition:'debt-equation',word:'Δd',quiet:true},
+ C03:{subject:'fracture',secondary:'euro',composition:'four-risks',word:'RISK'},
+ C04:{subject:'document',secondary:'euro',composition:'household-today',word:'TODAY',quiet:true},
+ C05:{subject:'euro',secondary:'document',composition:'household-tomorrow',word:'TOMORROW',quiet:true},
+ C06:{subject:'fracture',secondary:'civic',composition:'institutional-loop',word:'LOOP',quiet:true},
+ C07:{subject:'fracture',composition:'risk-verdict',word:'FRAGILE'},
+ D01:{subject:'coast',secondary:'fracture',composition:'recovery-threshold',word:'REBUILD'},
+ D02:{subject:'civic',secondary:'coast',composition:'policy-pathways',word:'CHOICE'},
+ D03:{subject:'coast',composition:'growth-lab',word:'GROWTH',quiet:true},
+ D04:{subject:'coast',composition:'recovery-allocation',word:'100',quiet:true},
+ D05:{subject:'coast',secondary:'civic',composition:'mediterranean-verdict',word:'2018'},
+ END:{subject:'marble',secondary:'coast',composition:'golden-reflection',word:'RECOVERY'},
+ 'WORLD-A':{subject:'marble',secondary:'document',composition:'world-roots',word:'A'},
+ 'WORLD-B':{subject:'euro',secondary:'civic',composition:'world-rescue',word:'B'},
+ 'WORLD-C':{subject:'fracture',composition:'world-risks',word:'C'},
+ 'WORLD-D':{subject:'coast',composition:'world-recovery',word:'D'}
+};
+const paths:Record<Subject,string>={marble:'v6/marble-reflection.webp',euro:'v6/euro-ribbon.svg',fracture:'v6/fractured-institution.webp',coast:'v6/mediterranean-recovery.svg',civic:'v6/civic-institution.svg',document:'case-document.svg',temple:'acropolis-study.svg'};
+function ObjectLayer({subject,role,depth}:{subject:Subject;role:'primary'|'secondary';depth:string}){
+ return <div className={`art-element art-object art-${role} art-subject-${subject}`} data-depth={depth} data-art-role={role}><img src={`${import.meta.env.BASE_URL}art/${paths[subject]}`} alt="" decoding="async" draggable={false}/></div>;
+}
 export function Art({mission='',id='H01'}:{mission?:string;id?:string}){
- const host=useRef<HTMLDivElement>(null);
- const analytical=['A03','A04','A05','B03','B05','C01','C02','C04','C05','C06','D03','D04'].includes(id);
- const ending=id==='END'||id==='D05';
- const tone=ending?'ending':mission==='D'?'recovery':mission==='C'?'pressure':mission==='B'?'rescue':mission==='A'?'investigation':'opening';
- useEffect(()=>{
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  let frame=0;
-  const move=(e:PointerEvent)=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{host.current?.style.setProperty('--art-x',`${(e.clientX/innerWidth-.5)*18}px`);host.current?.style.setProperty('--art-y',`${(e.clientY/innerHeight-.5)*12}px`);});};
-  window.addEventListener('pointermove',move,{passive:true});
-  return()=>{window.removeEventListener('pointermove',move);cancelAnimationFrame(frame);};
- },[]);
- const base=import.meta.env.BASE_URL;
- return <div ref={host} className={`cinematic-art art-${tone} ${analytical?'art-analytical':''} art-scene-${id}`} aria-hidden="true">
-  <div className="art-atmosphere art-layer"/>
-  <svg className="art-cartography art-layer" viewBox="0 0 1000 900" fill="none"><g stroke="currentColor" strokeWidth=".7"><path d="M310 60l70 90-42 68 73 54-8 64 90 69-18 80 67 43-58 71 15 53 65 68-47 30-82-66-39-47-43-21 38-49-39-48 10-49-56-52-36-13-34-66 21-73-18-58 39-49-17-54Z"/><path d="M339 400l-44 39 44 47-15 59 56 52-8 59-45 14-51-68-42-23-39-87 39-48 15-58 53-28M514 732l78 18 62-6 83 38-9 16-110-9-75 3-39-21Z"/><path d="M586 491l17 8-9 20-19-11ZM622 568l10 10-6 20-15-9ZM665 621l15 5-7 16-10-7ZM544 570l17 10-8 16-17-8ZM591 628l16 5-2 14-19-2Z"/></g><g stroke="currentColor" opacity=".25"><path d="M0 200H1000M0 400H1000M0 600H1000M0 800H1000M200 0V900M400 0V900M600 0V900M800 0V900"/></g><circle cx="423" cy="457" r="8" stroke="currentColor"/><circle cx="423" cy="457" r="2" fill="currentColor"/><path d="M431 450L610 312H750" stroke="currentColor"/><text x="620" y="300" fill="currentColor" fontFamily="monospace" fontSize="12" letterSpacing="4">ATHENS</text></svg>
-  <div className="art-year art-layer">{ending?'RECOVERY':mission==='C'?'RISK':mission==='B'?'€':mission==='D'?'REBUILD':'2009'}</div>
-  {!analytical&&<img className="art-document art-layer" src={`${base}art/case-document.svg`} alt=""/>}
-  <img className="art-acropolis art-layer" src={`${base}art/acropolis-study.svg`} alt=""/>
-  {(mission==='D'||ending)&&<img className="art-olive art-layer" src={`${base}art/olive-study.svg`} alt=""/>}
-  {mission==='C'&&<svg className="art-fracture art-layer" viewBox="0 0 1000 1000"><path d="M760 0L710 185 753 216 620 387 663 422 530 620 571 655 430 1000" stroke="currentColor" strokeWidth="2" fill="none"/><path d="M753 216L829 254M620 387L550 330M530 620L453 600" stroke="currentColor" fill="none"/></svg>}
-  <div className="art-bottom-veil"/>
-  <span className="art-caption">ATHENS / ORIGINAL ARCHITECTURAL ILLUSTRATION</span>
+ const config=sceneArt[id]??sceneArt[`WORLD-${mission}`]??sceneArt.H01;
+ const world=id.startsWith('WORLD-');
+ return <div className={`cinematic-art art-v6 art-mission-${mission||'H'} art-scene-${id} composition-${config.composition} ${config.quiet?'art-quiet':''} ${world?'art-world':''}`} data-composition={config.composition} aria-hidden="true">
+  <div className="art-element art-environment" data-depth="0.08" data-art-role="environment"/>
+  <div className="art-element art-orbit" data-depth="0.14" data-art-role="geometry"><span/><i/></div>
+  <div className="art-element art-display-type" data-depth="0.25" data-art-role="type">{config.word}</div>
+  {config.secondary&&<ObjectLayer subject={config.secondary} role="secondary" depth="0.38"/>}
+  <ObjectLayer subject={config.subject} role="primary" depth="0.7"/>
+  {['A01','A02','B02','C04','C05'].includes(id)&&<div className="art-element art-file-strip" data-depth="0.85" data-art-role="fragment"><span>GREECE / 2009—2018</span><b>INVESTIGATE.<br/>DECIDE.<br/>EXPLAIN.</b><small>ORIGINAL EDITORIAL ART</small></div>}
+  {mission==='C'&&<svg className="art-element art-pressure-path" data-depth="0.5" data-art-role="fracture" viewBox="0 0 1000 1000" preserveAspectRatio="none"><path d="M850 0L710 260 772 298 610 540 674 577 470 1000" fill="none" stroke="currentColor" strokeWidth="1"/><path d="M710 260L590 230M610 540L500 510" fill="none" stroke="currentColor"/></svg>}
+  <div className="art-legibility-veil"/>
+  <span className="art-caption">ORIGINAL ARTWORK · LAYERED 2D COMPOSITION</span>
  </div>;
 }
 export default Art;

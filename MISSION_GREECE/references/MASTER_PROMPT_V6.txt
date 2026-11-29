@@ -1,0 +1,1169 @@
+# MISSION GREECE V6.0
+## IMMERSIVE ART & MOTION EXPERIENCE
+### PRODUCTION REDESIGN — EXISTING APPLICATION
+
+# 1. PRIMARY OBJECTIVE
+
+Act as an elite creative development studio specialising in award-quality interactive websites, cinematic art direction, motion design, React, ThreeUI, GSAP and educational experiences.
+
+Upgrade my existing MISSION GREECE V5 application into a visually sophisticated immersive storytelling website.
+
+Existing application:
+
+https://mission-greece-recovery-final.misshoa.chatgpt.site
+
+Existing GitHub repository:
+
+https://github.com/kaze0094/AI/tree/main/MISSION_GREECE
+
+Existing production package:
+
+https://raw.githubusercontent.com/kaze0094/AI/main/MISSION_GREECE/dist/MISSION_GREECE_FINAL.zip
+
+Work directly from the existing project.
+
+Do not rebuild the academic presentation from scratch.
+
+Do not create another generic dashboard.
+
+Do not simply change colours, fonts, borders or backgrounds.
+
+The primary objective of V6 is to achieve the artistic composition, sophisticated motion, visual depth and immersive storytelling quality demonstrated in my attached reference video.
+
+The reference video is approximately 35 seconds long and may be named:
+
+Website này được thiết kế riêng cho khách hàng thích… cuộn mãi không hết.mp4
+
+The reference video is the primary visual and motion quality benchmark.
+
+# 2. CURRENT V5 DESIGN PROBLEMS
+
+A review of the existing source code and screenshots identified the following problems:
+
+- Repeated architectural illustrations.
+- Excessive reuse of the Acropolis background.
+- Similar visual compositions across multiple scenes.
+- Background imagery that functions mainly as decoration.
+- Insufficient foreground artistic subjects.
+- Limited independent motion between visual layers.
+- Generic scroll-triggered animations.
+- Repeated heading reveal animations.
+- Limited cinematic scene transitions.
+- Insufficient kinetic typography.
+- Weak artistic collage composition.
+- Insufficient spatial depth.
+- Presentation Mode does not fully benefit from the artistic motion used in Exploration Mode.
+- The overall result still resembles an interactive PowerPoint presentation.
+
+Specifically inspect:
+
+- src/main.tsx
+- src/Art.tsx
+- src/art.css
+- src/cinema.css
+- src/SceneContent.tsx
+- src/Opening.tsx
+- Existing game components.
+- Existing ThreeUI source.
+- Existing production screenshots and tests.
+
+The current implementation uses similar yPercent, scale and clipPath animations across many scenes.
+
+These generic animations are not sufficient.
+
+Replace the generic visual approach with individually choreographed scene compositions.
+
+# 3. ANALYSE THE REFERENCE VIDEO FIRST
+
+Inspect the actual attached video.
+
+Extract representative frames at approximately:
+
+- 0 seconds.
+- 3 seconds.
+- 6 seconds.
+- 9 seconds.
+- 12 seconds.
+- 15 seconds.
+- 18 seconds.
+- 21 seconds.
+- 24 seconds.
+- 27 seconds.
+- 30 seconds.
+- 33 seconds.
+
+Also inspect consecutive frames around important transitions.
+
+Identify:
+
+- Artistic composition.
+- Foreground and background layering.
+- Image cutouts.
+- Large typography.
+- Typography and image overlap.
+- Visual rhythm.
+- Scroll-linked motion.
+- Changes in scale.
+- Transitions between light and dark compositions.
+- Editorial image arrangements.
+- Spatial depth.
+- Scene continuity.
+- Visual focal points.
+
+Create an internal motion storyboard.
+
+For each important effect, document:
+
+1. Reference timestamp.
+2. Observed visual behaviour.
+3. Proposed Mission Greece equivalent.
+4. Implementation technique.
+5. Browser verification method.
+
+Do not assume that the reference uses a particular JavaScript library.
+
+Reproduce its observable creative principles using suitable technologies.
+
+Do not copy its branding or unrelated commercial content.
+
+If the video is unavailable, report the limitation. Do not claim that visual equivalence has been verified.
+
+# 4. NEW CREATIVE DIRECTION
+
+Project title:
+
+MISSION GREECE: THE ROAD TO RECOVERY
+
+Creative direction:
+
+IMMERSIVE CINEMATIC ECONOMIC STORYTELLING
+
+The website should combine:
+
+- An interactive historical documentary.
+- An immersive digital museum.
+- An artistic editorial website.
+- A sophisticated economic investigation.
+- An interactive educational experience.
+
+Create a visual journey through:
+
+CRISIS → INVESTIGATION → RESCUE → CONSEQUENCES → RECOVERY.
+
+The academic content must become part of the artistic composition.
+
+Images must not merely sit behind text.
+
+Images, typography, economic data and motion must interact with each other.
+
+# 5. VISUAL ASSET REQUIREMENTS
+
+Replace the repeated background illustration approach with a diverse, curated visual asset library.
+
+Use appropriate visual subjects:
+
+- Greek marble sculptures.
+- Classical Greek architecture.
+- Athens cityscapes.
+- Greek Parliament.
+- Historical economic documents.
+- Newspaper fragments.
+- Euro banknotes.
+- European financial institutions.
+- Banking architecture.
+- Financial records.
+- Greek urban life.
+- Mediterranean landscapes.
+- Olive branches.
+- Symbolic imagery of reconstruction and recovery.
+
+Use authentic public-domain or properly licensed historical images where possible.
+
+Use original artistic illustrations where appropriate.
+
+Never present an artistic illustration as authentic historical evidence.
+
+Prepare transparent foreground assets where useful.
+
+Separate selected compositions into:
+
+- Background environment.
+- Midground architecture.
+- Foreground artistic subject.
+- Financial or documentary objects.
+- Typography layer.
+- Atmospheric effects.
+
+Use transparent PNG, WebP, SVG or suitable local assets.
+
+Do not rely on the same temple illustration across all missions.
+
+Do not use random unrelated stock photography.
+
+Do not use external image URLs as mandatory runtime dependencies.
+
+Bundle all required visual assets locally.
+
+# 6. ART-DIRECTED COMPOSITIONS
+
+Every important narrative scene must have its own visual focal point.
+
+Use composition techniques such as:
+
+- Oversized typography behind foreground objects.
+- Asymmetrical editorial layouts.
+- Foreground sculpture overlapping typography.
+- Layered documentary fragments.
+- Full-viewport image compositions.
+- Dramatic negative space.
+- Large financial numbers integrated with artwork.
+- Split-screen editorial compositions.
+- Alternating light and dark scenes.
+- Full-width photographic compositions.
+- Floating image fragments.
+- Depth-based image arrangements.
+
+Avoid repetitive rectangular cards.
+
+Avoid generic dashboard layouts.
+
+Avoid placing every title and paragraph in the same upper-left position.
+
+Avoid excessive glassmorphism and neon borders.
+
+Use clean analytical layouts for economic graphs and games when necessary.
+
+Artistic complexity must not compromise academic readability.
+
+# 7. COLOUR AND ATMOSPHERE
+
+Retain the established mission identity while introducing greater visual variation.
+
+Opening:
+
+Dark charcoal, deep navy, ivory marble and restrained gold.
+
+Mission A — The Roots:
+
+Amber, aged parchment, bronze, historical photography and documentary textures.
+
+Mission B — The Rescue:
+
+Deep blue, cyan, silver, financial documents and European institutional imagery.
+
+Mission C — The Risks:
+
+Charcoal, restrained crimson, coral, fragmented compositions and dramatic contrast.
+
+Mission D — The Way Out:
+
+Mediterranean blue, olive green, ivory, mint and warm sunlight.
+
+Ending:
+
+Golden Mediterranean light and a hopeful atmosphere.
+
+Do not make every scene dark navy.
+
+Create intentional visual rhythm through alternating compositions.
+
+# 8. ADVANCED MOTION SYSTEM
+
+Implement a sophisticated motion system using GSAP and appropriate browser technologies.
+
+Use ScrollTrigger for scroll-linked animation.
+
+Use Lenis only if compatible and beneficial.
+
+Use ThreeUI components where their actual functionality improves the experience.
+
+Use Three.js or React Three Fiber only where genuine spatial rendering is necessary.
+
+Do not introduce unnecessary dependencies.
+
+Implement the following motion techniques.
+
+## A. MULTILAYER PARALLAX
+
+Each visual layer must have independent motion.
+
+For example:
+
+- Background moves slowly.
+- Midground moves at a different speed.
+- Foreground objects move more noticeably.
+- Typography reveals independently.
+- Selected objects rotate or scale subtly.
+
+Do not apply one transform to the entire artwork container and call it multilayer parallax.
+
+Animate actual individual layers.
+
+## B. CINEMATIC IMAGE REVEALS
+
+Use suitable techniques:
+
+- Clip-path animation.
+- SVG masks.
+- CSS masks.
+- Image wipes.
+- Directional reveals.
+- Layered opacity transitions.
+- Scale reveals.
+
+Reveal important images through deliberate choreography rather than simple fade-ins.
+
+## C. KINETIC TYPOGRAPHY
+
+Animate selected words, titles and numbers.
+
+Use:
+
+- Word-by-word reveals.
+- Line masks.
+- Character stagger where appropriate.
+- Oversized title scaling.
+- Typography moving behind foreground objects.
+- Text and image transitions.
+- Meaningful animated financial indicators.
+
+Do not animate every paragraph.
+
+Do not reduce academic readability.
+
+## D. PINNED SCROLL STORYTELLING
+
+Use pinned sections selectively in Exploration Mode.
+
+Allow the user to scroll through multiple visual stages while a composition remains temporarily anchored.
+
+Examples:
+
+- Opening investigation sequence.
+- Mission A evidence introduction.
+- Mission B bailout timeline.
+- Mission C banking feedback sequence.
+- Mission D recovery transformation.
+
+Do not pin every scene.
+
+Do not create excessive scroll distances.
+
+Do not trap users inside a pinned section.
+
+## E. CINEMATIC SCENE TRANSITIONS
+
+Create a dedicated transition system.
+
+Use different transition families where appropriate:
+
+- Masked scene wipes.
+- Foreground object transitions.
+- Camera-like zoom transitions.
+- Editorial image wipes.
+- Cross-scene typography transitions.
+- Light-to-dark transitions.
+- Dark-to-light transitions.
+- Shared visual element transitions.
+
+Do not use the same fade animation for all 28 scenes.
+
+Ensure navigation remains responsive.
+
+## F. INTERACTIVE DEPTH
+
+Use subtle pointer-responsive motion on selected foreground and background elements.
+
+Create convincing depth through:
+
+- Layer separation.
+- Perspective.
+- Transform origin.
+- Independent translation.
+- Controlled rotation.
+- Occlusion.
+- Shadow.
+- Scale.
+
+Do not claim genuine 3D rendering when the implementation uses only layered 2D elements.
+
+# 9. PRESENTATION MODE MUST ALSO BE CINEMATIC
+
+This is a critical requirement.
+
+Do not restrict advanced artistic effects to Exploration Mode.
+
+The application is primarily intended for live classroom presentation.
+
+When the presenter presses Next, Right Arrow or Space:
+
+- Trigger a controlled cinematic transition.
+- Reveal the next composition.
+- Animate selected foreground objects.
+- Reveal the scene title.
+- Reveal essential academic content.
+- Stop at a stable presentation state.
+
+Create GSAP timelines for live presentation transitions.
+
+These timelines must not depend on scrolling.
+
+Provide reusable scene entry and exit choreography.
+
+Use individually configured animation sequences for important scenes.
+
+Suggested timing:
+
+- Standard transitions: approximately 0.6–1.2 seconds.
+- Major mission transitions: approximately 1.2–2 seconds.
+- Special opening sequence: longer where justified.
+
+Allow the presenter to skip or complete animations immediately.
+
+Prevent repeated navigation from causing broken transitions.
+
+Do not automatically advance scenes.
+
+Do not animate distracting backgrounds continuously while the presenter is speaking.
+
+Keep essential content visible inside the 16:9 presentation viewport.
+
+No uncontrolled vertical scrolling during live presentation.
+
+# 10. TWO MODES — ONE APPLICATION
+
+Preserve:
+
+1. Cinematic Exploration Mode.
+2. Live Presentation Mode.
+
+Both modes must share:
+
+- Academic content.
+- Scene components.
+- Visual assets.
+- Game state.
+- Mission progress.
+- Presenter notes.
+- Achievements.
+- Session persistence.
+
+Use separate animation orchestration where necessary.
+
+Exploration Mode uses scroll-linked timelines.
+
+Presentation Mode uses presenter-triggered timelines.
+
+Do not create separate websites.
+
+# 11. EXACT THREEUI INTEGRATION
+
+Preserve the existing verified UplinkLoader integration.
+
+Component:
+
+UplinkLoader
+
+Source:
+
+https://threeui.com/source-code/uplink-loader.json
+
+Registered files:
+
+src/shaders/uplink-loader/UplinkLoader.tsx
+
+SHA-256:
+
+763a8ed26e854ad8331bdc530d9fb1570c81d659ca9bc97e3f26f89b0d2ecb67
+
+src/shaders/uplink-loader/uplink-loader.html
+
+SHA-256:
+
+f73bb2963501b88b1642bd94aca10d20d778f0881f70b71a30c7267a73f9b969
+
+src/shaders/threeui.css
+
+SHA-256:
+
+efe4447139f1358dd8e9be68edf6fa46cbefbd1de423a4d6c439ca61d2c8eccf
+
+Inspect and preserve the actual verified source.
+
+Do not replace it with an imitation.
+
+Do not modify the original component in ways that break its authored behaviour.
+
+Inspect additional ThreeUI components for suitable effects involving:
+
+- Image transitions.
+- Spatial composition.
+- Artistic backgrounds.
+- Typography.
+- Layered motion.
+- Scene transitions.
+
+Only use components that actually exist and whose source and licensing have been inspected.
+
+Do not invent ThreeUI component names or APIs.
+
+Do not force ThreeUI effects into scenes where they are inappropriate.
+
+ThreeUI must complement the creative direction, not determine every layout.
+
+# 12. EXACT 28-SCENE ART DIRECTION
+
+Preserve all existing academic content and scene IDs.
+
+Redesign the artistic composition as follows.
+
+| Scene | Title | New visual direction |
+|---|---|---|
+| 01 | System Activation | Cinematic video placeholder, dramatic marble imagery, exact UplinkLoader and SYSTEM briefing |
+| 02 | The First Warning | Oversized economic indicators layered over a historical documentary composition |
+| 03 | Mission Control | Four distinctive artistic worlds, interactive spatial mission selection |
+| 04 | Open the Crisis File | Layered investigation documents and Greek historical imagery |
+| 05 | Four Pieces of Evidence | Interactive artistic evidence collage |
+| 06 | Loanable Funds Challenge | Precision economic laboratory with animated curves |
+| 07 | Investment Reality Check | Editorial financial comparison with large numerical typography |
+| 08 | Follow the Foreign Capital | Animated directional capital-flow visualisation |
+| 09 | The Sudden Stop & Verdict | Fragmented financial imagery transitioning into a clear conclusion |
+| 10 | Emergency Financing | Dramatic emergency financial intervention composition |
+| 11 | Three Rescue Files | Three-stage cinematic documentary timeline |
+| 12 | Follow the €288.7 Billion | Oversized financial typography and proportional animated flows |
+| 13 | Rescue or Recovery? | Split visual narrative contrasting debt repayment and productive investment |
+| 14 | Austerity Simulation | Interactive AD–AS graph with meaningful curve animation |
+| 15 | Final Rescue Assessment | Contrasting editorial compositions showing achievements and limitations |
+| 16 | The Debt Paradox | Dramatic proportional visualisation and large animated ratio |
+| 17 | Debt Dynamics | Elegant mathematical typography and contribution visualisation |
+| 18 | Four Debt Risks | Four distinct symbolic financial risk compositions |
+| 19 | Traditional View | Household decision experiment with editorial illustrations |
+| 20 | Ricardian View | Visual transformation of the previous scene, future tax implications and vote comparison |
+| 21 | Banking Feedback Loop | Interactive animated circular economic mechanism |
+| 22 | Mission Verdict | Restrained cinematic risk conclusion |
+| 23 | Economic Policy Challenge | Transition from crisis imagery towards recovery |
+| 24 | Four Policy Options | Four artistic policy pathways with clear trade-offs |
+| 25 | The Growth Engine | Accurate Solow curve with restrained growth-related imagery |
+| 26 | Recovery Challenge | Immersive policy allocation experience |
+| 27 | Reality Check & Verdict | Historical recovery timeline and warm Mediterranean atmosphere |
+| 28 | Final Economic Verdict | Cinematic golden recovery composition and three central lessons |
+
+Do not create additional core scenes.
+
+# 13. OPENING VIDEO PLACEHOLDER
+
+The original Press Scramble video featuring reporters and the Greek Prime Minister is still being edited.
+
+Leave its video area empty.
+
+Do not generate a replacement video.
+
+Do not generate fictional reporters or Prime Minister footage.
+
+Do not use the creative reference video as the opening video.
+
+Preserve:
+
+- Insert local MP4.
+- Replace video.
+- Play.
+- Pause.
+- Replay.
+- Fullscreen.
+- Skip.
+
+The presenter must be able to continue without the video.
+
+Preserve the replaceable asset location:
+
+dist/media/opening.mp4
+
+Do not require rebuilding the application merely to replace the opening video.
+
+# 14. SYSTEM OPENING SEQUENCE
+
+After the opening video ends or is skipped:
+
+1. Transition into darkness.
+2. Activate the exact ThreeUI UplinkLoader.
+3. Reveal the artistic investigation environment.
+4. Reveal MISSION GREECE.
+5. Play the SYSTEM briefing.
+6. Display progressive captions synchronised with actual audio.
+7. Reveal START MISSION.
+
+Approved briefing:
+
+"Welcome, analysts.
+
+Your mission is to investigate the Greek debt crisis from 2009 to 2018.
+
+Choose the assigned mission: the roots, the rescue, the risks, or the way out.
+
+Everyone must predict, discuss and explain.
+
+Use historical evidence and economic models to defend your conclusion.
+
+This is a fictional briefing about a real historical crisis.
+
+Your mission starts now."
+
+V5 currently lacks bundled SYSTEM audio.
+
+Complete this feature if reliable speech synthesis or an appropriate local recording is available.
+
+Use professional, neutral English narration.
+
+Synchronise captions with actual audio timestamps.
+
+Do not display all captions immediately when the narration begins.
+
+Provide:
+
+- Start briefing.
+- Pause.
+- Replay.
+- Mute.
+- Skip intro.
+
+If audio generation is unavailable, preserve an accessible silent fallback and clearly report the limitation.
+
+Do not falsely claim synchronised narration.
+
+SYSTEM narration and progressive briefing captions must appear ONLY in Scene 01.
+
+Scenes 02–28 remain controlled by the human presenter.
+
+# 15. MISSION CONTROL REDESIGN
+
+Scene 03 must become one of the strongest artistic moments in the entire experience.
+
+Create four distinct visual worlds:
+
+A — THE ROOTS.
+
+B — THE RESCUE.
+
+C — THE RISKS.
+
+D — THE WAY OUT.
+
+Use unique imagery and artistic composition for each mission.
+
+Possible approach:
+
+- Four overlapping editorial image regions.
+- Independent foreground objects.
+- Oversized mission letters.
+- Interactive masked image reveals.
+- Depth-based hover effects.
+- Cinematic transitions into the selected mission.
+
+Do not create four identical rectangular cards.
+
+Each mission must remain clearly identifiable and accessible.
+
+Preserve independent mission selection, progress and duration.
+
+# 16. PRESERVE ALL SEVEN GAMES
+
+The existing seven games must remain integrated directly into their assigned scenes.
+
+GAME 01:
+
+Scene 05 / A02.
+
+Interactive evidence investigation.
+
+GAME 02:
+
+Scene 06 / A03.
+
+Loanable funds simulator.
+
+GAME 03:
+
+Scene 14 / B05.
+
+AD–AS fiscal adjustment simulator.
+
+GAME 04:
+
+Scene 16 / C01.
+
+Debt-to-GDP calculator.
+
+GAME 05:
+
+Scenes 19 and 20 / C04 and C05.
+
+Two-round household voting experiment.
+
+GAME 06:
+
+Scene 21 / C06.
+
+Banking feedback loop puzzle.
+
+GAME 07:
+
+Scene 26 / D04.
+
+100-point recovery strategy allocation.
+
+Preserve all game logic, answers, state persistence, reset controls and presenter overrides.
+
+Do not move games into separate applications.
+
+Do not replace functioning games with decorative mockups.
+
+# 17. GAME MOTION REDESIGN
+
+Integrate game animations naturally into each scene.
+
+GAME 01:
+
+Evidence documents should open with layered motion, image reveals and document expansion.
+
+GAME 02:
+
+Animate the saving supply curve shifting left.
+
+Keep investment demand fixed.
+
+Move the equilibrium marker according to mathematically calculated intersections.
+
+GAME 03:
+
+Animate aggregate demand shifting left.
+
+Keep SRAS unchanged.
+
+Calculate equilibrium positions accurately.
+
+GAME 04:
+
+Animate the debt ratio and proportional GDP visualisation.
+
+Preserve 100%, 125% and approximately 83.33% scenarios.
+
+GAME 05:
+
+Animate voting bars and the transition from Round 1 to Round 2.
+
+Preserve both rounds and their comparison.
+
+GAME 06:
+
+Animate the economic feedback loop after the audience completes the puzzle.
+
+Show directional connections and the return to sovereign debt stress.
+
+GAME 07:
+
+Animate policy allocation proportions as points change.
+
+Preserve the exact 100-point submission rule.
+
+Keep the illustrative comparison allocation:
+
+25 / 30 / 25 / 20.
+
+Do not use unrelated decorative animations during gameplay.
+
+Pause or reduce atmospheric motion while users interact with games.
+
+# 18. ACADEMIC CONTENT LOCK
+
+Preserve the approved:
+
+- Historical evidence.
+- Economic theories.
+- Statistical figures.
+- Economic formulas.
+- Audience questions.
+- Game answers.
+- Bilingual speaker scripts.
+- Mission conclusions.
+- Source references.
+- Extended Quest activities.
+- Speaking times.
+
+Do not silently rewrite academic content during the visual redesign.
+
+Preserve existing verification warnings for A04, A05 and D05 until reliable sources resolve them.
+
+Do not invent historical data.
+
+Keep accurate economic graphs.
+
+Distinguish:
+
+HISTORICAL EVIDENCE.
+
+ECONOMIC MODEL.
+
+HYPOTHETICAL SCENARIO.
+
+Do not sacrifice academic accuracy for visual spectacle.
+
+# 19. PRESENTER MODE
+
+Preserve the integrated English–Vietnamese Presenter Mode.
+
+Retain:
+
+- English speaker script.
+- Vietnamese translation.
+- Vietnamese game operation instructions.
+- Expected answers.
+- Academic explanations.
+- Speaking times.
+- Transition sentences.
+- Source references.
+- Presenter timer.
+
+Where technically reliable, improve Presenter Mode using a separate synchronised private window.
+
+Use an appropriate local synchronisation mechanism.
+
+Prevent private notes from appearing on the audience display.
+
+If separate-window synchronisation cannot be verified, retain the safe existing notes mode and document its limitations.
+
+# 20. IMPLEMENTATION ARCHITECTURE
+
+Refactor the current visual layer where necessary.
+
+Suggested architecture:
+
+- SceneArt.
+- LayeredComposition.
+- MotionScene.
+- CinematicTransition.
+- KineticHeading.
+- EvidenceCollage.
+- SpatialMissionControl.
+- ScrollStory.
+- PresentationTimeline.
+- GameMotionController.
+
+These are suggested internal component names, not existing ThreeUI components.
+
+Separate:
+
+- Academic content.
+- Game logic.
+- Visual composition.
+- Animation choreography.
+- Navigation.
+- Shared application state.
+
+Avoid a single generic Art component that produces nearly identical compositions across the entire application.
+
+Use scene-specific art configuration and dedicated compositions for major scenes.
+
+Clean up all GSAP contexts, ScrollTriggers, animation frames and event listeners.
+
+# 21. DESIGN-FIRST QUALITY GATE
+
+Before redesigning all 28 scenes, implement six high-fidelity representative scenes:
+
+Scene 01 — Cinematic opening.
+
+Scene 03 — Immersive Mission Control.
+
+Scene 05 — Artistic evidence collage.
+
+Scene 06 — Interactive economic simulation.
+
+Scene 21 — Animated banking feedback loop.
+
+Scene 26 — Immersive recovery strategy.
+
+Render all six scenes in an actual browser.
+
+Inspect screenshots and motion recordings.
+
+Compare them against the reference video.
+
+Evaluate:
+
+- Artistic composition.
+- Visual asset quality.
+- Independent layer movement.
+- Depth.
+- Typography.
+- Image and text integration.
+- Motion choreography.
+- Scene transitions.
+- Game integration.
+- Academic readability.
+
+If the result still resembles V5 with new colours or additional fade animations, redesign it.
+
+Do not proceed with a weak visual direction.
+
+This is an internal quality gate.
+
+After refining the six scenes, continue through the entire application without requiring repeated user approval.
+
+# 22. RECORD ACTUAL MOTION
+
+Static screenshots are not sufficient for this project.
+
+Create actual browser recordings of:
+
+- Opening sequence.
+- Mission Control interaction.
+- Exploration Mode scrolling.
+- Live Presentation Mode transitions.
+- Evidence reveal.
+- Loanable funds simulation.
+- Banking feedback loop.
+- Recovery allocation interaction.
+
+Where technically possible, use Playwright browser video recording or another suitable recording method.
+
+Create a short visual comparison between:
+
+- Reference video techniques.
+- V5 baseline.
+- V6 implementation.
+
+Inspect motion timing and continuity.
+
+Do not claim that animation quality has been verified based only on static screenshots.
+
+Save the recordings or representative motion evidence in the project QA folder.
+
+# 23. VISUAL ACCEPTANCE CRITERIA
+
+The redesign is not acceptable if:
+
+- Most scenes still resemble PowerPoint slides.
+- The same Acropolis image dominates the entire experience.
+- Every scene uses the same heading reveal.
+- Every scene uses the same background animation.
+- Games appear as separate generic widgets.
+- Visual assets remain mostly decorative backgrounds.
+- Presentation Mode has no meaningful cinematic transitions.
+- The result is only a recoloured V5.
+
+The redesign is acceptable only when it demonstrates:
+
+- Diverse artistic compositions.
+- Distinct visual focal points.
+- Independent foreground and background motion.
+- Meaningful layered depth.
+- Sophisticated image reveals.
+- Kinetic typography.
+- Visually distinctive mission transitions.
+- Smooth live presentation choreography.
+- Immersive scroll storytelling.
+- Naturally integrated games.
+- Strong academic readability.
+
+Do not use arbitrary similarity percentages.
+
+Use observable visual and motion evidence.
+
+# 24. PERFORMANCE AND ACCESSIBILITY
+
+Maintain reliable operation on ordinary classroom laptops.
+
+Optimise images.
+
+Lazy-load heavy assets where appropriate.
+
+Avoid unnecessary continuous rendering loops.
+
+Respect prefers-reduced-motion.
+
+Provide graceful fallback when advanced visual effects are unavailable.
+
+Maintain keyboard accessibility.
+
+Do not allow animations to block navigation.
+
+Prevent essential content clipping.
+
+Preserve 16:9 presentation scaling.
+
+Test at:
+
+- 1920 × 1080.
+- 1366 × 768.
+- Representative tablet viewport.
+
+Preserve offline operation through locally bundled assets.
+
+Do not claim offline verification unless actually tested.
+
+# 25. REGRESSION TESTING
+
+Preserve all existing successful tests.
+
+Run additional tests for:
+
+- Exactly 28 core scenes.
+- Four independent missions.
+- Seven games across eight scene locations.
+- Game state persistence.
+- Exploration Mode.
+- Presentation Mode.
+- Scene transition completion.
+- Rapid navigation.
+- Animation interruption.
+- Reduced-motion behaviour.
+- Fullscreen.
+- Presenter Mode.
+- Local MP4 insertion.
+- Opening video skip.
+- ThreeUI integration.
+- SYSTEM audio and caption synchronisation.
+- No SYSTEM narration after Scene 01.
+- No text clipping.
+- No chart clipping.
+- No overlapping controls.
+- No broken visual assets.
+- No unexpected JavaScript errors.
+
+Verify economic calculations and game rules remain correct.
+
+Run production build, type checking and available automated tests.
+
+Inspect all 28 scenes in an actual browser.
+
+Fix discovered defects.
+
+# 26. PROJECT SAFETY AND PERSISTENCE
+
+Preserve the existing V5 release.
+
+Create a safe working branch or equivalent backup before major modifications.
+
+Do not destroy the existing working application.
+
+Do not overwrite unrelated GitHub files.
+
+Save the complete V6 source code.
+
+Save:
+
+- Production dist folder.
+- Required local assets.
+- Audio assets.
+- Dependency lockfile.
+- Vietnamese README.
+- Academic verification notes.
+- Test reports.
+- Visual comparison evidence.
+- Motion recordings where available.
+
+Create:
+
+MISSION_GREECE_V6_FINAL.zip
+
+The ZIP must contain one unified application.
+
+Verify that the ZIP can be downloaded and extracted.
+
+Commit the completed changes to the authorised repository.
+
+Do not publish or replace the existing live website unless the necessary permissions are available.
+
+If deployment is authorised and succeeds, provide the updated live URL.
+
+If deployment is blocked, provide the tested local production package.
+
+Do not rely solely on a temporary preview.
+
+# 27. FINAL REPORT
+
+Provide a concise Vietnamese report containing:
+
+1. V6 application URL, if deployed.
+2. ZIP download.
+3. GitHub branch or commit.
+4. Actual visual changes from V5.
+5. Effects implemented from the reference video.
+6. Browser motion recording evidence.
+7. Game regression test results.
+8. Presentation Mode transition results.
+9. ThreeUI verification status.
+10. SYSTEM audio status.
+11. Remaining technical limitations.
+12. Unresolved academic issues.
+
+Clearly distinguish:
+
+IMPLEMENTED.
+
+TESTED AND PASSED.
+
+IMPLEMENTED BUT NOT TESTED.
+
+BLOCKED.
+
+Do not exaggerate visual similarity.
+
+Do not claim the reference quality has been achieved without inspecting actual motion.
+
+# FINAL DIRECTIVE
+
+This is not a minor cosmetic update.
+
+This is a complete creative redesign of the existing visual and motion layer.
+
+Keep the academic presentation and game functionality intact.
+
+Transform the existing application from an interactive presentation into an immersive artistic website.
+
+The reference video must guide the actual composition and motion choreography.
+
+Prioritise:
+
+ARTISTIC COMPOSITION.
+
+LAYERED VISUAL DEPTH.
+
+CINEMATIC MOTION.
+
+KINETIC TYPOGRAPHY.
+
+SCROLL STORYTELLING.
+
+LIVE PRESENTATION TRANSITIONS.
+
+ACCURATE ECONOMIC INTERACTION.
+
+Do not deliver another generic dashboard.
+
+Do not stop at a proposal.
+
+Do not stop after successful compilation.
+
+Inspect the reference.
+
+Inspect the existing source.
+
+Create the artwork.
+
+Choreograph the motion.
+
+Implement the redesign.
+
+Render it.
+
+Record it.
+
+Compare it.
+
+Refine it.
+
+Test it.
+
+Save it.
+
+Deliver MISSION GREECE V6.

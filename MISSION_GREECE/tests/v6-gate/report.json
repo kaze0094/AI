@@ -1,0 +1,177 @@
+{
+  "started": "2026-11-28T15:52:22.501Z",
+  "checks": [
+    {
+      "name": "01-opening fits stage",
+      "pass": true,
+      "detail": "{\"source\":1001.0323486328125,\"stageBottom\":1017,\"outs\":[]}"
+    },
+    {
+      "name": "Exact ThreeUI iframe appears",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ThreeUI cleaned up after opening",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "03-mission-control fits stage",
+      "pass": true,
+      "detail": "{\"source\":926.9532470703125,\"stageBottom\":1017,\"outs\":[]}"
+    },
+    {
+      "name": "All evidence folders unlock synthesis",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "05-evidence-open fits stage",
+      "pass": true,
+      "detail": "{\"source\":894.9461669921875,\"stageBottom\":1017,\"outs\":[]}"
+    },
+    {
+      "name": "Equilibrium moves through intermediate true intersection",
+      "pass": true,
+      "detail": "{\"x\":35.74390894554189,\"y\":54.25609105445811}"
+    },
+    {
+      "name": "Final loanable-funds equilibrium exact",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "06-laboratory-revealed fits stage",
+      "pass": true,
+      "detail": "{\"source\":903.7911987304688,\"stageBottom\":1017,\"outs\":[]}"
+    },
+    {
+      "name": "Solved banking loop has true return mechanism",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "21-banking-loop fits stage",
+      "pass": true,
+      "detail": "{\"source\":917.5700073242188,\"stageBottom\":1017,\"outs\":[]}"
+    },
+    {
+      "name": "Recovery strategy exact100point submission",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "26-recovery-allocation fits stage",
+      "pass": true,
+      "detail": "{\"source\":1007.4912109375,\"stageBottom\":1017,\"outs\":[]}"
+    },
+    {
+      "name": "Skip motion commits exactly one destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Transition curtain settles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Exploration stays same unified app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "events": [
+    {
+      "seconds": 1.8,
+      "name": "Opening empty16:9 Press Scramble placeholder"
+    },
+    {
+      "seconds": 3.77,
+      "name": "ThreeUI UplinkLoader activated after video skip"
+    },
+    {
+      "seconds": 8.91,
+      "name": "Mission Control spatial hover and selection"
+    },
+    {
+      "seconds": 14.85,
+      "name": "Evidence documents open in any order"
+    },
+    {
+      "seconds": 20.78,
+      "name": "Loanable funds curve and calculated equilibrium move together"
+    },
+    {
+      "seconds": 24.43,
+      "name": "Banking mechanism solved and return connection drawn"
+    },
+    {
+      "seconds": 28.34,
+      "name": "Recovery strategy finite proportion adjustments"
+    },
+    {
+      "seconds": 35.29,
+      "name": "Rapid navigation and skip-motion interruption"
+    },
+    {
+      "seconds": 40.49,
+      "name": "Exploration independent layer parallax on scroll"
+    },
+    {
+      "seconds": 43.55,
+      "name": "Gate recording complete"
+    }
+  ],
+  "geometry": [
+    {
+      "name": "01-opening",
+      "source": 1001.0323486328125,
+      "stageBottom": 1017,
+      "outs": []
+    },
+    {
+      "name": "03-mission-control",
+      "source": 926.9532470703125,
+      "stageBottom": 1017,
+      "outs": []
+    },
+    {
+      "name": "05-evidence-open",
+      "source": 894.9461669921875,
+      "stageBottom": 1017,
+      "outs": []
+    },
+    {
+      "name": "06-laboratory-revealed",
+      "source": 903.7911987304688,
+      "stageBottom": 1017,
+      "outs": []
+    },
+    {
+      "name": "21-banking-loop",
+      "source": 917.5700073242188,
+      "stageBottom": 1017,
+      "outs": []
+    },
+    {
+      "name": "26-recovery-allocation",
+      "source": 1007.4912109375,
+      "stageBottom": 1017,
+      "outs": []
+    }
+  ],
+  "errors": [],
+  "video": "tests/v6-gate/V6_GATE_ACTUAL_BROWSER.webm",
+  "limits": [
+    "Real opening MP4 is not supplied; footage is not substituted.",
+    "Motion similarity to supplied reference requires human comparison; no numerical similarity claim."
+  ],
+  "finished": "2026-11-28T15:53:07.779Z"
+}

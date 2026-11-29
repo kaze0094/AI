@@ -1,0 +1,1752 @@
+{
+  "version": "V6",
+  "started": "2026-11-29T06:09:11.948Z",
+  "checks": [
+    {
+      "name": "Fresh isolated context opens without app authentication",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Missing MP4 offers accessible Play feedback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ThreeUI iframe mounted on Slide01",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ThreeUI iframe unmounted leaving Slide01",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "All28 screens captured at three viewports",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Evidence all4 folders any order",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Evidence reset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Graph 5 reveals computed shift",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Graph 5 resets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Graph 13 reveals computed shift",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Graph 13 resets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Debt ratio125%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Debt rejects zeroGDP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Household rounds share state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Household stored votes and comparison persist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Household persistence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Banking loop correct sequence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Strategy submission initially disabled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Strategy100 submitted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mode switch preserves game state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mode switch preserves active scene",
+      "pass": true,
+      "detail": "before 25; after 25"
+    },
+    {
+      "name": "Explore scene sticky pin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Explore scrolling updates active scene",
+      "pass": true,
+      "detail": "active 26"
+    },
+    {
+      "name": "Presenter bilingual scripts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reset asks confirmation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Presenter blocked fullscreen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission3 Back returns hub",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission9 Back returns hub",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission15 Back returns hub",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission22 Back returns hub",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission8 final Next returns hub",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission14 final Next returns hub",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission21 final Next returns hub",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission26 final Next returns hub",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Hub Next stays hub",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Rapid navigation retains latest destination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reduced-motion graph settles immediately",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Reduced-motion art remains stable",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "geometry": [
+    {
+      "name": "desktop-1",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 1001.0323486328125,
+        "top": 982.4453125
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-2",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 865.8455810546875,
+        "top": 847.258544921875
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-3",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 926.9532470703125,
+        "top": 908.3662109375
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-4",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 895.9867553710938,
+        "top": 877.3997192382812
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-5",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 875.175048828125,
+        "top": 856.5879516601562
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-6",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 874.5650024414062,
+        "top": 855.9779663085938
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-7",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 867.962646484375,
+        "top": 849.3756103515625
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-8",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 889.0973510742188,
+        "top": 870.5103149414062
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-9",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 917.2650146484375,
+        "top": 898.677978515625
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-10",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 839.5797119140625,
+        "top": 820.99267578125
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-11",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 817.0814819335938,
+        "top": 798.4944458007812
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-12",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 850.2367553710938,
+        "top": 831.6497192382812
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-13",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 876.0720825195312,
+        "top": 857.4850463867188
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-14",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 874.5650024414062,
+        "top": 855.9779663085938
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-15",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 849.0885620117188,
+        "top": 830.50146484375
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-16",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 860.2479858398438,
+        "top": 841.660888671875
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-17",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 892.8829345703125,
+        "top": 874.2958984375
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-18",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 870.2232666015625,
+        "top": 851.6361694335938
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-19",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 852.9100341796875,
+        "top": 834.3229370117188
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-20",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 852.9100341796875,
+        "top": 834.3229370117188
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-21",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 859.8173828125,
+        "top": 841.2302856445312
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-22",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 810.1203002929688,
+        "top": 791.5332641601562
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-23",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 954.9953002929688,
+        "top": 936.4082641601562
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-24",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 854.7579345703125,
+        "top": 836.1708984375
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-25",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 853.4302978515625,
+        "top": 834.84326171875
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-26",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 885.4732666015625,
+        "top": 866.8861694335938
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-27",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 916.655029296875,
+        "top": 898.0679321289062
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "desktop-28",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 961.3823852539062,
+        "top": 942.7952880859375
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "laptop-1",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 694.13671875,
+        "top": 681.491455078125
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-2",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 571.5775146484375,
+        "top": 558.9321899414062
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-3",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 643.7386474609375,
+        "top": 631.0933837890625
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-4",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 594.5733642578125,
+        "top": 581.9281005859375
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-5",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 608.5125122070312,
+        "top": 595.8671875
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-6",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 608.0974731445312,
+        "top": 595.4522094726562
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-7",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 582.1233520507812,
+        "top": 569.4780883789062
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-8",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 591.9613037109375,
+        "top": 579.3160400390625
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-9",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 575.8373413085938,
+        "top": 563.1920166015625
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-10",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 571.8460083007812,
+        "top": 559.2007446289062
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-11",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 546.0061645507812,
+        "top": 533.36083984375
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-12",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 566.3778076171875,
+        "top": 553.7324829101562
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-13",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 557.015869140625,
+        "top": 544.37060546875
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-14",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 608.0974731445312,
+        "top": 595.4522094726562
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-15",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 568.6846923828125,
+        "top": 556.0393676757812
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-16",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 598.357177734375,
+        "top": 585.7119140625
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-17",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 600.6397094726562,
+        "top": 587.994384765625
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-18",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 577.0457153320312,
+        "top": 564.4004516601562
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-19",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 593.364990234375,
+        "top": 580.7196655273438
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-20",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 593.364990234375,
+        "top": 580.7196655273438
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-21",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 598.0642700195312,
+        "top": 585.4189453125
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-22",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 551.803955078125,
+        "top": 539.15869140625
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-23",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 662.8164672851562,
+        "top": 650.171142578125
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-24",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 580.5732421875,
+        "top": 567.9279174804688
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-25",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 582.4285278320312,
+        "top": 569.783203125
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-26",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 615.5186767578125,
+        "top": 602.8733520507812
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-27",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 601.9823608398438,
+        "top": 589.3370361328125
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "laptop-28",
+      "stage": {
+        "top": 41,
+        "bottom": 705,
+        "left": 97.11767578125,
+        "right": 1268.88232421875
+      },
+      "source": {
+        "bottom": 610.3677978515625,
+        "top": 597.7224731445312
+      },
+      "height": 768,
+      "width": 1366,
+      "out": []
+    },
+    {
+      "name": "tablet-1",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 792.7687377929688,
+        "top": 784.3511962890625
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-2",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 694.927490234375,
+        "top": 686.510009765625
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-3",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 747.2606201171875,
+        "top": 738.8431396484375
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-4",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 717.0843505859375,
+        "top": 708.6668701171875
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-5",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 751.6318359375,
+        "top": 743.21435546875
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-6",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 741.4755859375,
+        "top": 733.05810546875
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-7",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 716.1256103515625,
+        "top": 707.7081298828125
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-8",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 711.8031005859375,
+        "top": 703.3856201171875
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-9",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 700.0380859375,
+        "top": 691.62060546875
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-10",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 706.4406127929688,
+        "top": 698.0230712890625
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-11",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 678.9293212890625,
+        "top": 670.5118408203125
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-12",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 694.3587646484375,
+        "top": 685.9412231445312
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-13",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 683.1949462890625,
+        "top": 674.7774658203125
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-14",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 741.4755859375,
+        "top": 733.05810546875
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-15",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 697.6168212890625,
+        "top": 689.1993408203125
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-16",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 745.3756103515625,
+        "top": 736.9581298828125
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-17",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 718.8312377929688,
+        "top": 710.4136962890625
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-18",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 705.4168701171875,
+        "top": 696.9993896484375
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-19",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 741.2886962890625,
+        "top": 732.8712158203125
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-20",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 741.2886962890625,
+        "top": 732.8712158203125
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-21",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 745.1968994140625,
+        "top": 736.7793579101562
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-22",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 693.099365234375,
+        "top": 684.681884765625
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-23",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 708.1224975585938,
+        "top": 699.7049560546875
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-24",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 712.4693603515625,
+        "top": 704.0518798828125
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-25",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 727.4356079101562,
+        "top": 719.01806640625
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-26",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 756.8156127929688,
+        "top": 748.3980712890625
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-27",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 715.873779296875,
+        "top": 707.4562377929688
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "tablet-28",
+      "stage": {
+        "top": 358,
+        "bottom": 800,
+        "left": 20,
+        "right": 800
+      },
+      "source": {
+        "bottom": 713.704345703125,
+        "top": 705.286865234375
+      },
+      "height": 1180,
+      "width": 820,
+      "out": []
+    },
+    {
+      "name": "evidence-revealed",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 894.9461669921875,
+        "top": 876.359130859375
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "model-revealed-5",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 903.7911987304688,
+        "top": 885.2041625976562
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "model-revealed-13",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 903.7911987304688,
+        "top": 885.2041625976562
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "debt-revealed",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 875.0673828125,
+        "top": 856.4802856445312
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "vote-theory-comparison",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 966.1906127929688,
+        "top": 947.6035766601562
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "loop-revealed",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 917.5700073242188,
+        "top": 898.9829711914062
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    },
+    {
+      "name": "strategy-revealed",
+      "stage": {
+        "top": 41,
+        "bottom": 1017,
+        "left": 98.823486328125,
+        "right": 1821.176513671875
+      },
+      "source": {
+        "bottom": 1007.4912109375,
+        "top": 988.9041137695312
+      },
+      "height": 1080,
+      "width": 1920,
+      "out": []
+    }
+  ],
+  "screenshots": [
+    "tests/v6-screenshots/desktop-01.png",
+    "tests/v6-screenshots/desktop-02.png",
+    "tests/v6-screenshots/desktop-03.png",
+    "tests/v6-screenshots/desktop-04.png",
+    "tests/v6-screenshots/desktop-05.png",
+    "tests/v6-screenshots/desktop-06.png",
+    "tests/v6-screenshots/desktop-07.png",
+    "tests/v6-screenshots/desktop-08.png",
+    "tests/v6-screenshots/desktop-09.png",
+    "tests/v6-screenshots/desktop-10.png",
+    "tests/v6-screenshots/desktop-11.png",
+    "tests/v6-screenshots/desktop-12.png",
+    "tests/v6-screenshots/desktop-13.png",
+    "tests/v6-screenshots/desktop-14.png",
+    "tests/v6-screenshots/desktop-15.png",
+    "tests/v6-screenshots/desktop-16.png",
+    "tests/v6-screenshots/desktop-17.png",
+    "tests/v6-screenshots/desktop-18.png",
+    "tests/v6-screenshots/desktop-19.png",
+    "tests/v6-screenshots/desktop-20.png",
+    "tests/v6-screenshots/desktop-21.png",
+    "tests/v6-screenshots/desktop-22.png",
+    "tests/v6-screenshots/desktop-23.png",
+    "tests/v6-screenshots/desktop-24.png",
+    "tests/v6-screenshots/desktop-25.png",
+    "tests/v6-screenshots/desktop-26.png",
+    "tests/v6-screenshots/desktop-27.png",
+    "tests/v6-screenshots/desktop-28.png",
+    "tests/v6-screenshots/laptop-01.png",
+    "tests/v6-screenshots/laptop-02.png",
+    "tests/v6-screenshots/laptop-03.png",
+    "tests/v6-screenshots/laptop-04.png",
+    "tests/v6-screenshots/laptop-05.png",
+    "tests/v6-screenshots/laptop-06.png",
+    "tests/v6-screenshots/laptop-07.png",
+    "tests/v6-screenshots/laptop-08.png",
+    "tests/v6-screenshots/laptop-09.png",
+    "tests/v6-screenshots/laptop-10.png",
+    "tests/v6-screenshots/laptop-11.png",
+    "tests/v6-screenshots/laptop-12.png",
+    "tests/v6-screenshots/laptop-13.png",
+    "tests/v6-screenshots/laptop-14.png",
+    "tests/v6-screenshots/laptop-15.png",
+    "tests/v6-screenshots/laptop-16.png",
+    "tests/v6-screenshots/laptop-17.png",
+    "tests/v6-screenshots/laptop-18.png",
+    "tests/v6-screenshots/laptop-19.png",
+    "tests/v6-screenshots/laptop-20.png",
+    "tests/v6-screenshots/laptop-21.png",
+    "tests/v6-screenshots/laptop-22.png",
+    "tests/v6-screenshots/laptop-23.png",
+    "tests/v6-screenshots/laptop-24.png",
+    "tests/v6-screenshots/laptop-25.png",
+    "tests/v6-screenshots/laptop-26.png",
+    "tests/v6-screenshots/laptop-27.png",
+    "tests/v6-screenshots/laptop-28.png",
+    "tests/v6-screenshots/tablet-01.png",
+    "tests/v6-screenshots/tablet-02.png",
+    "tests/v6-screenshots/tablet-03.png",
+    "tests/v6-screenshots/tablet-04.png",
+    "tests/v6-screenshots/tablet-05.png",
+    "tests/v6-screenshots/tablet-06.png",
+    "tests/v6-screenshots/tablet-07.png",
+    "tests/v6-screenshots/tablet-08.png",
+    "tests/v6-screenshots/tablet-09.png",
+    "tests/v6-screenshots/tablet-10.png",
+    "tests/v6-screenshots/tablet-11.png",
+    "tests/v6-screenshots/tablet-12.png",
+    "tests/v6-screenshots/tablet-13.png",
+    "tests/v6-screenshots/tablet-14.png",
+    "tests/v6-screenshots/tablet-15.png",
+    "tests/v6-screenshots/tablet-16.png",
+    "tests/v6-screenshots/tablet-17.png",
+    "tests/v6-screenshots/tablet-18.png",
+    "tests/v6-screenshots/tablet-19.png",
+    "tests/v6-screenshots/tablet-20.png",
+    "tests/v6-screenshots/tablet-21.png",
+    "tests/v6-screenshots/tablet-22.png",
+    "tests/v6-screenshots/tablet-23.png",
+    "tests/v6-screenshots/tablet-24.png",
+    "tests/v6-screenshots/tablet-25.png",
+    "tests/v6-screenshots/tablet-26.png",
+    "tests/v6-screenshots/tablet-27.png",
+    "tests/v6-screenshots/tablet-28.png"
+  ],
+  "errors": [],
+  "limits": [
+    "Screenshot capture and geometry checks do not establish human visual perfection.",
+    "Real MP4 and generated audio remain unavailable."
+  ],
+  "reusedScreenshotEvidenceFrom": "2026-11-28T15:58:17.938Z",
+  "finished": "2026-11-29T06:10:19.242Z"
+}

@@ -7,3 +7,6 @@ tests/screenshots/
 tests/v5-screenshots/
 
 review/reference-frames/*.png
+
+tests/v6-screenshots/
+tests/.browser-runtime/

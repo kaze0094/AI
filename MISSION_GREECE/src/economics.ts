@@ -10,3 +10,5 @@ export function distribution(v:number[]){const n=v.reduce((a,b)=>a+b,0);return v
 /** Demand y = d − x; supply y = s + x. Saving fall raises intercept; AD fall lowers demand intercept. */
 export function equilibrium(demandIntercept:number,supplyIntercept:number){const x=(demandIntercept-supplyIntercept)/2;return {x,y:demandIntercept-x};}
 export function correctLoop(order:number[]){return order.length===4&&order.every((v,i)=>v===i);}
+/** Every motion frame remains on the actual economic curves, not an eyeballed path. */
+export function modelFrame(fiscal:boolean,progress:number){const t=Math.min(1,Math.max(0,progress));const demand=fiscal?100-25*t:90,supply=fiscal?0:10+25*t;return {demand,supply,...equilibrium(demand,supply)};}

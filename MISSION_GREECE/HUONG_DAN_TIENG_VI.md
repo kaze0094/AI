@@ -1,7 +1,7 @@
-# MISSION GREECE V5 — Hướng dẫn tiếng Việt
+# MISSION GREECE V6 — Hướng dẫn tiếng Việt
 
 ## Mở lại mà không phụ thuộc phiên ChatGPT
-Giải nén MISSION_GREECE_FINAL.zip. Giữ nguyên toàn bộ thư mục MISSION_GREECE.
+Giải nén MISSION_GREECE_V6_FINAL.zip. Giữ nguyên toàn bộ thư mục MISSION_GREECE.
 Windows: cài Python 3, chạy START_WINDOWS.bat. macOS/Linux: chạy `python3 serve.py` tại thư mục dự án. Mở http://localhost:4173.
 Không mở dist/index.html trực tiếp bằng file://. Bản dist đã build, không cần npm hoặc Internet khi chạy bằng Python. Riêng font Geist Mono trong iframe ThreeUI gốc có URL Google Fonts; khi offline sử dụng font monospace dự phòng của mã gốc.
 Nguồn được lưu tại GitHub kaze0094/AI, thư mục MISSION_GREECE; dùng thư mục này trong phiên tương lai để tiếp tục sửa. ZIP cũng chứa toàn bộ nguồn và các tài liệu gốc.
@@ -35,3 +35,12 @@ Chưa có audio SYSTEM được phê duyệt; dùng briefing chữ điều khi�
 Minh họa Acropolis, bản đồ và tài liệu là minh họa tự tạo, không phải ảnh tư liệu lịch sử. Xem public/art/ASSET_CREDITS.md.
 Cảnh A04/A05/D05 giữ cảnh báo vintage số liệu chưa chốt; không âm thầm thay giá trị. Xem README_ACADEMIC.md.
 Xem QA_REPORT.md và tests/v5/ để phân biệt đã thử, chưa thử và giới hạn thiết bị thật.
+
+
+## V6: Motion và Vercel
+Skip motion hoàn tất chuyển cảnh ngay. Live Next chạy timeline hữu hạn, không phụ thuộc cuộn. Nội dung các game không đổi. Nguồn V6 ở branch mission-greece-v6; main/V5 được giữ nguyên.
+Xem VERCEL_TIENG_VI.md: root MISSION_GREECE, Production Branch mission-greece-v6, không cần biến môi trường. Trang dành cho người xem phải tắt Vercel Authentication/Deployment Protection và được kiểm thử bằng cửa sổ không đăng nhập. Chưa có triển khai Vercel xác minh khi kết nối chưa được cấp. Không coi link Sites riêng tư là sản phẩm Vercel công khai.
+
+## Lấy đúng nguồn V6 từ GitHub
+Clone repository kaze0094/AI ở branch `mission-greece-v6`, rồi mở thư mục `MISSION_GREECE`. Branch main vẫn giữ V5. Gói tải đúng tên là MISSION_GREECE_V6_FINAL.zip.
+Bộ kiểm thử chính V6: `npm run test:browser`; kiểm tra bản ghi: `npm run test:motion`. Xem QA_REPORT.md cho 39 kiểm tra hồi quy, 5 kiểm tra lớp hình và các giới hạn chưa xác minh.
