@@ -3,7 +3,7 @@ import './opening.css';
 import { UplinkLoader } from '@designcodeio/threeui';
 import '@designcodeio/threeui/style.css';
 const briefing = [
- 'Welcome, analysts.',
+ 'WELCOME, AGENT.',
  'Your mission is to investigate the Greek debt crisis from 2009 to 2018.',
  'Choose the assigned mission: the roots, the rescue, the risks, or the way out.',
  'Everyone must predict, discuss and explain.',
@@ -12,11 +12,15 @@ const briefing = [
  'Your mission starts now.'
 ];
 export function Opening({onStart}:{onStart:()=>void}){
- const [stage,setStage]=useState<'video'|'uplink'|'briefing'>(()=>{try{const saved=sessionStorage.getItem('mission-greece-opening-stage');return saved==='briefing'?'briefing':'video';}catch{return 'video';}});
+ const [stage,setStage]=useState<'video'|'uplink'|'briefing'>('uplink');
  const [source,setSource]=useState(`${import.meta.env.BASE_URL}media/opening.mp4`);
  const [missing,setMissing]=useState(false);
  const [error,setError]=useState('');
- const [line,setLine]=useState(briefing.length);
+ const [progress,setProgress]=useState(0);
+ const [typed,setTyped]=useState(0);
+ const message=briefing.join('\n\n');
+ useEffect(()=>{if(stage!=='uplink')return;const start=performance.now();let raf=0;const tick=(now:number)=>{const p=Math.min(100,Math.floor((now-start)/32));setProgress(p);if(p===100)setStage('briefing');else raf=requestAnimationFrame(tick)};raf=requestAnimationFrame(tick);return()=>cancelAnimationFrame(raf)},[stage]);
+ useEffect(()=>{if(stage!=='briefing')return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){setTyped(message.length);return}const timer=window.setInterval(()=>setTyped(v=>Math.min(message.length,v+1)),24);return()=>clearInterval(timer)},[stage,message]);
  const [muted,setMuted]=useState(true);
  const video=useRef<HTMLVideoElement>(null);
  const wrap=useRef<HTMLDivElement>(null);
@@ -30,17 +34,17 @@ export function Opening({onStart}:{onStart:()=>void}){
   {stage==='video'?<>
    <h1>The Press Scramble</h1>
    <div className="opening-video-frame">
-    <video key={source} ref={video} src={source} playsInline muted={muted} onError={()=>setMissing(true)} onEnded={()=>setStage('uplink')} aria-label="Opening video: The Press Scramble" style={{display:missing?'none':'block'}} />
+    <video key={source} ref={video} src={source} playsInline muted={muted} onError={()=>setMissing(true)} onEnded={onStart} aria-label="Opening video: The Press Scramble" style={{display:missing?'none':'block'}} />
     {missing&&<div className="video-placeholder"><p>MISSION GREECE</p><small>THE ROAD TO RECOVERY</small></div>}
    </div>
-   <div className="opening-controls"><button onClick={()=>{if(missing){setError('Choose the local MP4 file first, or skip the video.');return;}void video.current?.play().catch(()=>setError('Playback unavailable. Choose another MP4 or skip.'));}}>Play</button><button onClick={()=>video.current?.pause()}>Pause</button><button onClick={()=>{if(video.current){video.current.currentTime=0;void video.current.play().catch(()=>setError("Choose a valid local MP4 or skip."));}}}>Replay</button><button onClick={()=>setStage('uplink')}>Skip video</button><button onClick={()=>void fullscreen()}>Fullscreen</button><button aria-pressed={muted} onClick={()=>setMuted(!muted)}>{muted?'Unmute':'Mute'}</button><label className="video-file">Insert / replace MP4<input type="file" accept="video/mp4,video/*" onChange={e=>choose(e.target.files?.[0])}/></label></div>
+   <div className="opening-controls"><button onClick={()=>{if(missing){setError('Choose the local MP4 file first, or skip the video.');return;}void video.current?.play().catch(()=>setError('Playback unavailable. Choose another MP4 or skip.'));}}>Play</button><button onClick={()=>video.current?.pause()}>Pause</button><button onClick={()=>{if(video.current){video.current.currentTime=0;void video.current.play().catch(()=>setError("Choose a valid local MP4 or skip."));}}}>Replay</button><button onClick={onStart}>Skip video</button><button onClick={()=>void fullscreen()}>Fullscreen</button><button aria-pressed={muted} onClick={()=>setMuted(!muted)}>{muted?'Unmute':'Mute'}</button><label className="video-file">Insert / replace MP4<input type="file" accept="video/mp4,video/*" onChange={e=>choose(e.target.files?.[0])}/></label></div>
   </>:stage==='uplink'?<>
    <div className="shader-frame"><UplinkLoader /></div>
-   <div className="opening-controls"><button onClick={()=>{setStage('briefing');setLine(briefing.length);}}>Start briefing</button><button onClick={()=>{setStage('briefing');setLine(briefing.length);}}>Skip intro</button></div>
+   <div style={{maxWidth:680,margin:'16px auto',width:'85%'}}><div style={{display:'flex',justifyContent:'space-between',color:'#9beaff',fontFamily:'monospace'}}><span>ESTABLISHING UPLINK</span><span>{progress}%</span></div><progress aria-label="Mission initialization" value={progress} max={100} style={{width:'100%',accentColor:'#70e7ff'}}/></div><div className="opening-controls"><button onClick={()=>setStage('briefing')}>Skip intro</button></div>
   </>:<>
    <p className="opening-eyebrow">FOUR MISSIONS. ONE CRISIS. YOUR ECONOMIC DECISIONS.</p><h1>MISSION GREECE<span>The Road to Recovery</span></h1>
-   <div className="system-briefing" aria-label="Approved SYSTEM briefing">{briefing.slice(0,line).map((p,i)=><p key={i}>{p}</p>)}</div>
-   <div className="opening-controls"><button onClick={()=>setLine(Math.min(briefing.length,line+1))} disabled={line===briefing.length}>Reveal next line</button><button onClick={()=>setLine(1)}>Replay text</button><button onClick={()=>setLine(briefing.length)}>Show all / skip intro</button><button onClick={onStart}>Start mission</button></div>
+   <div className="system-briefing" aria-label={message} style={{whiteSpace:'pre-wrap',fontFamily:'monospace',minHeight:'260px'}}>{message.slice(0,typed)}<span aria-hidden="true" style={{color:'#70e7ff'}}>▌</span></div>
+   <div className="opening-controls"><button onClick={()=>setTyped(message.length)}>Skip typing</button><button onClick={()=>setTyped(0)}>Replay text</button><button onClick={()=>setStage('video')}>ACCEPT MISSION</button></div>
   </>}
   {error&&<p role="status" className="opening-error">{error}</p>}
  </div>;
