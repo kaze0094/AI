@@ -10,7 +10,7 @@ check('Green Uplink occupies viewport and has no duplicate progress bar',screen.
 check('Opening blocks academic keyboard shortcuts',await (async()=>{await p.keyboard.press('ArrowRight');await p.keyboard.press('h');return await p.locator('.shader-frame iframe').count()===1})());
 const loader = p.frameLocator('.shader-frame iframe');
 check('Original Uplink contains a single progress track',await loader.locator('.bar').count()===1);
-await loader.locator('.tick.on').first().waitFor({timeout:5500});
+await loader.locator('.tick.on').nth(24).waitFor({timeout:6000});
 await p.screenshot({path:out+'/uplink.png'});
 await p.locator('.opening-briefing').waitFor({timeout:13000});
 const greeting = p.locator('.opening-briefing h1 > span');

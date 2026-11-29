@@ -1,4 +1,4 @@
-import{r as va,g as ci,j as ml}from"./index-C6pt1KCO.js";/**
+import{r as va,g as ci,j as ml}from"./index-Di5bUOTd.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
