@@ -8,9 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "test": "tsx --test src/*.test.ts",
-    "test:browser": "node tests/v6-production.mjs",
-    "test:motion": "node tests/v6-gate.mjs",
-    "test:browser:v7": "node tests/v7-production.mjs"
+    "test:browser": "node tests/v7-production.mjs",
+    "test:motion": "node tests/v7-motion.mjs"
   },
   "dependencies": {
     "gsap": "^3.15.1",

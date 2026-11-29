@@ -1,0 +1,100 @@
+{
+  "version": "V7",
+  "base": "http://127.0.0.1:4173",
+  "started": "2026-11-29T08:14:37.949Z",
+  "checks": [
+    {
+      "name": "Fresh isolated context opens without app authentication",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Green Uplink occupies viewport and has no duplicate progress bar",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Opening blocks academic keyboard shortcuts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Original Uplink contains a single progress track",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Welcome Agent is typed incrementally",
+      "pass": true,
+      "detail": "[\"W\",\"WE\",\"WEL\",\"WELC\",\"WELCO\",\"WELCOM\",\"WELCOME\",\"WELCOME,\",\"WELCOME, \",\"WELCOME, A\",\"WELCOME, AG\",\"WELCOME, AGE\",\"WELCOME, AGEN\",\"WELCOME, AGENT\",\"WELCOME, AGENT.\"]"
+    },
+    {
+      "name": "Cursor has blinking animation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Accept waits for typed briefing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Missing official MP4 offers local replacement and skip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Video view enters browser fullscreen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Local MP4 plays and pauses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "MP4 ending enters academic content and retains fullscreen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Opening loader unmounts before academic content",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission A renders a WebGL2 canvas",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission B renders a WebGL2 canvas",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission C renders a WebGL2 canvas",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mission D renders a WebGL2 canvas",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No runtime errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "geometry": [],
+  "screenshots": [],
+  "errors": [],
+  "limits": [
+    "Screenshot capture and geometry checks do not establish human visual perfection.",
+    "Official MP4 is unavailable. Playback is verified using a synthetic test fixture."
+  ],
+  "finished": "2026-11-29T08:15:11.449Z"
+}

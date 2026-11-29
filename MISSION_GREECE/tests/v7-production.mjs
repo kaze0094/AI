@@ -1,5 +1,5 @@
 import {chromium} from '@playwright/test';import {existsSync}from'node:fs';import fs from'node:fs/promises';
-const KEY='mission-greece-v4-final',base=process.env.QA_BASE_URL || 'http://127.0.0.1:4173';const r={version:'V7',base,started:new Date().toISOString(),checks:[],geometry:[],screenshots:[],errors:[],limits:['Screenshot capture and geometry checks do not establish human visual perfection.','Official MP4 is unavailable. Playback is verified using a synthetic test fixture.']};const check=(name,pass,detail='')=>{r.checks.push({name,pass,detail});};let b;
+const KEY='mission-greece-v4-final',base=process.env.QA_BASE_URL || 'http://127.0.0.1:4173';const r={version:'V7',base,started:new Date().toISOString(),checks:[],geometry:[],screenshots:[],errors:[],limits:['Screenshot capture and geometry checks do not establish human visual perfection.',process.env.QA_MP4?'Official MP4 is unavailable. Playback is verified using a synthetic test fixture.':'Official MP4 is unavailable. This run exercises the skip fallback.']};const check=(name,pass,detail='')=>{r.checks.push({name,pass,detail});};let b;
 try{b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||(existsSync('/usr/bin/chromium')?'/usr/bin/chromium':undefined),headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader']});const p=await b.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>r.errors.push(String(e)));const response=await p.goto(base);check('Fresh isolated context opens without app authentication',response.status()===200&&await p.locator('.experience').count()===1);const seed=async(index,mode='live',games={})=>{await p.evaluate(({KEY,index,mode,games})=>{localStorage.setItem(KEY,JSON.stringify({index,mode,games,completed:[]}));sessionStorage.clear()}, {KEY,index,mode,games});await p.reload();await p.waitForTimeout(1250)};const settledIndex=async i=>{await p.waitForFunction(({KEY,i})=>JSON.parse(localStorage.getItem(KEY)).index===i,{KEY,i});await p.locator(i===0?'.opening-uplink':'.live-stage .scene').waitFor();await p.waitForTimeout(1050)};const go=async i=>{const current=JSON.parse(await p.evaluate(k=>localStorage.getItem(k),KEY)).index;if(current===i){await p.getByRole('button',{name:'Skip motion',exact:true}).click();return}await p.getByRole('button',{name:/Index \//}).click();await p.getByRole('combobox',{name:'Select slide'}).selectOption(String(i));await settledIndex(i)};const geo=async(name)=>{const g=await p.evaluate(()=>{const stage=document.querySelector('.live-stage').getBoundingClientRect();const body=document.querySelector('.live-stage .scene-body');const source=body.querySelector('.scene-source').getBoundingClientRect();const bounds=Array.from(body.querySelectorAll('button,input,.game-actions,.feedback,.scene-heading')).filter(e=>e.getBoundingClientRect().width>0).map(e=>{const z=e.getBoundingClientRect();return {tag:e.tagName,text:(e.textContent||'').slice(0,35),top:z.top,bottom:z.bottom,left:z.left,right:z.right}});return {stage:{top:stage.top,bottom:stage.bottom,left:stage.left,right:stage.right},source:{bottom:source.bottom,top:source.top},height:innerHeight,width:innerWidth,out:bounds.filter(z=>z.top<stage.top-3||z.bottom>stage.bottom+3||z.left<stage.left-3||z.right>stage.right+3)}});r.geometry.push({name,...g});if(g.out.length)check(name+' bounds',false,JSON.stringify(g.out));if(g.source.bottom>g.stage.bottom+2)check(name+' source within stage',false,`Overflow ${g.source.bottom-g.stage.bottom}px`);return g;};
 const out = process.env.QA_OUT_DIR || '/tmp/mission-greece-v7-qa';
 await fs.mkdir(out,{recursive:true});
@@ -10,13 +10,23 @@ check('Green Uplink occupies viewport and has no duplicate progress bar',screen.
 check('Opening blocks academic keyboard shortcuts',await (async()=>{await p.keyboard.press('ArrowRight');await p.keyboard.press('h');return await p.locator('.shader-frame iframe').count()===1})());
 const loader = p.frameLocator('.shader-frame iframe');
 check('Original Uplink contains a single progress track',await loader.locator('.bar').count()===1);
-await loader.locator('.tick.on').nth(24).waitFor({timeout:6000});
+await loader.locator('.tick.on').nth(24).waitFor({state:"attached",timeout:8000});
+await p.evaluate(()=>{
+  window.qaGreetingFrames=[];
+  const observer=new MutationObserver(()=>{
+    const heading=document.querySelector('.opening-briefing h1 > span');
+    if(!heading)return;
+    const value=heading.textContent.replace('▌','');
+    if(value!==window.qaGreetingFrames.at(-1))window.qaGreetingFrames.push(value);
+    if(value==='WELCOME, AGENT.')observer.disconnect();
+  });
+  observer.observe(document.body,{childList:true,subtree:true,characterData:true});
+});
 await p.screenshot({path:out+'/uplink.png'});
 await p.locator('.opening-briefing').waitFor({timeout:13000});
-const greeting = p.locator('.opening-briefing h1 > span');
-await p.waitForFunction(()=>document.querySelector('.opening-briefing h1 > span')?.textContent?.startsWith('W'));
-const partial = await greeting.innerText();
-check('Welcome Agent is typed incrementally',partial.startsWith('W')&&!partial.includes('WELCOME, AGENT.'));
+await p.waitForFunction(()=>window.qaGreetingFrames?.includes('WELCOME, AGENT.'));
+const greetingFrames=await p.evaluate(()=>window.qaGreetingFrames.filter(Boolean));
+check('Welcome Agent is typed incrementally',greetingFrames.join('|')===Array.from('WELCOME, AGENT.',(_,i)=>'WELCOME, AGENT.'.slice(0,i+1)).join('|'),JSON.stringify(greetingFrames));
 check('Cursor has blinking animation',await p.locator('.v7-cursor').evaluate(e=>getComputedStyle(e).animationName)==='v7blink');
 check('Accept waits for typed briefing',await button('Accept Mission').isDisabled());
 await button('Accept Mission').waitFor();
@@ -28,6 +38,7 @@ check('Missing official MP4 offers local replacement and skip',await p.getByRole
 await p.screenshot({path:out+'/video-fallback.png'});
 await button('Fullscreen').click();
 await p.waitForFunction(()=>!!document.fullscreenElement);
+await button('Exit fullscreen').waitFor();
 check('Video view enters browser fullscreen',await button('Exit fullscreen').isVisible());
 if(process.env.QA_MP4) {
   await p.locator('input[type=file]').setInputFiles(process.env.QA_MP4);
