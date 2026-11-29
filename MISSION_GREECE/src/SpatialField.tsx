@@ -40,6 +40,8 @@ export default function SpatialField({mission}: {mission: SpatialMission}) {
     let renderer: THREE.WebGLRenderer | undefined;
     let model: THREE.Group | undefined;
     let environment: THREE.WebGLRenderTarget | undefined;
+    let contact: THREE.Mesh<THREE.PlaneGeometry,THREE.MeshBasicMaterial> | undefined;
+    let contactTexture: THREE.CanvasTexture | undefined;
     const floor = new THREE.Mesh(new THREE.PlaneGeometry(7,7),new THREE.ShadowMaterial({color:0x01060b,opacity:.35}));
     floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
     key.castShadow=true;key.shadow.mapSize.set(512,512);key.shadow.camera.left=-3;key.shadow.camera.right=3;key.shadow.camera.top=3;key.shadow.camera.bottom=-3;key.shadow.normalBias=.025;key.shadow.bias=-.0004;
@@ -100,7 +102,31 @@ export default function SpatialField({mission}: {mission: SpatialMission}) {
         renderer.setPixelRatio(Math.min(devicePixelRatio,innerWidth<850?1:1.4));
         renderer.toneMapping = THREE.ACESFilmicToneMapping;
         renderer.toneMappingExposure=.85;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
-        const pmrem=new THREE.PMREMGenerator(renderer),room=new RoomEnvironment();environment=pmrem.fromScene(room,0,.1,100,{size:32});scene.environment=environment.texture;room.dispose();pmrem.dispose();
+        const info = context.getExtension('WEBGL_debug_renderer_info');
+        const device = info ? String(context.getParameter(info.UNMASKED_RENDERER_WEBGL)) : '';
+        const software = /swiftshader|llvmpipe|software rasterizer/i.test(device);
+        if (software) {
+          // On a software renderer use a photographic contact-shadow falloff and direct studio lights.
+          // This avoids synchronously rendering an entire reflection probe during a mission cut.
+          renderer.setPixelRatio(.8);
+          renderer.shadowMap.enabled=false;
+          floor.visible=false;
+          const sheet=document.createElement('canvas');sheet.width=sheet.height=64;
+          const ctx=sheet.getContext('2d')!;
+          const shade=ctx.createRadialGradient(32,32,1,32,32,31);
+          shade.addColorStop(0,'rgba(0,0,0,.7)');shade.addColorStop(.42,'rgba(0,0,0,.4)');shade.addColorStop(1,'rgba(0,0,0,0)');
+          ctx.fillStyle=shade;ctx.fillRect(0,0,64,64);
+          contactTexture=new THREE.CanvasTexture(sheet);
+          contact=new THREE.Mesh(new THREE.PlaneGeometry(3.1,2.6),new THREE.MeshBasicMaterial({map:contactTexture,transparent:true,depthWrite:false}));
+          contact.rotation.x=-Math.PI/2;
+          scene.add(contact);
+          const bounce=new THREE.DirectionalLight(0xbac7d6,.68);
+          bounce.position.set(2,.5,4);scene.add(bounce);
+        } else {
+          const pmrem=new THREE.PMREMGenerator(renderer),room=new RoomEnvironment();
+          environment=pmrem.fromScene(room,0,.1,100,{size:32});
+          scene.environment=environment.texture;room.dispose();pmrem.dispose();
+        }
         host!.append(canvas);
         fit();
         new GLTFLoader().load(import.meta.env.BASE_URL+'assets/models/'+exhibits[mission]+'.glb', gltf=>{
@@ -114,6 +140,13 @@ export default function SpatialField({mission}: {mission: SpatialMission}) {
           model.position.copy(center).multiplyScalar(-scale);
           model.traverse(child=>{if(child instanceof THREE.Mesh){child.castShadow=true;child.receiveShadow=true;for(const material of [child.material].flat())if(material instanceof THREE.MeshStandardMaterial)material.envMapIntensity=mission==='B'?.70:.30;}});
           floor.position.y=-size.y*scale/2-.015;
+          if(contact) {
+            contact.position.y=floor.position.y;
+            model.traverse(child=>{
+              if(child instanceof THREE.Mesh) for(const m of [child.material].flat())
+                if(m instanceof THREE.MeshStandardMaterial && m.metalness>.55) m.metalness=.48;
+            });
+          }
           pivot.add(model);
           arrival=reduced.matches?1:0;
           sync();
@@ -156,7 +189,7 @@ export default function SpatialField({mission}: {mission: SpatialMission}) {
       canvas.removeEventListener('webglcontextlost',lost);
       ownerScene?.removeEventListener('mission-motion-finish',finishArrival);
       if (model) release(model);
-      floor.geometry.dispose();floor.material.dispose();environment?.dispose();
+      floor.geometry.dispose();floor.material.dispose();environment?.dispose();contact?.geometry.dispose();contact?.material.dispose();contactTexture?.dispose();
       renderer?.dispose();renderer?.forceContextLoss();
       canvas.remove(); delete host.dataset.ready;
     };

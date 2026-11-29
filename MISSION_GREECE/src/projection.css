@@ -17,3 +17,19 @@
   .live .site-header {height:44px}
   .live .film-controls {height:44px}
 }
+
+@media(min-width:951px) {
+  .live-stage .scene .scene-question {font-size:30px}
+  .live-stage .scene .editorial-list h2 {font-size:39px;line-height:1.08}
+  .live-stage .scene .editorial-list p,
+  .live-stage .scene .editorial-caption>p,
+  .live-stage .scene .rescue-timeline p,
+  .live-stage .scene .fork-paths p,
+  .live-stage .scene .recovery-close p,
+  .live-stage .scene .solow-caption p {font-size:25px;line-height:1.25}
+  .live-stage .scene .model-game svg text {font-size:27px}
+  .live-stage .scene-A01 .scene-heading h1 {font-size:64px}
+  .live-stage .scene-B01 .scene-heading h1,
+  .live-stage .scene-D01 .scene-heading h1,
+  .live-stage .scene-END .scene-heading h1 {font-size:80px}
+}
