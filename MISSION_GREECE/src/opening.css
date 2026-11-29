@@ -60,3 +60,6 @@
   .system-briefing { min-height: 11em; }
   .opening-uplink .shader-frame > * { transform: none; }
 }
+.opening.opening-video {padding-block:clamp(16px,2.5vh,28px)}
+.opening-video .opening-panel {width:min(1100px,100%,96dvh)}
+.opening-video-frame {max-height:none}
