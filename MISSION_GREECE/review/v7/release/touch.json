@@ -1,0 +1,15 @@
+{
+  "browser": "154.0.8037.57",
+  "base": "http://127.0.0.1:4191",
+  "checks": [
+    "Tap opens mission A from the mobile hub",
+    "Touch opens a dossier in exploration",
+    "Bilingual presenter notes open and close on touch"
+  ],
+  "errors": [],
+  "dimensions": {
+    "innerWidth": 390,
+    "scrollWidth": 390,
+    "screenWidth": 390
+  }
+}

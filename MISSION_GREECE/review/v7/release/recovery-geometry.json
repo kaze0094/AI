@@ -1,0 +1,26 @@
+[
+  {
+    "width": 1920,
+    "height": 1080,
+    "sourceBottom": 1009.0879516601562,
+    "stageBottom": 1017,
+    "headingTop": 71.87677001953125,
+    "stageTop": 41
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "sourceBottom": 699.6171875,
+    "stageBottom": 705,
+    "headingTop": 62.006324768066406,
+    "stageTop": 41
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "sourceBottom": 790.1768798828125,
+    "stageBottom": 800,
+    "headingTop": 378.2231140136719,
+    "stageTop": 358
+  }
+]

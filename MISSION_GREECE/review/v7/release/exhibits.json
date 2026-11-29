@@ -1,0 +1,12 @@
+{
+  "base": "http://127.0.0.1:4187",
+  "browser": "154.0.8037.57",
+  "checks": [
+    "Mission Control keyboard focus previews philosopher-bust",
+    "Mission Control keyboard focus previews euro-coin",
+    "Mission Control keyboard focus previews fractured-column",
+    "Mission Control keyboard focus previews restored-columns",
+    "Missing euro GLB retains illustrated B01 and Next reaches B02"
+  ],
+  "errors": []
+}

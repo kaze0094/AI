@@ -1,0 +1,13 @@
+{
+  "base": "http://127.0.0.1:4187",
+  "browser": "154.0.8037.57",
+  "checks": [
+    "Fullscreen enter and exit, video fallback then briefing, accept, activation and Mission Control",
+    "Mission A entrance, GSAP curtain, animated 3D and stable reduced-motion frame",
+    "Mission B entrance, GSAP curtain, animated 3D and stable reduced-motion frame",
+    "Mission C entrance, GSAP curtain, animated 3D and stable reduced-motion frame",
+    "Mission D entrance, GSAP curtain, animated 3D and stable reduced-motion frame"
+  ],
+  "errors": [],
+  "unexpectedHttp": []
+}

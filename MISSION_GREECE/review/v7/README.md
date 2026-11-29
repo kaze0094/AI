@@ -1,4 +1,8 @@
-# MISSION GREECE V7 — Kiểm thử bản phát hành
+# MISSION GREECE — kiểm thử V7
+
+[Báo cáo bản Preview hiện tại](release/README.md) · [Nghiên cứu hai video theo mốc thời gian](REFERENCE_STUDY.md)
+
+## Lần kiểm thử baseline trước nâng cấp
 
 Mã ứng dụng được kiểm thử tại commit `d669338c69f2ad4d79280ccaa2d782bf6d1ba7ca` trên nhánh `mission-greece-final`.
 
