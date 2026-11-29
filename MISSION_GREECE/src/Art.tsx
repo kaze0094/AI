@@ -1,4 +1,11 @@
 import './art.css';
+import React,{useEffect,useRef} from 'react';
+function SpatialField({globe=false}:{globe?:boolean}){
+ const ref=useRef<HTMLCanvasElement>(null);
+ useEffect(()=>{const canvas=ref.current;if(!canvas)return;const ctx=canvas.getContext('2d');if(!ctx)return;let frame=0,active=true;const reduced=matchMedia('(prefers-reduced-motion: reduce)');const points=Array.from({length:180},(_,i)=>{const y=1-2*(i+.5)/180,r=Math.sqrt(1-y*y),a=i*2.399963;return [r*Math.cos(a),y,r*Math.sin(a)]});const draw=(time:number)=>{if(!active)return;const w=canvas.width,h=canvas.height;ctx.clearRect(0,0,w,h);const t=reduced.matches?0:time*.00015;const radius=Math.min(w,h)*.32;const projected=points.map(([x,y,z])=>{const a=x*Math.cos(t)+z*Math.sin(t),b=z*Math.cos(t)-x*Math.sin(t),p=3/(3-b);return [w*.5+a*radius*p,h*.5+y*radius*p,b,p]});ctx.strokeStyle='rgba(211,185,132,.15)';ctx.lineWidth=1;for(let i=0;i<projected.length;i++){const [x,y,z,p]=projected[i];if(globe&&i%9===0){const q=projected[(i+21)%projected.length];ctx.beginPath();ctx.moveTo(x,y);ctx.quadraticCurveTo(w*.5,h*.1,q[0],q[1]);ctx.stroke()}ctx.fillStyle='rgba(225,202,154,'+(.15+(z+1)*.27)+')';ctx.beginPath();ctx.arc(x,y,Math.max(.6,p*1.5),0,Math.PI*2);ctx.fill()}if(!reduced.matches)frame=requestAnimationFrame(draw)};const resize=()=>{canvas.width=Math.max(1,Math.min(1000,canvas.clientWidth*1.5));canvas.height=Math.max(1,Math.min(800,canvas.clientHeight*1.5));if(reduced.matches)draw(0)};const observer=new ResizeObserver(resize);observer.observe(canvas);resize();if(!reduced.matches)frame=requestAnimationFrame(draw);return()=>{active=false;cancelAnimationFrame(frame);observer.disconnect()}},[globe]);
+ return <canvas ref={ref} aria-hidden="true" style={{position:'absolute',right:'0',top:'5%',width:'48%',height:'90%',opacity:globe?.65:.35,pointerEvents:'none'}}/>;
+}
+
 type Subject='marble'|'euro'|'fracture'|'coast'|'civic'|'document'|'temple';
 type ArtScene={subject:Subject;secondary?:Subject;composition:string;word:string;quiet?:boolean};
 /** Scene-specific original layered 2D editorial art; never documentary photography. */
@@ -49,10 +56,11 @@ export function Art({mission='',id='H01'}:{mission?:string;id?:string}){
   <div className="art-element art-display-type" data-depth="0.25" data-art-role="type">{config.word}</div>
   {config.secondary&&<ObjectLayer subject={config.secondary} role="secondary" depth="0.38"/>}
   <ObjectLayer subject={config.subject} role="primary" depth="0.7"/>
-  {['A01','A02','B02','C04','C05'].includes(id)&&<div className="art-element art-file-strip" data-depth="0.85" data-art-role="fragment"><span>GREECE / 2009—2018</span><b>INVESTIGATE.<br/>DECIDE.<br/>EXPLAIN.</b><small>ORIGINAL EDITORIAL ART</small></div>}
+  {['A01','A02','B02','C04','C05'].includes(id)&&<div className="art-element art-file-strip" data-depth="0.85" data-art-role="fragment"><span>GREECE / 2009—2018</span><b>INVESTIGATE.<br/>DECIDE.<br/>EXPLAIN.</b></div>}
   {mission==='C'&&<svg className="art-element art-pressure-path" data-depth="0.5" data-art-role="fracture" viewBox="0 0 1000 1000" preserveAspectRatio="none"><path d="M850 0L710 260 772 298 610 540 674 577 470 1000" fill="none" stroke="currentColor" strokeWidth="1"/><path d="M710 260L590 230M610 540L500 510" fill="none" stroke="currentColor"/></svg>}
+  {["H02","H03","A05","B01","D01"].includes(id)&&<SpatialField globe={id==="A05"}/>}
   <div className="art-legibility-veil"/>
-  <span className="art-caption">ORIGINAL ARTWORK · LAYERED 2D COMPOSITION</span>
+  
  </div>;
 }
 export default Art;
