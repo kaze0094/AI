@@ -25,9 +25,6 @@ const settled = () => curtain.waitFor({ state: 'hidden' });
 
 try {
   await page.goto(base);
-  await button('Skip intro').click();
-  await button('Skip typing').click();
-  await button('Accept Mission').click();
   await page.locator('.video-placeholder').waitFor();
   await button('Fullscreen').click();
   await button('Exit fullscreen').waitFor();
@@ -36,11 +33,12 @@ try {
   await button('Fullscreen').waitFor();
   assert.equal(await page.evaluate(() => document.fullscreenElement), null);
   await button('Skip video').click();
-  await scene('H02').waitFor();
-  checks.push('Fullscreen enter and exit, then video fallback continues to H02');
-
-  await button('Next').click();
+  await button('Skip typing').click();
+  await button('Accept Mission').click();
+  await page.locator('.opening-uplink').waitFor();
+  await button('Skip activation').click();
   await scene('H03').waitFor();
+  checks.push('Fullscreen enter and exit, video fallback then briefing, accept, activation and Mission Control');
   await settled();
   for (const [mission, first] of [['A', 'A01'], ['B', 'B01'], ['C', 'C01'], ['D', 'D01']]) {
     await page.locator('.region-' + mission).click();

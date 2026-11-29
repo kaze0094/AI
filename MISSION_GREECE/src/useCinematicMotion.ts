@@ -20,14 +20,35 @@ export function useCinematicMotion(rootRef:RefObject<HTMLDivElement|null>,option
  const reduced=()=>typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
  const settleCurtain=()=>{if(curtain.current)gsap.set(curtain.current,{clearProps:'all'});curtain.current?.classList.remove('is-moving')};
  const finishMotion=useCallback(()=>{entry.current?.progress(1);entry.current?.pause();const commit=pending.current;pending.current=null;exit.current?.kill();exit.current=null;settleCurtain();if(commit){skipEntry.current=true;commit()}},[]);
- const transitionTo=useCallback((callback:()=>void)=>{
+ const transitionTo=useCallback((callback:()=>void,destination?:{id:string;mission:string;title:string})=>{
   if(disposed.current)return;
   if(latest.current.mode==='explore'||reduced()||!curtain.current){finishMotion();callback();return}
   // While the curtain is entering, retain only the latest request. Its callback runs once at the masked midpoint.
   if(pending.current&&exit.current?.isActive()){pending.current=callback;return}
   entry.current?.progress(1).pause();exit.current?.kill();pending.current=callback;
   const el=curtain.current,f=family(latest.current.sceneId);el.className=`transition-curtain transition-${f} is-moving`;el.dataset.mission=latest.current.mission;
+  const chapter = destination && destination.mission !== latest.current.mission;
+  el.toggleAttribute('data-chapter', Boolean(chapter));
+  el.dataset.destination = destination?.mission || '';
+  const card = el.querySelector<HTMLElement>('.chapter-intertitle');
+  if (card && destination) {
+   card.replaceChildren();
+   const label = document.createElement('small');
+   label.textContent = /^[A-D]$/.test(destination.mission) ? 'Mission ' + destination.mission : '';
+   const title = document.createElement('strong');
+   title.textContent = destination.title;
+   card.append(label, title);
+  }
   const vertical=f==='editorial'||f==='horizon';
+  if (chapter) {
+   gsap.set(el,{opacity:0,visibility:'visible',scale:1});
+   const tl = gsap.timeline({onComplete:()=>{exit.current=null;settleCurtain()}});
+   exit.current = tl;
+   tl.to(el,{opacity:1,duration:.17})
+     .call(()=>{const action=pending.current;pending.current=null;if(action&&!disposed.current)action()})
+     .to(el,{opacity:0,duration:.23},'+=.36');
+   return;
+  }
   gsap.set(el,{opacity:1,visibility:'visible',scaleX:vertical?1:0,scaleY:vertical?0:1,transformOrigin:vertical?'50% 100%':'0% 50%'});
   const tl=gsap.timeline({onComplete:()=>{exit.current=null;settleCurtain()}});exit.current=tl;
   tl.to(el,{scaleX:1,scaleY:1,duration:.3,ease:'power3.inOut'})
@@ -36,7 +57,7 @@ export function useCinematicMotion(rootRef:RefObject<HTMLDivElement|null>,option
    .to(el,{scaleX:vertical?1:0,scaleY:vertical?0:1,duration:.38,ease:'power3.inOut'},'+=.025');
  },[finishMotion]);
  useLayoutEffect(()=>{
-  disposed.current=false;const el=document.createElement('div');el.className='transition-curtain';el.setAttribute('aria-hidden','true');document.body.appendChild(el);curtain.current=el;
+  disposed.current=false;const el=document.createElement('div');el.className='transition-curtain';el.setAttribute('aria-hidden','true');const card=document.createElement('div');card.className='chapter-intertitle';el.append(card);document.body.appendChild(el);curtain.current=el;
   return()=>{disposed.current=true;pending.current=null;exit.current?.kill();entry.current?.kill();el.remove();curtain.current=null};
  },[]);
  useLayoutEffect(()=>{

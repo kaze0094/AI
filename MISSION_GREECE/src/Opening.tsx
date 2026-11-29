@@ -8,7 +8,7 @@ const instructions = 'Investigate the Greek debt crisis from 2009 to 2018.\n\nPr
 const message = `${greeting}\n\n${instructions}`;
 
 export function Opening({ onStart }: { onStart: () => void }) {
-  const [stage, setStage] = useState<'uplink' | 'briefing' | 'video'>('uplink');
+  const [stage, setStage] = useState<'uplink' | 'briefing' | 'video'>('video');
   const [source, setSource] = useState(`${import.meta.env.BASE_URL}media/opening.mp4`);
   const [missing, setMissing] = useState(false);
   const [typed, setTyped] = useState(0);
@@ -22,9 +22,10 @@ export function Opening({ onStart }: { onStart: () => void }) {
 
   useEffect(() => {
     if (stage !== 'uplink') return;
-    const timer = window.setTimeout(() => setStage('briefing'), 9250);
+    // Canonical Uplink source RUN=8600ms; leave its 100% hold visible before departure.
+    const timer = window.setTimeout(onStart, 9250);
     return () => window.clearTimeout(timer);
-  }, [stage]);
+  }, [stage, onStart]);
 
   useEffect(() => {
     if (stage !== 'briefing' || typed >= message.length) return;
@@ -85,7 +86,7 @@ export function Opening({ onStart }: { onStart: () => void }) {
   return <main className={`opening opening-${stage} v7-opening`}>
     {stage === 'uplink' ? <>
       <div className="shader-frame"><UplinkLoader /></div>
-      <div className="opening-controls"><button onClick={() => setStage('briefing')}>Skip intro</button></div>
+      <div className="opening-controls"><button onClick={onStart}>Skip activation</button></div>
     </> : stage === 'briefing' ? <div className="opening-panel" ref={panel} tabIndex={-1}>
       <p className="opening-eyebrow">MISSION GREECE / 2009–2018</p>
       <h1 aria-label={greeting}><span aria-hidden="true">{greeting.slice(0, typed)}{typed <= greeting.length && cursor}</span></h1>
@@ -96,16 +97,16 @@ export function Opening({ onStart }: { onStart: () => void }) {
       <div className="opening-controls">
         <button onClick={skipTyping} disabled={typed >= message.length}>Skip typing</button>
         <button onClick={() => setTyped(0)}>Replay text</button>
-        <button className="opening-primary" onClick={() => setStage('video')} disabled={typed < message.length}>Accept Mission</button>
+        <button className="opening-primary" onClick={() => setStage('uplink')} disabled={typed < message.length}>Accept Mission</button>
       </div>
     </div> : <div className="opening-panel" ref={panel} tabIndex={-1}>
       <h1>The Press Scramble</h1>
       <div className="opening-video-frame">
         <video key={source} ref={video} src={source} playsInline autoPlay muted={muted}
-          onError={() => setMissing(true)} onEnded={onStart} aria-label="Opening video: The Press Scramble" hidden={missing}/>
+          onError={() => setMissing(true)} onEnded={() => setStage('briefing')} aria-label="Opening video: The Press Scramble" hidden={missing}/>
         {missing && <div className="video-placeholder" role="status">
-          <strong>{source.startsWith('blob:') ? 'This MP4 could not be played' : 'Opening MP4 unavailable'}</strong>
-          <p>Choose a local MP4 or continue to the investigation.</p>
+          <strong>{source.startsWith('blob:') ? 'This MP4 could not be played' : 'The Press Scramble — video coming soon'}</strong>
+          <p>The original film is being edited. Insert your local MP4 or skip to the briefing.</p>
         </div>}
       </div>
       <div className="opening-controls">
@@ -116,7 +117,7 @@ export function Opening({ onStart }: { onStart: () => void }) {
         <button onClick={() => void fullscreen()}>{full ? 'Exit fullscreen' : 'Fullscreen'}</button>
         <label className="video-file">Insert / replace MP4<input aria-label="Insert or replace MP4" type="file" accept="video/mp4,.mp4"
           onChange={event => choose(event.target.files?.[0])}/></label>
-        <button className="opening-primary" onClick={onStart}>Skip video</button>
+        <button className="opening-primary" onClick={() => setStage('briefing')}>Skip video</button>
       </div>
       {error && <p className="opening-error" role="status">{error}</p>}
     </div>}

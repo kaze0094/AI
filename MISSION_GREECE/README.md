@@ -2,7 +2,7 @@
 
 React presentation on the Greek debt crisis with 28 scenes, four missions, seven economic games and English–Vietnamese presenter scripts. Use live presentation or cinematic exploration with shared progress.
 
-Start with Uplink → Welcome Agent → Accept Mission → The Press Scramble → academic scenes and Mission Control. The original green Uplink is bundled locally. Four Three.js worlds use GSAP motion and retain their illustrated backdrops when WebGL2 is unavailable.
+The opening runs The Press Scramble → Welcome Agent → Accept Mission → ThreeUI Uplink → Mission Control. H02 remains accessible in the index. The six original procedural GLB exhibits load locally as needed and fall back to the illustrated scene. See [model provenance](public/assets/models/manifest.json), [reference study](review/v7/REFERENCE_STUDY.md) and [Vietnamese presentation guide](HUONG_DAN_TIENG_VI.md).
 
 The official MP4 is unavailable. Choose a local file at the video screen or select **Skip video** to continue. See [media instructions](public/media/README.txt) for the permanent file location.
 

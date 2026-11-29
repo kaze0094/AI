@@ -1,121 +1,127 @@
 import { useEffect, useRef } from 'react';
-import { gsap } from 'gsap';
 import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
-const colors = { A: 0xf9c581, B: 0x72cbff, C: 0xfd927f, D: 0x88edca };
-export type SpatialMission = keyof typeof colors;
+const exhibits = {
+  A: 'philosopher-bust', B: 'euro-coin', C: 'fractured-column',
+  D: 'restored-columns', H: 'parthenon', ARCHIVE: 'archive-folio',
+} as const;
+export type SpatialMission = keyof typeof exhibits;
 
-function buildWorld(mission: SpatialMission, material: THREE.LineBasicMaterial) {
-  const world = new THREE.Group();
-  const add = (geometry: THREE.BufferGeometry, x: number, y: number, z: number) => {
-    const edges = new THREE.EdgesGeometry(geometry, 18);
-    geometry.dispose();
-    const object = new THREE.LineSegments(edges, material);
-    object.position.set(x, y, z);
-    world.add(object);
-    return object;
-  };
-  if (mission === 'A') {
-    for (let i = 0; i < 6; i++) {
-      const slab = add(new THREE.BoxGeometry(2.65, 1.55, 0.06), 0, -i * 0.13, i * 0.29);
-      slab.rotation.set(-0.35, 0.22, i * 0.045);
-    }
-  } else if (mission === 'B') {
-    for (let i = 0; i < 5; i++) {
-      const ring = add(new THREE.TorusGeometry(1.28 - i * 0.16, 0.025, 6, 52), 0, 0, 0);
-      ring.rotation.set(0.32 + i * 0.52, i * 0.34, 0);
-    }
-  } else if (mission === 'C') {
-    for (let i = 0; i < 11; i++) {
-      const shard = add(new THREE.TetrahedronGeometry(0.4 + (i % 4) * 0.15),
-        (i % 4 - 1.5) * 0.72, Math.sin(i * 1.75) * 0.74, Math.cos(i * 2) * 0.65);
-      shard.rotation.set(i * 0.7, i * 0.4, i * 0.32);
-    }
-  } else {
-    for (let row = 0; row < 5; row++) {
-      for (let column = 0; column < 6; column++) {
-        const height = 0.14 + column * 0.19 + Math.sin(row + column) * 0.12;
-        add(new THREE.BoxGeometry(0.31, height, 0.29),
-          (column - 2.5) * 0.4, height / 2 - 0.55, (row - 2) * 0.38);
-      }
-    }
-  }
-  return world;
+function release(model: THREE.Object3D) {
+  const materials = new Set<THREE.Material>();
+  model.traverse(child => {
+    if (!(child instanceof THREE.Mesh)) return;
+    child.geometry.dispose();
+    for (const m of [child.material].flat()) materials.add(m);
+  });
+  materials.forEach(material => material.dispose());
 }
 
-export default function SpatialField({ mission }: { mission: SpatialMission }) {
+export default function SpatialField({mission}: {mission: SpatialMission}) {
   const container = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const host = container.current;
     if (!host) return;
     const canvas = document.createElement('canvas');
-    const context = canvas.getContext('webgl2', { alpha: true, antialias: true });
-    if (!context) return;
-    const renderer = new THREE.WebGLRenderer({ canvas, context, alpha: true });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
-    const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 30);
-    camera.position.set(0, 0.25, 5.9);
-    camera.lookAt(0, 0, 0);
-    const scene = new THREE.Scene();
-    const material = new THREE.LineBasicMaterial({ color: colors[mission], transparent: true, opacity: 0.55 });
-    const world = buildWorld(mission, material);
-    scene.add(world);
-    host.append(canvas);
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    let visible = false;
-    const pointer = { x: 0, y: 0 };
-    const moveX = gsap.quickTo(pointer, 'x', { duration: 0.8, ease: 'power3.out' });
-    const moveY = gsap.quickTo(pointer, 'y', { duration: 0.8, ease: 'power3.out' });
-    const move = (event: PointerEvent) => {
-      if (!visible || reduced.matches) return;
-      moveX(event.clientX / innerWidth - 0.5);
-      moveY(event.clientY / innerHeight - 0.5);
-    };
-    function draw(time = 0) {
-      const t = reduced.matches ? 0 : time;
-      world.rotation.set(-0.19 + pointer.y * 0.2, 0.42 + Math.sin(t * 0.38) * 0.33 + pointer.x * 0.55, -0.08);
-      renderer.render(scene, camera);
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(34, 1, .1, 25);
+    const pivot = new THREE.Group();
+    scene.add(pivot, new THREE.HemisphereLight(0xfff8de,0x586073,2.0));
+    const key = new THREE.DirectionalLight(0xffe5bd,3.2);
+    key.position.set(-3,4,5);
+    const rim = new THREE.DirectionalLight(0xb7deff,2.4);
+    rim.position.set(3,1,-2);
+    scene.add(key,rim);
+    let renderer: THREE.WebGLRenderer | undefined;
+    let model: THREE.Group | undefined;
+    let visible = false, disposed = false, started = false, frame = 0;
+    let target = 0, yaw = 0, last = 0, elapsed = 0;
+
+    function draw(time: number) {
+      frame = 0;
+      if (!renderer || !model || !visible || document.hidden) return;
+      const dt = last ? Math.min((time-last)/1000,.05) : 0;
+      last = time;
+      elapsed += dt;
+      yaw += (target-yaw) * (1-Math.exp(-5*dt));
+      const still = reduced.matches || mission==='ARCHIVE';
+      pivot.rotation.set(.07, (mission==='B'?-.25:.26) + (still?0:yaw*.34 + Math.sin(elapsed*.4)*.08), 0);
+      renderer.render(scene,camera);
+      host!.dataset.ready = 'true';
+      if (!still) frame = requestAnimationFrame(draw);
     }
-    const resize = new ResizeObserver(() => {
-      camera.aspect = Math.max(1, host.clientWidth) / Math.max(1, host.clientHeight);
+    function sync() {
+      cancelAnimationFrame(frame);
+      last = 0;
+      if (visible && !document.hidden) draw(performance.now());
+    }
+    function fit() {
+      if (!host || !renderer) return;
+      const w=Math.max(1,host.clientWidth),h=Math.max(1,host.clientHeight);
+      renderer.setSize(w,h,false);
+      camera.aspect=w/h;
+      camera.position.set(0,.2,4.3/Math.min(1,camera.aspect));
+      camera.lookAt(0,0,0);
       camera.updateProjectionMatrix();
-      renderer.setSize(host.clientWidth, host.clientHeight, false);
-      draw();
-    });
-    const sync = () => {
-      gsap.ticker.remove(draw);
-      if (visible && !reduced.matches && !document.hidden) gsap.ticker.add(draw);
-      else if (visible) {
-        moveX.tween.pause();
-        moveY.tween.pause();
-        pointer.x = pointer.y = 0;
-        draw();
-      }
+      sync();
+    }
+    function start() {
+      started = true;
+      try {
+        const context = canvas.getContext('webgl2',{alpha:true,antialias:true});
+        if (!context) return;
+        renderer = new THREE.WebGLRenderer({canvas,context,alpha:true,antialias:true});
+        renderer.setPixelRatio(Math.min(devicePixelRatio,innerWidth<850?1:1.4));
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        host!.append(canvas);
+        fit();
+        new GLTFLoader().load(import.meta.env.BASE_URL+'assets/models/'+exhibits[mission]+'.glb', gltf=>{
+          if (disposed) {release(gltf.scene);return}
+          model = gltf.scene;
+          const bounds = new THREE.Box3().setFromObject(model);
+          const center = bounds.getCenter(new THREE.Vector3());
+          const size = bounds.getSize(new THREE.Vector3());
+          const scale = 2.35/Math.max(size.x,size.y,size.z);
+          model.scale.multiplyScalar(scale);
+          model.position.copy(center).multiplyScalar(-scale);
+          pivot.add(model);
+          sync();
+        },undefined,()=>canvas.remove());
+      } catch {canvas.remove()}
+    }
+    const pointer = (event:PointerEvent)=>{target = event.clientX/innerWidth*2-1};
+    const focus = (event:FocusEvent)=>{
+      const route=(event.target as HTMLElement).closest('.atlas-region');
+      if (route) target = route.matches('.region-A,.region-C') ? -1 : 1;
     };
-    const intersection = new IntersectionObserver(([entry]) => {
+    const lost = ()=>{delete host.dataset.ready; cancelAnimationFrame(frame);};
+    const observer = new IntersectionObserver(([entry])=>{
       visible = entry.isIntersecting;
+      if (visible && !started) start();
       sync();
     });
-    resize.observe(host);
-    intersection.observe(host);
-    reduced.addEventListener('change', sync);
-    document.addEventListener('visibilitychange', sync);
-    window.addEventListener('pointermove', move, { passive: true });
-    return () => {
-      window.removeEventListener('pointermove', move);
-      document.removeEventListener('visibilitychange', sync);
-      reduced.removeEventListener('change', sync);
-      intersection.disconnect();
-      resize.disconnect();
-      gsap.ticker.remove(draw);
-      moveX.tween.kill();
-      moveY.tween.kill();
-      world.children.forEach(object => (object as THREE.LineSegments).geometry.dispose());
-      material.dispose();
-      renderer.dispose();
-      renderer.forceContextLoss();
-      canvas.remove();
+    const resize = new ResizeObserver(fit);
+    observer.observe(host); resize.observe(host);
+    canvas.addEventListener('webglcontextlost',lost);
+    reduced.addEventListener('change',sync);
+    document.addEventListener('visibilitychange',sync);
+    window.addEventListener('pointermove',pointer,{passive:true});
+    window.addEventListener('focusin',focus);
+    return ()=>{
+      disposed=true;
+      cancelAnimationFrame(frame);
+      observer.disconnect();resize.disconnect();
+      reduced.removeEventListener('change',sync);
+      document.removeEventListener('visibilitychange',sync);
+      window.removeEventListener('pointermove',pointer);
+      window.removeEventListener('focusin',focus);
+      canvas.removeEventListener('webglcontextlost',lost);
+      if (model) release(model);
+      renderer?.dispose();renderer?.forceContextLoss();
+      canvas.remove(); delete host.dataset.ready;
     };
-  }, [mission]);
-  return <div className="spatial-field" ref={container} data-spatial-mission={mission} aria-hidden="true"/>;
+  },[mission]);
+  return <div className="spatial-field" ref={container} data-spatial-mission={mission} data-exhibit={exhibits[mission]} aria-hidden="true"/>;
 }

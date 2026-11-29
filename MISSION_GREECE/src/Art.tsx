@@ -1,9 +1,9 @@
 import './art.css';
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useRef, useState, useEffect } from 'react';
 import type { SpatialMission } from './SpatialField';
 
 const SpatialField = lazy(() => import('./SpatialField'));
-const spatialScenes: Record<string, SpatialMission> = { A01: 'A', B01: 'B', C03: 'C', D01: 'D' };
+const spatialScenes: Record<string, SpatialMission> = { H03:'H', H02:'A', A02:'ARCHIVE', A01: 'A', B01: 'B', C03: 'C', D01: 'D' };
 
 type Subject='marble'|'euro'|'fracture'|'coast'|'civic'|'document'|'temple';
 type ArtScene={subject:Subject;secondary?:Subject;composition:string;quiet?:boolean};
@@ -47,15 +47,36 @@ function ObjectLayer({subject,role,depth}:{subject:Subject;role:'primary'|'secon
  return <div className={`art-element art-object art-${role} art-subject-${subject}`} data-depth={depth} data-art-role={role}><img src={`${import.meta.env.BASE_URL}art/${paths[subject]}`} alt="" decoding="async" draggable={false}/></div>;
 }
 export function Art({mission='',id='H01'}:{mission?:string;id?:string}){
+ const host = useRef<HTMLDivElement>(null);
+ const [selected,setSelected] = useState<SpatialMission>('H');
+ useEffect(()=>{
+  if(id!=='H03') return;
+  const hub=host.current?.closest('.scene');
+  if(!hub) return;
+  let timer:number;
+  const select=(target:EventTarget|null)=>{
+   const region=target instanceof Element ? target.closest<HTMLElement>('[data-mission-route]') : null;
+   const mission=region?.dataset.missionRoute as SpatialMission|undefined;
+   clearTimeout(timer);
+   timer=window.setTimeout(()=>setSelected(mission??'H'),120);
+  };
+  const enter=(event:Event)=>select(event.target);
+  const leave=(event:Event)=>select((event as FocusEvent).relatedTarget);
+  hub.addEventListener('pointerover',enter);
+  hub.addEventListener('pointerout',leave);
+  hub.addEventListener('focusin',enter);
+  hub.addEventListener('focusout',leave);
+  return ()=>{clearTimeout(timer);hub.removeEventListener('pointerover',enter);hub.removeEventListener('pointerout',leave);hub.removeEventListener('focusin',enter);hub.removeEventListener('focusout',leave)};
+ },[id]);
  const config=sceneArt[id]??sceneArt[`WORLD-${mission}`]??sceneArt.H01;
  const world=id.startsWith('WORLD-');
- return <div className={`cinematic-art art-v6 art-mission-${mission||'H'} art-scene-${id} composition-${config.composition} ${config.quiet?'art-quiet':''} ${world?'art-world':''}`} data-composition={config.composition} aria-hidden="true">
+ return <div ref={host} className={`cinematic-art art-v6 art-mission-${mission||'H'} art-scene-${id} composition-${config.composition} ${config.quiet?'art-quiet':''} ${world?'art-world':''}`} data-composition={config.composition} aria-hidden="true">
   <div className="art-element art-environment" data-depth="0.08" data-art-role="environment"/>
   <div className="art-element art-orbit" data-depth="0.14" data-art-role="geometry"><span/><i/></div>
   {config.secondary&&<ObjectLayer subject={config.secondary} role="secondary" depth="0.38"/>}
   <ObjectLayer subject={config.subject} role="primary" depth="0.7"/>
   {mission==='C'&&<svg className="art-element art-pressure-path" data-depth="0.5" data-art-role="fracture" viewBox="0 0 1000 1000" preserveAspectRatio="none"><path d="M850 0L710 260 772 298 610 540 674 577 470 1000" fill="none" stroke="currentColor" strokeWidth="1"/><path d="M710 260L590 230M610 540L500 510" fill="none" stroke="currentColor"/></svg>}
-  {spatialScenes[id] && <Suspense fallback={null}><SpatialField mission={spatialScenes[id]}/></Suspense>}
+  {spatialScenes[id] && <Suspense fallback={null}><SpatialField mission={id==='H03'?selected:spatialScenes[id]}/></Suspense>}
   <div className="art-legibility-veil"/>
   
  </div>;

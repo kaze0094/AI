@@ -9,3 +9,22 @@
 /* GSAP may emit inline translate:none while normalizing transforms. Keep depth
    translation on its separate CSS channel, with explicit quiet/reduced rules. */
 .art-element[data-depth]{translate:var(--motion-depth-x,0px) var(--motion-depth-y,0px)!important}.analytical .art-element[data-depth]{translate:0 0!important}@media(prefers-reduced-motion:reduce){.art-element[data-depth]{translate:0 0!important}}
+
+/* A chapter boundary briefly holds the destination in negative space. */
+.chapter-intertitle { display:none }
+.transition-curtain[data-chapter] {
+  --chapter-ink:#d9bd87;
+  background:radial-gradient(ellipse at 50% 120%,#292820,transparent 64%),#080d13;
+}
+.transition-curtain[data-chapter][data-destination=B] { --chapter-ink:#a3d6e4 }
+.transition-curtain[data-chapter][data-destination=C] { --chapter-ink:#deb4a8 }
+.transition-curtain[data-chapter][data-destination=D] { --chapter-ink:#b4dbbd }
+.transition-curtain[data-chapter]::after { content:none }
+.transition-curtain[data-chapter] .chapter-intertitle {
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:.8rem;text-align:center;color:var(--chapter-ink);padding:5vw;
+}
+.chapter-intertitle small {font:600 clamp(12px,1.1vw,18px) monospace;letter-spacing:.26em;text-transform:uppercase}
+.chapter-intertitle strong {font:italic 400 clamp(29px,4.6vw,90px)/1 Georgia,serif;color:#f4f0e7}
+.chapter-intertitle::after {content:'';width:5.5rem;height:1px;background:var(--chapter-ink);margin-top:.85rem}
+.transition-curtain:not([data-chapter])::after {content:none}

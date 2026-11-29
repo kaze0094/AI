@@ -51,12 +51,12 @@
 .opening-error { color: #f9ada7; }
 .v7-opening.opening-uplink { position: relative; padding: 0; background: #020906; overflow: hidden; }
 .opening-uplink .shader-frame { position: absolute; inset: 0; width: 100%; height: 100%; }
-.opening-uplink .shader-frame > * { transform: scale(1.32); transform-origin: center; }
+.opening-uplink .shader-frame > * { transform: none; }
 .opening-uplink .opening-controls { position: absolute; bottom: 24px; right: 24px; }
 .v7-cursor { color: #62e48b; animation: v7blink .85s steps(1, end) infinite; }
 @keyframes v7blink { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .v7-cursor { animation: none; } }
 @media (max-width: 600px) {
   .system-briefing { min-height: 11em; }
-  .opening-uplink .shader-frame > * { transform: scale(1.04); }
+  .opening-uplink .shader-frame > * { transform: none; }
 }

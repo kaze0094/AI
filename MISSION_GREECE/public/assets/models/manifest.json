@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "generator": "scripts/generate-original-meshes.mjs",
+  "authorship": "Original locally authored procedural meshes, not Tripo-generated and not historical documentary evidence.",
+  "license": "CC0-1.0",
+  "cost": "No external services or credits used.",
+  "runtime": "glTF2.0 binary; physically based metallic-roughness materials; local assets only.",
+  "assets": [
+    {
+      "id": "philosopher-bust",
+      "mission": "A",
+      "path": "assets/models/philosopher-bust.glb",
+      "bytes": 848652,
+      "sha256": "207244aad7cfac7d9e7824d80eb669797c7f64dbb7448269a5d93872ffca1ef7",
+      "meshes": 51,
+      "triangles": 31404,
+      "bounds": {
+        "min": [
+          -1,
+          -1.4075,
+          -0.78
+        ],
+        "max": [
+          1,
+          1.0813217691785812,
+          0.78
+        ]
+      },
+      "materials": "MeshStandardMaterial PBR, no external textures",
+      "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
+    },
+    {
+      "id": "euro-coin",
+      "mission": "B",
+      "path": "assets/models/euro-coin.glb",
+      "bytes": 159400,
+      "sha256": "2c6d2d4a167a011794e8420ed612ca9a4a94612870e2d2115aad61d31fcdd8eb",
+      "meshes": 58,
+      "triangles": 2648,
+      "bounds": {
+        "min": [
+          -1.15,
+          -1.15,
+          -0.065
+        ],
+        "max": [
+          1.15,
+          1.15,
+          0.1850000023841858
+        ]
+      },
+      "materials": "MeshStandardMaterial PBR, no external textures",
+      "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
+    },
+    {
+      "id": "fractured-column",
+      "mission": "C",
+      "path": "assets/models/fractured-column.glb",
+      "bytes": 324444,
+      "sha256": "2fb76e6eae53c27ae706379f2a03fce9950e6af07fff2b1aa7dd9cc9ac59aec8",
+      "meshes": 47,
+      "triangles": 5048,
+      "bounds": {
+        "min": [
+          -0.89,
+          -1.4049999999999998,
+          -0.6
+        ],
+        "max": [
+          0.8956702299037318,
+          1.4125737910537892,
+          0.6156787040915088
+        ]
+      },
+      "materials": "MeshStandardMaterial PBR, no external textures",
+      "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
+    },
+    {
+      "id": "restored-columns",
+      "mission": "D",
+      "path": "assets/models/restored-columns.glb",
+      "bytes": 324888,
+      "sha256": "90673b5593137cd31fa358ca0b0935bd03e0e3a2e8379c137ee619e78aa779ab",
+      "meshes": 47,
+      "triangles": 5088,
+      "bounds": {
+        "min": [
+          -1.2,
+          -1.29,
+          -0.5
+        ],
+        "max": [
+          1.2,
+          1.1400000000000001,
+          0.5
+        ]
+      },
+      "materials": "MeshStandardMaterial PBR, no external textures",
+      "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
+    },
+    {
+      "id": "parthenon",
+      "mission": "H",
+      "path": "assets/models/parthenon.glb",
+      "bytes": 219152,
+      "sha256": "c8055a84a6102b86b43556cecd096de3ccd8e7c0d20bdb1f828ac1c532b3400c",
+      "meshes": 40,
+      "triangles": 3260,
+      "bounds": {
+        "min": [
+          -1.35,
+          -1.025,
+          -0.825
+        ],
+        "max": [
+          1.35,
+          0.9899999976158143,
+          0.825
+        ]
+      },
+      "materials": "MeshStandardMaterial PBR, no external textures",
+      "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
+    },
+    {
+      "id": "archive-folio",
+      "mission": "ARCHIVE",
+      "path": "assets/models/archive-folio.glb",
+      "bytes": 35520,
+      "sha256": "131096c424c593edb2fd1b41ef397a4c6d2d498c3ac9cc30bf347ed70b505389",
+      "meshes": 16,
+      "triangles": 308,
+      "bounds": {
+        "min": [
+          -0.9210292823306774,
+          -1.1976569996468818,
+          -0.3788494154874188
+        ],
+        "max": [
+          0.8972041577321889,
+          1.0968772292162514,
+          0.42584694293591524
+        ]
+      },
+      "materials": "MeshStandardMaterial PBR, no external textures",
+      "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
+    }
+  ]
+}
