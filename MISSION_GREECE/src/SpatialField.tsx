@@ -38,19 +38,32 @@ export default function SpatialField({mission}: {mission: SpatialMission}) {
     let model: THREE.Group | undefined;
     let visible = false, disposed = false, started = false, frame = 0;
     let target = 0, yaw = 0, last = 0, elapsed = 0;
+    let slowFrames = 0, lowResolution = false, onDemand = false;
 
     function draw(time: number) {
       frame = 0;
       if (!renderer || !model || !visible || document.hidden) return;
-      const dt = last ? Math.min((time-last)/1000,.05) : 0;
+      const interval = last ? time-last : 0;
+      const dt = Math.min(interval / 1000, .05);
+      if (!reduced.matches && !onDemand && interval > 0) {
+        slowFrames = interval > 70 ? slowFrames + 1 : 0;
+        if (slowFrames >= 8) {
+          slowFrames = 0;
+          if (lowResolution) onDemand = true;
+          else {
+            lowResolution = true;
+            renderer.setPixelRatio(Math.min(.8,renderer.getPixelRatio()));
+          }
+        }
+      }
       last = time;
       elapsed += dt;
-      yaw += (target-yaw) * (1-Math.exp(-5*dt));
+      yaw = onDemand ? target : yaw + (target-yaw) * (1-Math.exp(-5*dt));
       const still = reduced.matches || mission==='ARCHIVE';
       pivot.rotation.set(.07, (mission==='B'?-.25:.26) + (still?0:yaw*.34 + Math.sin(elapsed*.4)*.08), 0);
       renderer.render(scene,camera);
       host!.dataset.ready = 'true';
-      if (!still) frame = requestAnimationFrame(draw);
+      if (!still && !onDemand) frame = requestAnimationFrame(draw);
     }
     function sync() {
       cancelAnimationFrame(frame);
@@ -91,10 +104,14 @@ export default function SpatialField({mission}: {mission: SpatialMission}) {
         },undefined,()=>canvas.remove());
       } catch {canvas.remove()}
     }
-    const pointer = (event:PointerEvent)=>{target = event.clientX/innerWidth*2-1};
+    function redrawOnDemand() {
+      if (onDemand && !frame && visible && !reduced.matches && !document.hidden)
+        frame = requestAnimationFrame(draw);
+    }
+    const pointer = (event:PointerEvent)=>{target = event.clientX/innerWidth*2-1;redrawOnDemand()};
     const focus = (event:FocusEvent)=>{
       const route=(event.target as HTMLElement).closest('.atlas-region');
-      if (route) target = route.matches('.region-A,.region-C') ? -1 : 1;
+      if (route) { target = route.matches('.region-A,.region-C') ? -1 : 1;redrawOnDemand() }
     };
     const lost = ()=>{delete host.dataset.ready; cancelAnimationFrame(frame);};
     const observer = new IntersectionObserver(([entry])=>{

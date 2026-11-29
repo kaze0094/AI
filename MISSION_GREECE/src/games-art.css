@@ -28,3 +28,5 @@
 .model-scrub {display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;font:14px/1.25 system-ui;color:inherit}
 .model-scrub input {min-width:2rem;accent-color:var(--accent)}
 .policy-debrief {margin:.35em 0;padding-left:1.2em;line-height:1.3}
+.live-stage .scene-D04 .strategy-game .feedback p {margin-block:.35em}
+.live-stage .scene-D04 .scene-source {margin-top:8px}
