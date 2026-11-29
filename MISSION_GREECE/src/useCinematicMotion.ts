@@ -2,6 +2,7 @@ import {useCallback,useLayoutEffect,useRef,type RefObject} from 'react';
 import {gsap} from 'gsap';
 import {ScrollTrigger} from 'gsap/ScrollTrigger';
 import './v6-motion.css';
+import {chapterPass} from './chapterMotion';
 gsap.registerPlugin(ScrollTrigger);
 type Options={mode:'explore'|'live';sceneId:string;mission:string;sequenceKey:string};
 type Family='marble'|'editorial'|'flow'|'fracture'|'horizon'|'laboratory';
@@ -19,42 +20,31 @@ export function useCinematicMotion(rootRef:RefObject<HTMLDivElement|null>,option
  const pending=useRef<null|(()=>void)>(null),skipEntry=useRef(false),disposed=useRef(false);
  const reduced=()=>typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
  const settleCurtain=()=>{if(curtain.current)gsap.set(curtain.current,{clearProps:'all'});curtain.current?.classList.remove('is-moving')};
- const finishMotion=useCallback(()=>{entry.current?.progress(1);entry.current?.pause();const commit=pending.current;pending.current=null;exit.current?.kill();exit.current=null;settleCurtain();if(commit){skipEntry.current=true;commit()}},[]);
+ const finishMotion=useCallback(()=>{rootRef.current?.querySelectorAll('.scene').forEach(scene=>scene.dispatchEvent(new Event('mission-motion-finish')));entry.current?.progress(1);entry.current?.pause();const commit=pending.current;pending.current=null;exit.current?.kill();exit.current=null;settleCurtain();if(commit){skipEntry.current=true;commit()}},[rootRef]);
  const transitionTo=useCallback((callback:()=>void,destination?:{id:string;mission:string;title:string})=>{
   if(disposed.current)return;
   if(latest.current.mode==='explore'||reduced()||!curtain.current){finishMotion();callback();return}
-  // While the curtain is entering, retain only the latest request. Its callback runs once at the masked midpoint.
-  if(pending.current&&exit.current?.isActive()){pending.current=callback;return}
-  entry.current?.progress(1).pause();exit.current?.kill();pending.current=callback;
-  const el=curtain.current,f=family(latest.current.sceneId);el.className=`transition-curtain transition-${f} is-moving`;el.dataset.mission=latest.current.mission;
-  const chapter = destination && destination.mission !== latest.current.mission;
-  el.toggleAttribute('data-chapter', Boolean(chapter));
-  el.dataset.destination = destination?.mission || '';
-  const card = el.querySelector<HTMLElement>('.chapter-intertitle');
-  if (card && destination) {
-   card.replaceChildren();
-   const label = document.createElement('small');
-   label.textContent = /^[A-D]$/.test(destination.mission) ? 'Mission ' + destination.mission : '';
-   const title = document.createElement('strong');
-   title.textContent = destination.title;
-   card.append(label, title);
+  entry.current?.progress(1).pause();
+  exit.current?.kill();
+  pending.current=callback;
+  const el=curtain.current;
+  const chapter=destination && (destination.mission!==latest.current.mission || destination.id==='END');
+  gsap.set(el,{clearProps:'all'});
+  el.className='transition-curtain is-moving';
+  el.toggleAttribute('data-chapter',Boolean(chapter));
+  const commit=()=>{const action=pending.current;pending.current=null;if(!disposed.current)action?.()};
+  const end=()=>{exit.current=null;settleCurtain()};
+  if(chapter && destination) {
+    exit.current=chapterPass(el,destination,commit,end);
+    return;
   }
-  const vertical=f==='editorial'||f==='horizon';
-  if (chapter) {
-   gsap.set(el,{opacity:0,visibility:'visible',scale:1});
-   const tl = gsap.timeline({onComplete:()=>{exit.current=null;settleCurtain()}});
-   exit.current = tl;
-   tl.to(el,{opacity:1,duration:.17})
-     .call(()=>{const action=pending.current;pending.current=null;if(action&&!disposed.current)action()})
-     .to(el,{opacity:0,duration:.23},'+=.36');
-   return;
-  }
-  gsap.set(el,{opacity:1,visibility:'visible',scaleX:vertical?1:0,scaleY:vertical?0:1,transformOrigin:vertical?'50% 100%':'0% 50%'});
-  const tl=gsap.timeline({onComplete:()=>{exit.current=null;settleCurtain()}});exit.current=tl;
-  tl.to(el,{scaleX:1,scaleY:1,duration:.3,ease:'power3.inOut'})
-   .call(()=>{const action=pending.current;pending.current=null;if(action&&!disposed.current)action()})
-   .set(el,{transformOrigin:vertical?'50% 0%':'100% 50%'})
-   .to(el,{scaleX:vertical?1:0,scaleY:vertical?0:1,duration:.38,ease:'power3.inOut'},'+=.025');
+  // An internal page cuts under a short exposure dip; the graph and type keep their axes.
+  el.dataset.destination='';
+  gsap.set(el,{scale:1,opacity:0,visibility:'visible',backgroundColor:'#101b21'});
+  exit.current=gsap.timeline({onComplete:end})
+    .to(el,{opacity:1,duration:.14,ease:'sine.in'})
+    .call(commit)
+    .to(el,{opacity:0,duration:.22,ease:'sine.out'});
  },[finishMotion]);
  useLayoutEffect(()=>{
   disposed.current=false;const el=document.createElement('div');el.className='transition-curtain';el.setAttribute('aria-hidden','true');const card=document.createElement('div');card.className='chapter-intertitle';el.append(card);document.body.appendChild(el);curtain.current=el;
@@ -78,20 +68,25 @@ export function useCinematicMotion(rootRef:RefObject<HTMLDivElement|null>,option
     }
     const content=[...scene.querySelectorAll<HTMLElement>('.scene-content,.game,.game-shell,.atlas,.mission-conclusion,.scene-source,.scene-question')].filter((el,_,all)=>!all.some(other=>other!==el&&other.contains(el))); 
     const tl=gsap.timeline({paused:options.mode==='explore',defaults:{ease:'power3.out'}});
-    const duration=major.has(id)?1.15:calm?.55:.86;
-    // Each actual art layer gets a separate transform, direction, mask and timing. No container parallax shortcut.
-    layers.forEach((layer,i)=>{
-     const d=Math.max(.05,Math.abs(depth(layer,i))),foreground=d>=.55;
-     const offset=(i%2?-1:1)*(calm?8:30+42*d);
-     if(f==='fracture')tl.from(layer,{x:offset*1.25,y:foreground?-20*d:9,rotation:(i%2?1:-1)*2*d,autoAlpha:0,duration:duration*.85},Math.min(i,6)*.035);
-     else if(f==='flow')tl.from(layer,{x:-offset*1.3,clipPath:foreground?'inset(0 100% 0 0)':'inset(0 0 0 0)',autoAlpha:0,duration},Math.min(i,6)*.035);
-     else if(f==='horizon')tl.from(layer,{y:24*d,scale:foreground?1.055:1.025,autoAlpha:0,duration},Math.min(i,6)*.04);
-     else if(f==='marble')tl.from(layer,{y:foreground?60*d:-15*d,x:foreground?offset*.3:0,scale:foreground?1.08:1.035,autoAlpha:0,duration},Math.min(i,6)*.04);
-     else tl.from(layer,{x:offset*.6,y:foreground?18:0,clipPath:foreground?'inset(0 0 100% 0)':'inset(0 0 0 0)',autoAlpha:0,duration},Math.min(i,6)*.035);
-    });
-    if(words.length)tl.from(words,{yPercent:f==='fracture'?-105:110,rotation:f==='marble'?3:0,duration:.65,stagger:.045,ease:'power4.out'},calm?.03:.12);
-    else if(h)tl.from(h,{x:f==='flow'?-25:0,y:f==='editorial'?0:12,autoAlpha:0,duration:.5},.08);
-    if(content.length)tl.from(content,{y:calm?7:15,autoAlpha:0,duration:calm?.32:.48,stagger:.035},calm?.08:.25);
+    const hero=major.has(id);
+    const direction=id==='B01'||id==='D01'?-1:1;
+    // A single camera direction ties subject, architecture and type to the same cut.
+    // Analytical scenes settle immediately so the baseline and moving curves remain legible.
+    for(const [i,layer] of layers.entries()){
+     if(calm) continue;
+     const d=Math.max(.08,Math.abs(depth(layer,i)));
+     const distance=hero?48:14;
+     tl.from(layer,{x:direction*distance*d,y:(f==='horizon'?22:7)*d,
+       duration:hero?.92:.46,ease:'power3.out'},0);
+    }
+    if(words.length)tl.from(words,{yPercent:hero?89:38,duration:hero?.68:.37,
+      stagger:hero?.034:.014,ease:'power3.out'},hero?.12:.03);
+    if(content.length)tl.from(content,{y:calm?0:hero?10:4,autoAlpha:0,duration:calm?.15:.37,
+      stagger:calm?0:.024,ease:'sine.out'},hero?.15:.015);
+    const details= id==='END'?scene.querySelectorAll('.final-lessons li'):
+      id==='H03'?scene.querySelectorAll('.atlas-region'):null;
+    if(details?.length)tl.from(details,{y:id==='END'?15:9,
+      clipPath:'inset(0 0 18% 0)',opacity:.1,duration:.57,stagger:.072,ease:'power3.out'},.20);
     // A finite entry timeline always ends at a stable state and never advances a scene.
     if(options.mode==='live'){entry.current=tl;tl.play()}
     else {

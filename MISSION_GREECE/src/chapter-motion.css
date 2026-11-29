@@ -1,0 +1,36 @@
+.transition-curtain[data-chapter] .chapter-intertitle {
+  display:block; isolation:isolate; color:#eee0c7; background:#171a19; overflow:hidden;
+}
+.transition-curtain[data-chapter] .chapter-intertitle::after {content:none}
+.chapter-intertitle .chapter-subject {
+  position:absolute;width:60%;height:145%;object-fit:contain;right:-4%;top:-16%;
+  filter:drop-shadow(1.6vw 1vw 2vw #0008);transform-origin:60% 40%;
+}
+.chapter-exposure {position:absolute;inset:-5%;background:linear-gradient(108deg,transparent 22%,#d9bd7840 64%,transparent 80%);mix-blend-mode:screen}
+.chapter-copy {position:absolute;z-index:2;left:9%;right:48%;top:42%;text-align:left;padding:.3em 0 1em}
+.chapter-copy small {display:block;color:#eacba5;font:600 clamp(14px,1.2vw,24px)/1.8 monospace;letter-spacing:.22em}
+.chapter-copy strong {display:block;text-wrap:balance;line-height:1.03;text-shadow:0 2px 20px #0a0d0d70}
+[data-destination=B] .chapter-intertitle {background:linear-gradient(100deg,#06141b,#174155)!important}
+[data-destination=C] .chapter-intertitle {background:linear-gradient(105deg,#190e13,#553234)!important}
+[data-destination=D] .chapter-intertitle,[data-destination=END] .chapter-intertitle {background:linear-gradient(100deg,#122522,#315349)!important}
+[data-destination=H] .chapter-intertitle {background:linear-gradient(105deg,#101c21,#374047)!important}
+[data-destination=C] .chapter-subject {right:0;top:-33%;height:175%}
+[data-destination=D] .chapter-subject,[data-destination=END] .chapter-subject {object-fit:cover;top:15%;height:100%;opacity:.78}
+@media(max-width:760px){.chapter-copy{left:6%;right:28%}.chapter-intertitle .chapter-subject{right:-24%;opacity:.6}}
+
+/* Grazing light separates the four objects from the text at the atlas lectern. */
+.scene-H03 .atlas-region {
+  border-block-end:1px solid color-mix(in srgb,var(--accent) 48%,#526368);
+  border-inline-start:1px solid color-mix(in srgb,var(--accent) 34%,transparent);
+  background:linear-gradient(107deg,#101d26 8%,#14242bea 43%,#24333344 100%);
+}
+.scene-H03 .atlas-world {inset:0;z-index:0;opacity:.95;clip-path:inset(0);mask-image:linear-gradient(90deg,transparent 10%,#0003 36%,#000 78%)}
+.scene-H03 .atlas-world .art-primary {width:54%;right:-3%;left:auto;bottom:-15%;height:125%}
+.scene-H03 .atlas-world .art-secondary {opacity:.14}
+.scene-H03 .atlas-region::after {position:absolute;content:'';pointer-events:none;left:0;bottom:-1px;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .55s cubic-bezier(.22,.68,.18,1)}
+.scene-H03 .atlas-region:hover::after,.scene-H03 .atlas-region:focus-visible::after {transform:scaleX(1)}
+.scene-H03 .atlas-region:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+.scene-H03 .atlas-region:hover,.scene-H03 .atlas-region:focus-visible {transform:none}
+.scene-H03 .region-B,.scene-H03 .region-D {transform:none}
+.scene-END .art-legibility-veil {background:linear-gradient(90deg,#e7d9bb 5%,#e5d3afd9 58%,#fff1cd16 92%),linear-gradient(0deg,#c1a680aa,transparent 28%)}
+.scene-END .final-lessons li {border-color:#7b67594a}

@@ -63,3 +63,27 @@
 .opening.opening-video {padding-block:clamp(16px,2.5vh,28px)}
 .opening-video .opening-panel {width:min(1100px,100%,96dvh)}
 .opening-video-frame {max-height:none}
+/* Final opening art direction: deliberate light, quiet film screen and masked type.
+   The 16:9 video surface remains completely empty until a real MP4 is inserted. */
+.v7-opening.opening-video,.v7-opening.opening-briefing{position:relative;isolation:isolate;overflow:hidden}
+.v7-opening.opening-video{padding:clamp(18px,3.4vw,52px);background:radial-gradient(ellipse at 78% 2%,#27323c 0,transparent 55%),#080d12}
+.v7-opening.opening-briefing{background:radial-gradient(ellipse at 87% 16%,#163d2c 0,transparent 55%),linear-gradient(118deg,#030b07,#06140d);padding:clamp(22px,6vw,90px)}
+.v7-opening.opening-briefing:before{content:'';position:absolute;width:68vw;height:68vw;border:1px solid #67b87a12;border-radius:50%;right:-25vw;top:calc(50% - 34vw);z-index:-1;box-shadow:0 0 0 8vw #67b87a05,0 0 0 16vw #67b87a03;pointer-events:none}
+.v7-opening .opening-panel{position:relative;transform-origin:60% 50%}
+.v7-opening.opening-video .opening-panel{max-width:1100px}
+.v7-opening .opening-film-label{color:#a6b4bd;font-size:11px;letter-spacing:.22em;margin:0 0 .8rem}
+.v7-opening.opening-video h1{font-family:Georgia,serif;font-size:clamp(30px,4.3vw,69px);font-weight:400;letter-spacing:-.045em;margin:0 0 1.2rem}
+.v7-opening .opening-video-frame{width:min(100%,calc(56dvh * 16 / 9));max-height:none;aspect-ratio:16/9;margin-inline:auto;overflow:hidden;background:#030609;border-color:#6a7a892e;box-shadow:0 24px 80px #0005}
+.v7-opening.opening-video .opening-controls{justify-content:center;margin-top:1.1rem;gap:.55rem}
+.v7-opening.opening-video .opening-controls button,.v7-opening.opening-video .video-file{font-size:13px;background:#101820;border-color:#6273835c;color:#dce4ea}
+.v7-opening.opening-video .opening-controls .opening-primary{margin-left:.4rem;background:#d9dfd7;color:#111b1f;border-color:#d9dfd7}
+.v7-opening .video-placeholder{max-width:550px;font:13px/1.5 ui-monospace,monospace;letter-spacing:.015em;opacity:.65;padding:1.3rem 1.6rem}
+.v7-opening .video-placeholder strong{font-weight:400;color:#bec9d1;font-size:13px}
+.v7-opening .video-placeholder p{font-size:11px;color:#8999a6;max-width:360px;margin:.75rem auto 0}
+.v7-opening.opening-briefing .opening-eyebrow{font-size:11px;letter-spacing:.28em;color:#73ae85;margin-bottom:2rem}
+.v7-opening.opening-briefing h1{font-size:clamp(34px,6vw,94px);min-height:1.15em;line-height:1.15;white-space:nowrap;font-weight:400;letter-spacing:-.07em;margin:0 0 1.5rem;overflow:hidden}
+.v7-opening.opening-briefing .system-briefing{border-left:1px solid #7ad18c66;font-size:clamp(16px,1.65vw,24px);line-height:1.6;max-width:900px;min-height:8.8em;padding:.4rem 1.8rem}
+.v7-opening.opening-briefing .opening-controls{margin-top:1.8rem}
+.v7-opening.opening-briefing .opening-primary{margin-left:auto;min-width:180px;justify-content:center}
+@media(max-width:600px){.v7-opening.opening-video{padding:22px 18px}.v7-opening.opening-video h1{margin-bottom:1.1rem}.v7-opening .opening-video-frame{width:100%}.v7-opening .opening-controls{gap:.45rem}.v7-opening .opening-controls button,.v7-opening .video-file{font-size:12px;padding:.6rem .75rem}.v7-opening.opening-video .opening-controls .opening-primary{margin-left:0}.v7-opening .video-placeholder{padding:1rem}.v7-opening .video-placeholder p{font-size:10px;line-height:1.4}.v7-opening.opening-briefing h1{font-size:clamp(25px,8vw,42px);white-space:normal;min-height:2.3em}.v7-opening.opening-briefing .opening-eyebrow{font-size:9px;margin-bottom:1.6rem}.v7-opening.opening-briefing .system-briefing{padding:.3rem 1rem;min-height:12.5em;font-size:15px}.v7-opening.opening-briefing .opening-primary{margin-left:0;min-width:0}}
+@media(prefers-reduced-motion:reduce){.v7-opening .opening-panel,.v7-opening .opening-panel h1{transform:none!important;clip-path:none!important}}

@@ -39,7 +39,10 @@ export function Opening({ onStart }: { onStart: () => void }) {
     panel.current.focus();
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const context = gsap.context(() => {
-      gsap.from(panel.current, { opacity: 0, y: 14, duration: 0.48, ease: 'power2.out', clearProps: 'all' });
+      const timeline = gsap.timeline({ defaults: { ease: 'power3.out' } });
+      timeline.from(panel.current, { opacity: 0, scale: stage === 'briefing' ? 1.025 : 1.01, duration: .7, clearProps: 'transform,opacity' })
+        .from(panel.current?.querySelector('h1') ?? [], { clipPath: 'inset(0 0 100% 0)', y: 16, duration: .65, clearProps: 'clipPath,transform' }, .12)
+        .from(panel.current?.querySelector('.opening-controls') ?? [], { opacity: 0, y: 8, duration: .35, clearProps: 'transform,opacity' }, .3);
     }, panel);
     return () => context.revert();
   }, [stage]);
@@ -100,6 +103,7 @@ export function Opening({ onStart }: { onStart: () => void }) {
         <button className="opening-primary" onClick={() => setStage('uplink')} disabled={typed < message.length}>Accept Mission</button>
       </div>
     </div> : <div className="opening-panel" ref={panel} tabIndex={-1}>
+      <p className="opening-eyebrow opening-film-label">MISSION GREECE / PROLOGUE</p>
       <h1>The Press Scramble</h1>
       <div className="opening-video-frame">
         <video key={source} ref={video} src={source} playsInline autoPlay muted={muted}

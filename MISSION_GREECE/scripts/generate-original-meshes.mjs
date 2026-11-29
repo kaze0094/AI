@@ -61,23 +61,38 @@ function pedestal(g) {
   cyl(g, ivory, "Circular limestone plinth", [0, -1.28, 0], [0.95, 0.16, 0.75]);
   cyl(g, bronze, "Bronze plinth reveal", [0, -1.38, 0], [1, 0.055, 0.78]);
 }
+const silver=material('Brushed silver','#c4cbd0',.86,.3);
+const crease=material('Carved limestone shadow','#a59c89',.02,.83);
 function bust() {
   const g = new T.Group();
   g.name = "Original Greek Philosopher Bust";
   pedestal(g);
-  orb(g, ivory, "Draped shoulders", [0, -0.79, 0], [0.85, 0.34, 0.4]);
-  cyl(g, ivory, "Neck", [0, -0.43, 0], [0.24, 0.45, 0.25]);
-  orb(g, ivory, "Head", [0, 0.25, 0], [0.48, 0.63, 0.4]);
-  orb(g, ivory, "Forehead", [0, 0.65, 0.08], [0.43, 0.28, 0.34]);
+  // A continuous taper joins cloth, collar and neck to the base of the cast.
+  const shoulderProfile = [
+    [.38,-1.23],[.66,-1.18],[.80,-1.05],[.82,-.94],[.7,-.85],
+    [.47,-.72],[.30,-.62],[.22,-.48],[.23,-.30],
+  ].map(([radius,y])=>new T.Vector2(radius,y));
+  add(g,new T.LatheGeometry(shoulderProfile,56),ivory,"Himation",[0,0,0],[1,1,.67]);
+  cyl(g, ivory, "Neck", [0,-.37,0], [.225,.56,.235]);
+  const head=new T.SphereGeometry(1,64,48);
+  const coords=head.attributes.position;
+  for(let i=0;i<coords.count;i++){
+    const x=coords.getX(i), y=coords.getY(i), z=coords.getZ(i);
+    const eye=Math.exp(-(((Math.abs(x)-.39)/.24)**2)-(((y-.22)/.13)**2));
+    const cheek=Math.exp(-(((Math.abs(x)-.49)/.35)**2)-(((y+.07)/.25)**2));
+    const forward=Math.max(0,z);
+    coords.setXYZ(i,x*(.47-.055*Math.max(0,-y)),.26+y*.64,z*.405+forward*(.075*cheek-.09*eye));
+  }
+  head.computeVertexNormals();add(g,head,ivory,"Carved face");
   for (const sign of [-1, 1]) {
     orb(g, ivory, "Ear", [sign * 0.46, 0.25, 0], [0.095, 0.16, 0.09]);
-    orb(g, ivory, "Cheek", [sign * 0.25, 0.15, 0.3], [0.21, 0.22, 0.12]);
+    orb(g,crease,"Ear concha",[sign*.487,.27,.063],[.044,.082,.022]);
     orb(
       g,
-      bronze,
+      crease,
       "Eye shadow",
-      [sign * 0.18, 0.4, 0.355],
-      [0.095, 0.04, 0.025],
+      [sign * 0.18, 0.4, 0.335],
+      [0.105, 0.038, 0.034],
     );
     orb(
       g,
@@ -89,42 +104,44 @@ function bust() {
     );
   }
   orb(g, ivory, "Nose", [0, 0.22, 0.43], [0.105, 0.24, 0.13]);
+  orb(g, ivory, "Upper lip", [0,.035,.418],[.165,.035,.055]);
+  for(const side of [-1,1]) orb(g,ivory,"Carved moustache",[side*.105,.09,.445],[.16,.065,.075],[0,0,side*-.25]);
   orb(g, ivory, "Beard volume", [0, -0.16, 0.24], [0.4, 0.4, 0.28]);
-  for (let i = 0; i < 19; i++) {
-    const a = (i / 19) * Math.PI * 2;
-    orb(
-      g,
-      ivory,
-      "Carved hair curl",
-      [
-        Math.cos(a) * 0.4,
-        0.67 + Math.sin(a) * 0.17,
-        -0.03 + Math.sin(i * 2) * 0.12,
-      ],
-      [0.16, 0.15, 0.15],
-      [i, 0, i * 0.3],
-    );
+  // Each tapered lock follows a curved ridge, with narrower terminals at scalp and beard.
+  function lock(name, points, radius) {
+    const path=new T.CatmullRomCurve3(points.map(p=>new T.Vector3(...p)));
+    const steps=16,sides=7,geometry=new T.TubeGeometry(path,steps,radius,sides,false);
+    const pos=geometry.attributes.position, v=new T.Vector3();
+    for(let j=0;j<=steps;j++){
+      const t=j/steps,center=path.getPointAt(t),weight=.12+.88*Math.pow(Math.sin(Math.PI*t),.48);
+      for(let k=0;k<=sides;k++){
+        const index=j*(sides+1)+k;
+        v.fromBufferAttribute(pos,index).sub(center).multiplyScalar(weight).add(center);
+        pos.setXYZ(index,v.x,v.y,v.z);
+      }
+    }
+    geometry.computeVertexNormals();add(g,geometry,ivory,name);
   }
-  for (let i = 0; i < 11; i++) {
-    const a = (i / 10) * Math.PI;
-    orb(
-      g,
-      ivory,
-      "Carved beard curl",
-      [Math.cos(a) * 0.3, -0.12 - Math.sin(a) * 0.29, 0.4],
-      [0.085, 0.17, 0.08],
-      [0, 0, Math.cos(a) * -0.4],
-    );
+  for(let i=0;i<34;i++){
+    const angle=i*2*Math.PI/34;
+    const point=(a,r,y)=>[Math.sin(a)*r,y,Math.cos(a)*r*.85];
+    const front=Math.max(0,Math.cos(angle));
+    lock("Waved hair",[
+      point(angle-.38,.13,.88),point(angle-.30,.34,.82),
+      point(angle-.13,.47,.69),point(angle+.05,.48,.53),
+      point(angle+.12,.46,.28+.25*front+.055*Math.sin(i*2))
+    ],.075);
   }
-  for (let i = 0; i < 5; i++)
-    box(
-      g,
-      bronze,
-      "Drapery incision",
-      [-0.55 + i * 0.27, -0.9, 0.3],
-      [0.015, 0.32, 0.015],
-      [0, 0, 0.24],
-    );
+  for(let i=0;i<25;i++){
+    const a=(i/24-.5)*Math.PI*1.25,x=Math.sin(a),z=Math.cos(a);
+    lock("Carved beard lock",[[x*.42,.12+.08*Math.abs(x),.16+z*.27],
+      [x*.40+.024,-.05,.16+z*.33],[x*.33-.018,-.23,.15+z*.32],
+      [x*.23,-.49+.17*Math.abs(x),.13+z*.23]],.066);
+  }
+  for(let i=0;i<6;i++){
+    const y=-.81-i*.057;
+    lock("Cloth fold",[[-.53,y+.14,.22],[-.25,y+.025,.36],[.05,y-.08,.40],[.38,y-.09,.32],[.65,y-.04,.15]],.042);
+  }
   return g;
 }
 function coin() {
@@ -140,7 +157,7 @@ function coin() {
   );
   cyl(
     g,
-    ivory,
+    silver,
     "Coin central alloy",
     [0, 0, 0.075],
     [0.84, 0.035, 0.84],
@@ -270,8 +287,8 @@ function parthenon() {
       [2.7 - j * 0.13, 0.09, 1.65 - j * 0.13],
     );
   for (let side of [-1, 1])
-    for (let i = 0; i < 6; i++) {
-      const x = -1.06 + i * 0.424;
+    for (let i = 0; i < 8; i++) {
+      const x = -1.07 + i * (2.14/7);
       cyl(
         g,
         ivory,
@@ -279,6 +296,7 @@ function parthenon() {
         [x, -0.24, side * 0.55],
         [0.09, 1.2, 0.09],
       );
+      for(let rib=0;rib<8;rib++){const a=rib/8*Math.PI*2;cyl(g,ivory,"Doric flute",[x+Math.cos(a)*.087,-.24,side*.55+Math.sin(a)*.087],[.012,1.18,.012]);}
       cyl(
         g,
         ivory,
@@ -287,6 +305,7 @@ function parthenon() {
         [0.13, 0.08, 0.13],
       );
     }
+  for(const side of[-1,1])for(const z of[-.28,0,.28]){cyl(g,ivory,"Side peristyle column",[side*1.07,-.24,z],[.09,1.2,.09]);box(g,ivory,"Side capital",[side*1.07,.37,z],[.23,.08,.23]);}
   box(g, ivory, "Temple architrave", [0, 0.47, 0], [2.55, 0.15, 1.46]);
   const shape = new T.Shape();
   shape.moveTo(-1.31, 0);

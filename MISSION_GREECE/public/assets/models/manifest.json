@@ -10,10 +10,10 @@
       "id": "philosopher-bust",
       "mission": "A",
       "path": "assets/models/philosopher-bust.glb",
-      "bytes": 848652,
-      "sha256": "207244aad7cfac7d9e7824d80eb669797c7f64dbb7448269a5d93872ffca1ef7",
-      "meshes": 51,
-      "triangles": 31404,
+      "bytes": 978664,
+      "sha256": "58d32f636bc73aad487a9c9dea840e1d5fe0192e100951c916ecb0b09c55ef2d",
+      "meshes": 83,
+      "triangles": 31216,
       "bounds": {
         "min": [
           -1,
@@ -22,19 +22,19 @@
         ],
         "max": [
           1,
-          1.0813217691785812,
+          0.9112298488616943,
           0.78
         ]
       },
-      "materials": "MeshStandardMaterial PBR, no external textures",
+      "materials": "Embedded original marble/bronze PBR maps plus enamel/leather/paper materials",
       "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
     },
     {
       "id": "euro-coin",
       "mission": "B",
       "path": "assets/models/euro-coin.glb",
-      "bytes": 159400,
-      "sha256": "2c6d2d4a167a011794e8420ed612ca9a4a94612870e2d2115aad61d31fcdd8eb",
+      "bytes": 223472,
+      "sha256": "0778887459b16af4e9186b89fd5d840d6d53282ecfe1caaab247927d63d4138b",
       "meshes": 58,
       "triangles": 2648,
       "bounds": {
@@ -49,15 +49,15 @@
           0.1850000023841858
         ]
       },
-      "materials": "MeshStandardMaterial PBR, no external textures",
+      "materials": "Embedded original marble/bronze PBR maps plus enamel/leather/paper materials",
       "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
     },
     {
       "id": "fractured-column",
       "mission": "C",
       "path": "assets/models/fractured-column.glb",
-      "bytes": 324444,
-      "sha256": "2fb76e6eae53c27ae706379f2a03fce9950e6af07fff2b1aa7dd9cc9ac59aec8",
+      "bytes": 433408,
+      "sha256": "c6cfe9f5e796547306b26781295e7d783d51fa2e815c205be190c6e39c3c704c",
       "meshes": 47,
       "triangles": 5048,
       "bounds": {
@@ -72,15 +72,15 @@
           0.6156787040915088
         ]
       },
-      "materials": "MeshStandardMaterial PBR, no external textures",
+      "materials": "Embedded original marble/bronze PBR maps plus enamel/leather/paper materials",
       "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
     },
     {
       "id": "restored-columns",
       "mission": "D",
       "path": "assets/models/restored-columns.glb",
-      "bytes": 324888,
-      "sha256": "90673b5593137cd31fa358ca0b0935bd03e0e3a2e8379c137ee619e78aa779ab",
+      "bytes": 433852,
+      "sha256": "ab4238fdc1ef8aa593207c746bd7a3744ffac29e627143a9ee6e1ebefe27b5f9",
       "meshes": 47,
       "triangles": 5088,
       "bounds": {
@@ -95,17 +95,17 @@
           0.5
         ]
       },
-      "materials": "MeshStandardMaterial PBR, no external textures",
+      "materials": "Embedded original marble/bronze PBR maps plus enamel/leather/paper materials",
       "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
     },
     {
       "id": "parthenon",
       "mission": "H",
       "path": "assets/models/parthenon.glb",
-      "bytes": 219152,
-      "sha256": "c8055a84a6102b86b43556cecd096de3ccd8e7c0d20bdb1f828ac1c532b3400c",
-      "meshes": 40,
-      "triangles": 3260,
+      "bytes": 1469912,
+      "sha256": "4463aecac591c76831224e015ca13ac75c80998c088107920265b8d70194ff55",
+      "meshes": 188,
+      "triangles": 21508,
       "bounds": {
         "min": [
           -1.35,
@@ -118,15 +118,15 @@
           0.825
         ]
       },
-      "materials": "MeshStandardMaterial PBR, no external textures",
+      "materials": "Embedded original marble/bronze PBR maps plus enamel/leather/paper materials",
       "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
     },
     {
       "id": "archive-folio",
       "mission": "ARCHIVE",
       "path": "assets/models/archive-folio.glb",
-      "bytes": 35520,
-      "sha256": "131096c424c593edb2fd1b41ef397a4c6d2d498c3ac9cc30bf347ed70b505389",
+      "bytes": 99592,
+      "sha256": "d5a1795cbbdb493547f75605b5e3d47df94815f04d80dc943d11c170793964e2",
       "meshes": 16,
       "triangles": 308,
       "bounds": {
@@ -141,8 +141,10 @@
           0.42584694293591524
         ]
       },
-      "materials": "MeshStandardMaterial PBR, no external textures",
+      "materials": "Embedded original marble/bronze PBR maps plus enamel/leather/paper materials",
       "fallback": "Existing original local2D art remains visible if WebGL is unavailable."
     }
-  ]
+  ],
+  "materialGenerator": "scripts/bake-original-materials.py",
+  "materials": "Original128x128 marble veining and bronze patina: base colour, metallic/roughness and tangent normal maps embedded into GLB."
 }
