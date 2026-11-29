@@ -1,11 +1,16 @@
-# MISSION GREECE — V6
+# MISSION GREECE — V7
 
-One immersive React/TypeScript application, 28 scenes, four independent missions, seven economic games and two shared-state experience modes: cinematic scroll exploration and scaled live presentation.
+React presentation on the Greek debt crisis with 28 scenes, four missions, seven economic games and English–Vietnamese presenter scripts. Use live presentation or cinematic exploration with shared progress.
 
-Start with **HUONG_DAN_TIENG_VI.md**. Run the supplied production build offline using Python 3: `python3 serve.py` (Windows: START_WINDOWS.bat). For editing use `npm ci`, `npm run dev`, `npm run build`, `npm test`.
+Start with Uplink → Welcome Agent → Accept Mission → The Press Scramble → academic scenes and Mission Control. The original green Uplink is bundled locally. Four Three.js worlds use GSAP motion and retain their illustrated backdrops when WebGL2 is unavailable.
 
-The local ZIP and GitHub project preserve source, assets, dist, references, tests and Vietnamese launch/video instructions beyond a temporary session.
+The official MP4 is unavailable. Choose a local file at the video screen or select **Skip video** to continue. See [media instructions](public/media/README.txt) for the permanent file location.
 
-Read V6_STORYBOARD.md for reference-video observations and per-scene compositions. Read QA_REPORT.md for actual tested limits. Opening contains exact hash-verified ThreeUI source; no approved SYSTEM audio is bundled. Original architectural artwork is labelled illustration. Academic verification flags remain visible.
+## Run
 
-Production target: Vercel, publicly accessible without visitor login. See VERCEL_TIENG_VI.md and V6_RELEASE_NOTES.md. Config is prepared; a live Vercel URL must only be reported after a verified deployment. V5 is preserved on main; V6 source is on mission-greece-v6.
+- Edit with `npm ci` and `npm run dev`.
+- Build and verify with `npm run build` and `npm test`.
+- Run the V7 Playwright suite against `npm run preview -- --port 4173` with `npm run test:browser:v7`. Set `QA_OUT_DIR` for the JSON report and screenshots. Set `QA_MP4` to a short fixture to test playback.
+- Use `python3 serve.py` or `START_WINDOWS.bat` to serve the supplied offline build.
+
+The final V7 source is on `mission-greece-final`. The V6 production history stays on `mission-greece-v6`. See [V6 storyboard](V6_STORYBOARD.md) for the original scene references and [academic notes](README_ACADEMIC.md) for the models and data.

@@ -15,12 +15,7 @@
 .art-file-strip{display:none!important}
 @media(prefers-reduced-motion:reduce){.scene-H03 .atlas-region{transition:none;transform:none!important}}
 
-/* V7 mission identity and opening terminal */
-.v7-cursor{color:#70e7ff;animation:v7blink .85s steps(1,end) infinite}
-@keyframes v7blink{50%{opacity:0}}
-.opening-uplink .shader-frame{height: min(48vh,430px);min-height:240px}
-.opening-briefing{background:radial-gradient(ellipse at 85% 10%,#193d50,transparent 60%),repeating-linear-gradient(0deg,#0a1825 0 3px,#0b1b29 4px 5px)}
-.opening-briefing .system-briefing{font-size:clamp(16px,1.5vw,23px);color:#d1f6ff;border-left:2px solid #70e7ff;line-height:1.35}
+/* Mission identity */
 .scene{--mission-accent:#d9be87}
 .scene.mission-B{--mission-accent:#7acbe8}
 .scene.mission-C{--mission-accent:#e9a092}
@@ -31,4 +26,3 @@
 .scene-H03 .atlas-region{border-top:1px solid #cbb27c88}
 .scene-H03 .region-B{border-top-color:#7acbe8}.scene-H03 .region-C{border-top-color:#e9a092}.scene-H03 .region-D{border-top-color:#9cdbc0}
 .transition-curtain.is-moving{background-image:radial-gradient(ellipse at center,#d3b77c55,transparent 48%),repeating-radial-gradient(ellipse at center,transparent 0 32px,#b6d6e31a 33px 34px)}
-@media(prefers-reduced-motion:reduce){.v7-cursor{animation:none}}
