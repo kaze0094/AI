@@ -1,0 +1,72 @@
+{
+  "before": {
+    "base": "http://127.0.0.1:4293",
+    "browser": "154.0.8037.57",
+    "viewport": "1920x1080",
+    "scenes": [
+      "opening",
+      "control",
+      "mission-A",
+      "mission-B",
+      "mission-C",
+      "mission-D",
+      "verdict"
+    ],
+    "errors": [],
+    "assets": "/assets/index-DQwg9f1K.js"
+  },
+  "after": {
+    "base": "http://127.0.0.1:4232",
+    "browser": "154.0.8037.57",
+    "viewport": "1920x1080",
+    "scenes": [
+      "opening",
+      "control",
+      "mission-A",
+      "mission-B",
+      "mission-C",
+      "mission-D",
+      "verdict"
+    ],
+    "errors": [],
+    "assets": "/assets/index-B1S73_wk.js"
+  },
+  "chapters": [
+    {
+      "scene": "opening",
+      "start_s": 0,
+      "duration_s": 9.68
+    },
+    {
+      "scene": "control",
+      "start_s": 9.68,
+      "duration_s": 16.72
+    },
+    {
+      "scene": "mission-A",
+      "start_s": 26.4,
+      "duration_s": 22.12
+    },
+    {
+      "scene": "mission-B",
+      "start_s": 48.52,
+      "duration_s": 16.32
+    },
+    {
+      "scene": "mission-C",
+      "start_s": 64.84,
+      "duration_s": 11.92
+    },
+    {
+      "scene": "mission-D",
+      "start_s": 76.76,
+      "duration_s": 14.96
+    },
+    {
+      "scene": "verdict",
+      "start_s": 91.72,
+      "duration_s": 5.36
+    }
+  ],
+  "note": "Each side is an independent real-time browser recording at 1920x1080, scaled to 960x540. A shorter take holds its last frame to the chapter boundary. Audio was not recorded."
+}

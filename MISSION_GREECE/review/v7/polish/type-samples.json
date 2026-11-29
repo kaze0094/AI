@@ -1,0 +1,194 @@
+[
+  {
+    "phase": "before",
+    "slide": 4,
+    "selector": ".scene-heading h1",
+    "pixels": 63.2
+  },
+  {
+    "phase": "before",
+    "slide": 4,
+    "selector": ".editorial-list h2",
+    "pixels": 39
+  },
+  {
+    "phase": "before",
+    "slide": 4,
+    "selector": ".editorial-list p",
+    "pixels": 23
+  },
+  {
+    "phase": "before",
+    "slide": 4,
+    "selector": ".scene-question",
+    "pixels": 27.6
+  },
+  {
+    "phase": "before",
+    "slide": 6,
+    "selector": ".prediction",
+    "pixels": 19.5
+  },
+  {
+    "phase": "before",
+    "slide": 6,
+    "selector": ".model-game svg text",
+    "pixels": 15.2
+  },
+  {
+    "phase": "before",
+    "slide": 6,
+    "selector": ".game .feedback",
+    "pixels": 18.4
+  },
+  {
+    "phase": "before",
+    "slide": 6,
+    "selector": ".scene-question",
+    "pixels": 27.6
+  },
+  {
+    "phase": "before",
+    "slide": 10,
+    "selector": ".scene-heading h1",
+    "pixels": 103.3
+  },
+  {
+    "phase": "before",
+    "slide": 10,
+    "selector": ".scene-question",
+    "pixels": 27.6
+  },
+  {
+    "phase": "before",
+    "slide": 10,
+    "selector": ".editorial-list p",
+    "pixels": 23
+  },
+  {
+    "phase": "before",
+    "slide": 12,
+    "selector": ".flow-strip strong",
+    "pixels": 41.3
+  },
+  {
+    "phase": "before",
+    "slide": 12,
+    "selector": ".scene-question",
+    "pixels": 27.6
+  },
+  {
+    "phase": "before",
+    "slide": 12,
+    "selector": ".scene-footnote",
+    "pixels": 20.7
+  },
+  {
+    "phase": "before",
+    "slide": 28,
+    "selector": ".scene-heading h1",
+    "pixels": 114.8
+  },
+  {
+    "phase": "before",
+    "slide": 28,
+    "selector": ".final-lessons li p",
+    "pixels": 40.2
+  },
+  {
+    "phase": "after",
+    "slide": 4,
+    "selector": ".scene-heading h1",
+    "pixels": 73.5
+  },
+  {
+    "phase": "after",
+    "slide": 4,
+    "selector": ".editorial-list h2",
+    "pixels": 44.8
+  },
+  {
+    "phase": "after",
+    "slide": 4,
+    "selector": ".editorial-list p",
+    "pixels": 28.7
+  },
+  {
+    "phase": "after",
+    "slide": 4,
+    "selector": ".scene-question",
+    "pixels": 34.4
+  },
+  {
+    "phase": "after",
+    "slide": 6,
+    "selector": ".prediction",
+    "pixels": 25.3
+  },
+  {
+    "phase": "after",
+    "slide": 6,
+    "selector": ".model-game svg text",
+    "pixels": 24.4
+  },
+  {
+    "phase": "after",
+    "slide": 6,
+    "selector": ".game .feedback",
+    "pixels": 23
+  },
+  {
+    "phase": "after",
+    "slide": 6,
+    "selector": ".scene-question",
+    "pixels": 34.4
+  },
+  {
+    "phase": "after",
+    "slide": 10,
+    "selector": ".scene-heading h1",
+    "pixels": 91.9
+  },
+  {
+    "phase": "after",
+    "slide": 10,
+    "selector": ".scene-question",
+    "pixels": 34.4
+  },
+  {
+    "phase": "after",
+    "slide": 10,
+    "selector": ".editorial-list p",
+    "pixels": 28.7
+  },
+  {
+    "phase": "after",
+    "slide": 12,
+    "selector": ".flow-strip strong",
+    "pixels": 45.9
+  },
+  {
+    "phase": "after",
+    "slide": 12,
+    "selector": ".scene-question",
+    "pixels": 34.4
+  },
+  {
+    "phase": "after",
+    "slide": 12,
+    "selector": ".scene-footnote",
+    "pixels": 26.4
+  },
+  {
+    "phase": "after",
+    "slide": 28,
+    "selector": ".scene-heading h1",
+    "pixels": 91.9
+  },
+  {
+    "phase": "after",
+    "slide": 28,
+    "selector": ".final-lessons li p",
+    "pixels": 33.3
+  }
+]
